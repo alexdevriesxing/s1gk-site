@@ -1,0 +1,139 @@
+{
+  "defaultMarketplace": "US",
+  "marketplaces": [
+    {
+      "code": "US",
+      "name": "United States",
+      "domain": "amazon.com",
+      "currency": "USD",
+      "trackingId": "xelarindo-20",
+      "configured": true,
+      "active": true,
+      "oneLinkSupported": true,
+      "disclosure": "As an Amazon Associate I earn from qualifying purchases."
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "domain": "amazon.nl",
+      "currency": "EUR",
+      "trackingId": null,
+      "configured": false,
+      "active": false,
+      "oneLinkSupported": true,
+      "note": "Pending Amazon.nl Associates tracking ID configuration."
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "domain": "amazon.de",
+      "currency": "EUR",
+      "trackingId": null,
+      "configured": false,
+      "active": false,
+      "oneLinkSupported": true,
+      "note": "Pending Amazon.de Associates tracking ID configuration."
+    },
+    {
+      "code": "UK",
+      "name": "United Kingdom",
+      "domain": "amazon.co.uk",
+      "currency": "GBP",
+      "trackingId": null,
+      "configured": false,
+      "active": false,
+      "oneLinkSupported": true,
+      "note": "Pending Amazon.co.uk Associates tracking ID configuration."
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "domain": "amazon.fr",
+      "currency": "EUR",
+      "trackingId": null,
+      "configured": false,
+      "active": false,
+      "oneLinkSupported": true
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "domain": "amazon.it",
+      "currency": "EUR",
+      "trackingId": null,
+      "configured": false,
+      "active": false,
+      "oneLinkSupported": true
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "domain": "amazon.es",
+      "currency": "EUR",
+      "trackingId": null,
+      "configured": false,
+      "active": false,
+      "oneLinkSupported": true
+    },
+    {
+      "code": "BE",
+      "name": "Belgium",
+      "domain": "amazon.com.be",
+      "currency": "EUR",
+      "trackingId": null,
+      "configured": false,
+      "active": false,
+      "oneLinkSupported": false
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "domain": "amazon.se",
+      "currency": "SEK",
+      "trackingId": null,
+      "configured": false,
+      "active": false,
+      "oneLinkSupported": false
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "domain": "amazon.pl",
+      "currency": "PLN",
+      "trackingId": null,
+      "configured": false,
+      "active": false,
+      "oneLinkSupported": false
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "domain": "amazon.ca",
+      "currency": "CAD",
+      "trackingId": null,
+      "configured": false,
+      "active": false,
+      "oneLinkSupported": true
+    },
+    {
+      "code": "AU",
+      "name": "Australia",
+      "domain": "amazon.com.au",
+      "currency": "AUD",
+      "trackingId": null,
+      "configured": false,
+      "active": false,
+      "oneLinkSupported": true
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "domain": "amazon.co.jp",
+      "currency": "JPY",
+      "trackingId": null,
+      "configured": false,
+      "active": false,
+      "oneLinkSupported": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+name = "s1gk-site"
+pages_build_output_dir = "."
+compatibility_date = "2026-06-01"
+
+[[d1_databases]]
+binding = "s1gk_db"
+database_name = "s1gk-db"
+database_id = "221c017b-53c0-449e-94d6-ae12cee8ed42"

@@ -1,11 +1,13 @@
 {
-  "name": "s1gk-final-cloudflare-static-site",
-  "version": "3.0.0",
+  "name": "s1gk-site",
+  "version": "4.0.0",
   "private": true,
-  "description": "Static Gen Alpha goalkeeper gear website for Cloudflare Pages.",
+  "description": "S1GK international goalkeeper-first sports equipment, footwear, sportswear & apparel platform.",
   "scripts": {
-    "serve": "python3 -m http.server 8787",
-    "zip": "zip -r ../s1gk_final_jawdropping_cloudflare_site.zip ."
+    "build": "node scripts/build-site.mjs",
+    "validate": "node scripts/validate-catalog.mjs",
+    "audit": "node scripts/seo-audit.mjs",
+    "serve": "python3 -m http.server 8787"
   },
   "devDependencies": {}
 }

@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "reusch",
+    "name": "Reusch",
+    "specialization": "Goalkeeper Gloves & Latex Engineering",
+    "country": "Germany / Italy",
+    "summary": "Founded in 1934, Reusch is a benchmark in professional goalkeeper glove engineering, known for Grip Gold X, Fusion, and Infinity latex compounds as well as Ortho-Tec finger protection.",
+    "keyTechnologies": ["Grip Gold X", "Grip Fusion", "Infinity Durable Latex", "Freegel Backhand", "Ortho-Tec Spines", "AdaptiveFlex"],
+    "buyingGuidance": "Choose Grip Gold X or Fusion for wet and dry matchday grip; choose Infinity for artificial turf and high-repetition training.",
+    "featured": true
+  },
+  {
+    "slug": "uhlsport",
+    "name": "Uhlsport",
+    "specialization": "Goalkeeper Gloves & Teamwear",
+    "country": "Germany",
+    "summary": "Uhlsport has equipped professional and amateur goalkeepers for decades with proprietary German-engineered latex foams including Supergrip+, Absolutgrip, and Soft Resist.",
+    "keyTechnologies": ["Absolutgrip", "Supergrip+", "Half-Negative (HN) Cut", "Dual Fix System", "Rebound Zone"],
+    "buyingGuidance": "Absolutgrip offers the strongest balance between matchday tackiness and multi-session durability across natural grass and 3G/4G pitches.",
+    "featured": true
+  },
+  {
+    "slug": "storelli",
+    "name": "Storelli",
+    "specialization": "Goalkeeper Impact Protection & Padded Apparel",
+    "country": "United States",
+    "summary": "Storelli engineers impact-absorbing goalkeeper protection using XRD foam technology across padded jerseys, 3/4 leggings, sliding shorts, and leg guards.",
+    "keyTechnologies": ["XRD Extreme Impact Protection", "BodyShield Compression", "Turf Burn Resistance"],
+    "buyingGuidance": "Ideal for goalkeepers training frequently on artificial turf or hard ground where hip, knee, and elbow impact protection matters most.",
+    "featured": true
+  },
+  {
+    "slug": "adidas",
+    "name": "Adidas",
+    "specialization": "Goalkeeper Gloves, Football Boots, Sportswear & Bags",
+    "country": "Germany",
+    "summary": "Adidas spans the entire football pitch—from Predator goalkeeper gloves with URG latex to Copa, Predator, and F50 football boots, Samba indoor shoes, and Tiro training apparel.",
+    "keyTechnologies": ["URG 2.0 / URG 3.0 Latex", "Zone Skin", "AEROREADY", "Samba Indoor Outsole"],
+    "buyingGuidance": "Look for Predator Pro or Competition for matchdays, Predator Training for daily repetition, and Tiro/Defender lines for teamwear and kit transport.",
+    "featured": true
+  },
+  {
+    "slug": "nike",
+    "name": "Nike",
+    "specialization": "Goalkeeper Gloves, Football Boots & Dri-FIT Sportswear",
+    "country": "United States",
+    "summary": "Nike combines Vapor Grip3 goalkeeper gloves with Mercurial, Phantom, and Tiempo boots and Dri-FIT Academy training apparel.",
+    "keyTechnologies": ["Grip3 Wrap", "All Conditions Control (ACC)", "Dri-FIT Moisture Management"],
+    "buyingGuidance": "Nike Academy Dri-FIT tops provide lightweight training comfort, while Grip3 gloves wrap the thumb, index, and pinky for secure catching.",
+    "featured": true
+  },
+  {
+    "slug": "puma",
+    "name": "Puma",
+    "specialization": "Football Boots & Goalkeeper Equipment",
+    "country": "Germany",
+    "summary": "Puma delivers agile football footwear through its Future and Ultra silos alongside lightweight goalkeeper gloves for modern sweeper-keepers.",
+    "keyTechnologies": ["FUZIONFIT360", "PWRTAPE", "SPEEDPLATE Outsole", "GripControl Skin"],
+    "buyingGuidance": "Puma Future suits wider or adaptable foot shapes with FUZIONFIT360 compression, while Ultra targets lightweight linear speed.",
+    "featured": true
+  },
+  {
+    "slug": "under-armour",
+    "name": "Under Armour",
+    "specialization": "Compression Base Layers & Performance Sportswear",
+    "country": "United States",
+    "summary": "Under Armour sets the standard for athletic base layers with HeatGear for warm conditions, ColdGear for winter training, and UA Tech 2.0 training shirts.",
+    "keyTechnologies": ["HeatGear", "ColdGear", "UA Tech Moisture Wicking"],
+    "buyingGuidance": "Pair HeatGear compression under match jerseys in mild weather and switch to ColdGear mock-necks for winter evening sessions.",
+    "featured": true
+  },
+  {
+    "slug": "asics",
+    "name": "ASICS",
+    "specialization": "Running, Conditioning & Court Footwear",
+    "country": "Japan",
+    "summary": "ASICS engineers stability and cushioned running footwear such as the Gel-Excite and Gel-Venture series for off-pitch conditioning, agility, and recovery runs.",
+    "keyTechnologies": ["GEL Cushioning", "AMPLIFOAM+", "Guidance Line"],
+    "buyingGuidance": "Use cushioned running shoes like Gel-Excite for road conditioning and fitness blocks rather than football cleats on hard surfaces.",
+    "featured": true
+  },
+  {
+    "slug": "sklz",
+    "name": "SKLZ",
+    "specialization": "Agility, Footwork & Goalkeeper Training Equipment",
+    "country": "United States",
+    "summary": "SKLZ builds dedicated athletic training tools including speed ladders, agility cones, and rebounders used by goalkeeper coaches and academies.",
+    "keyTechnologies": ["Quick-Ladder Footwork Systems", "High-Visibility Training Cones"],
+    "buyingGuidance": "Essential for developing goalkeeper set-position footwork, lateral shuffle speed, and explosive first-step reaction.",
+    "featured": false
+  }
+]

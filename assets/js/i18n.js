@@ -206,12 +206,11 @@
   }
 
   function buildSwitcher() {
-    var actions = document.querySelector('.nav-actions');
-    if (!actions || document.getElementById('langSwitcher')) return;
-    var wrap = document.createElement('div');
-    wrap.className = 'lang-switch';
+    var mount = document.getElementById('langMount') || document.querySelector('.nav-actions');
+    if (!mount || document.getElementById('langSwitcher')) return;
     var select = document.createElement('select');
     select.id = 'langSwitcher';
+    select.className = 'utility-select';
     select.setAttribute('aria-label', t('a11y.language', 'Choose language'));
     Object.keys(LOCALES).forEach(function (code) {
       var opt = document.createElement('option');
@@ -221,11 +220,7 @@
       select.appendChild(opt);
     });
     select.addEventListener('change', function () { setLang(select.value); });
-    wrap.appendChild(select);
-    // Place before the hamburger so it reads logically on every breakpoint.
-    var menuBtn = actions.querySelector('.menu-btn');
-    if (menuBtn) actions.insertBefore(wrap, menuBtn);
-    else actions.appendChild(wrap);
+    mount.appendChild(select);
   }
 
   function setLang(lang) {
@@ -279,6 +274,7 @@
   window.S1GK_I18N = {
     t: t,
     setLang: setLang,
+    getLang: function () { return current; },
     get lang() { return current; },
     locales: LOCALES,
     formatCurrency: formatCurrency,
