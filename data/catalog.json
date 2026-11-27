@@ -7,21 +7,42 @@
     "model": "Attrakt RE:GRIP",
     "productType": "Goalkeeper Gloves",
     "primaryCategory": "goalkeeping",
-    "secondaryCategories": ["match-gloves", "negative-cut-gloves"],
-    "attributes": ["Match", "Dual-layer latex", "High grip"],
+    "secondaryCategories": [
+      "match-gloves",
+      "negative-cut-gloves"
+    ],
+    "attributes": [
+      "Match",
+      "Dual-layer latex",
+      "High grip"
+    ],
     "gender": "Unisex",
     "ageGroup": "Adult",
     "skillLevel": "Match / Elite",
     "sport": "Football",
-    "sizes": ["7", "8", "9", "10", "11"],
-    "colors": ["White / Blue / Black"],
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "colors": [
+      "White / Blue / Black"
+    ],
     "materials": "RE:GRIP dual-layer latex foam, breathable mesh backhand",
     "technology": "RE:GRIP Two-Layer Latex",
     "gloveCut": "Evolution Negative Cut",
     "fingerProtection": "None",
-    "playingSurface": ["Natural Grass", "Artificial Grass"],
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
     "soleType": null,
-    "weatherSuitability": ["Dry", "All-Weather"],
+    "weatherSuitability": [
+      "Dry",
+      "All-Weather"
+    ],
     "editorialDescription": "Built with Reusch's dual-layer RE:GRIP latex system, pairing an outer match-grip layer with an abrasion-resistant infinity base layer as the palm wears.",
     "buyingAdvice": "Ideal for goalkeepers who play both matches and frequent training sessions and want match-level tackiness with extended palm lifespan.",
     "specifications": {
@@ -43,8 +64,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": true,
-    "relatedProducts": ["reusch-attrakt-infinity", "uhlsport-comfort-absolutgrip"],
-    "relatedGuides": ["how-to-choose-goalkeeper-gloves", "understanding-goalkeeper-glove-latex"],
+    "relatedProducts": [
+      "reusch-attrakt-infinity",
+      "uhlsport-comfort-absolutgrip"
+    ],
+    "relatedGuides": [
+      "how-to-choose-goalkeeper-gloves",
+      "understanding-goalkeeper-glove-latex"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -57,21 +84,42 @@
     "model": "Attrakt Infinity",
     "productType": "Goalkeeper Gloves",
     "primaryCategory": "goalkeeping",
-    "secondaryCategories": ["training-gloves", "artificial-grass-gloves"],
-    "attributes": ["Artificial Grass", "Abrasion Resistant", "Training"],
+    "secondaryCategories": [
+      "training-gloves",
+      "artificial-grass-gloves"
+    ],
+    "attributes": [
+      "Artificial Grass",
+      "Abrasion Resistant",
+      "Training"
+    ],
     "gender": "Unisex",
     "ageGroup": "Adult",
     "skillLevel": "Academy / Match",
     "sport": "Football",
-    "sizes": ["7", "8", "9", "10", "11"],
-    "colors": ["Black / Gold"],
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "colors": [
+      "Black / Gold"
+    ],
     "materials": "Reusch Grip Infinity high-density latex, textile backhand",
     "technology": "Grip Infinity Abrasion Resistance",
     "gloveCut": "Expanse Cut",
     "fingerProtection": "None",
-    "playingSurface": ["Artificial Grass", "Hard Ground"],
+    "playingSurface": [
+      "Artificial Grass",
+      "Hard Ground"
+    ],
     "soleType": null,
-    "weatherSuitability": ["Dry", "All-Weather"],
+    "weatherSuitability": [
+      "Dry",
+      "All-Weather"
+    ],
     "editorialDescription": "Engineered specifically for artificial turf and abrasive pitches, the Reusch Attrakt Infinity uses high-density Grip Infinity latex for maximum longevity.",
     "buyingAdvice": "Choose this model if you train 3+ times per week on 3G/4G turf and want to prevent premature palm shredding.",
     "specifications": {
@@ -93,8 +141,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": true,
-    "relatedProducts": ["reusch-attrakt-regrip", "adidas-predator-training-adult"],
-    "relatedGuides": ["goalkeeper-gloves-for-artificial-grass", "preventing-premature-goalkeeper-glove-wear"],
+    "relatedProducts": [
+      "reusch-attrakt-regrip",
+      "adidas-predator-training-adult"
+    ],
+    "relatedGuides": [
+      "goalkeeper-gloves-for-artificial-grass",
+      "preventing-premature-goalkeeper-glove-wear"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -107,21 +161,42 @@
     "model": "Pure Contact Gold X",
     "productType": "Goalkeeper Gloves",
     "primaryCategory": "goalkeeping",
-    "secondaryCategories": ["match-gloves", "negative-cut-gloves", "wet-weather-gloves"],
-    "attributes": ["Pro Match", "Second-Skin Fit", "Gold X Latex"],
+    "secondaryCategories": [
+      "match-gloves",
+      "negative-cut-gloves",
+      "wet-weather-gloves"
+    ],
+    "attributes": [
+      "Pro Match",
+      "Second-Skin Fit",
+      "Gold X Latex"
+    ],
     "gender": "Unisex",
     "ageGroup": "Adult",
     "skillLevel": "Elite / Match",
     "sport": "Football",
-    "sizes": ["7", "8", "9", "10", "11"],
-    "colors": ["White / Gold"],
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "colors": [
+      "White / Gold"
+    ],
     "materials": "Grip Gold X German latex, FreeFlex neoprene backhand",
     "technology": "Grip Gold X + AdaptiveFlex Closure",
     "gloveCut": "Evolution Negative Cut",
     "fingerProtection": "None",
-    "playingSurface": ["Natural Grass"],
+    "playingSurface": [
+      "Natural Grass"
+    ],
     "soleType": null,
-    "weatherSuitability": ["Dry", "Wet Weather"],
+    "weatherSuitability": [
+      "Dry",
+      "Wet Weather"
+    ],
     "editorialDescription": "A lightweight, second-skin match glove pairing Reusch's stickiest Grip Gold X latex with an AdaptiveFlex neoprene wrist system.",
     "buyingAdvice": "Best reserved for matchdays on natural grass where pure catching tackiness and close ball feel are the top priorities.",
     "specifications": {
@@ -143,8 +218,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": true,
-    "relatedProducts": ["reusch-pure-contact-fusion", "adidas-predator-pro"],
-    "relatedGuides": ["match-gloves-versus-training-gloves", "goalkeeper-gloves-for-wet-weather"],
+    "relatedProducts": [
+      "reusch-pure-contact-fusion",
+      "adidas-predator-pro"
+    ],
+    "relatedGuides": [
+      "match-gloves-versus-training-gloves",
+      "goalkeeper-gloves-for-wet-weather"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -157,21 +238,43 @@
     "model": "Pure Contact Fusion",
     "productType": "Goalkeeper Gloves",
     "primaryCategory": "goalkeeping",
-    "secondaryCategories": ["match-gloves", "wet-weather-gloves", "negative-cut-gloves"],
-    "attributes": ["All-Weather", "Second-Skin", "Match"],
+    "secondaryCategories": [
+      "match-gloves",
+      "wet-weather-gloves",
+      "negative-cut-gloves"
+    ],
+    "attributes": [
+      "All-Weather",
+      "Second-Skin",
+      "Match"
+    ],
     "gender": "Unisex",
     "ageGroup": "Adult",
     "skillLevel": "Elite / Match",
     "sport": "Football",
-    "sizes": ["7", "8", "9", "10", "11"],
-    "colors": ["Blue / Black"],
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "colors": [
+      "Blue / Black"
+    ],
     "materials": "Grip Fusion latex, neoprene one-piece backhand",
     "technology": "Reusch Grip Fusion All-Weather",
     "gloveCut": "Evolution Negative Cut",
     "fingerProtection": "None",
-    "playingSurface": ["Natural Grass", "Artificial Grass"],
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
     "soleType": null,
-    "weatherSuitability": ["Wet Weather", "All-Weather"],
+    "weatherSuitability": [
+      "Wet Weather",
+      "All-Weather"
+    ],
     "editorialDescription": "Combines a tight-fitting FreeFlex neoprene chassis with Reusch Grip Fusion latex engineered for reliable handling in rain and dry conditions alike.",
     "buyingAdvice": "A strong matchday choice for keepers playing in unpredictable climates where rain can hit mid-match.",
     "specifications": {
@@ -193,8 +296,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": false,
-    "relatedProducts": ["reusch-pure-contact-gold-x", "reusch-attrakt-freegel-orthotec"],
-    "relatedGuides": ["goalkeeper-gloves-for-wet-weather", "negative-cut-versus-roll-finger-gloves"],
+    "relatedProducts": [
+      "reusch-pure-contact-gold-x",
+      "reusch-attrakt-freegel-orthotec"
+    ],
+    "relatedGuides": [
+      "goalkeeper-gloves-for-wet-weather",
+      "negative-cut-versus-roll-finger-gloves"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -207,21 +316,42 @@
     "model": "Attrakt Freegel Fusion Ortho-Tec",
     "productType": "Goalkeeper Gloves",
     "primaryCategory": "goalkeeping",
-    "secondaryCategories": ["finger-protection-gloves", "match-gloves"],
-    "attributes": ["Finger Protection", "Removable Spines", "Freegel Punching"],
+    "secondaryCategories": [
+      "finger-protection-gloves",
+      "match-gloves"
+    ],
+    "attributes": [
+      "Finger Protection",
+      "Removable Spines",
+      "Freegel Punching"
+    ],
     "gender": "Unisex",
     "ageGroup": "Adult",
     "skillLevel": "Match / Elite",
     "sport": "Football",
-    "sizes": ["7", "8", "9", "10", "11"],
-    "colors": ["White / Black / Red"],
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "colors": [
+      "White / Black / Red"
+    ],
     "materials": "Grip Fusion latex, Freegel silicone backhand, Ortho-Tec spines",
     "technology": "Ortho-Tec Removable Finger Spines + Freegel",
     "gloveCut": "Evolution Negative Cut",
     "fingerProtection": "Removable Spines",
-    "playingSurface": ["Natural Grass", "Artificial Grass"],
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
     "soleType": null,
-    "weatherSuitability": ["All-Weather", "Wet Weather"],
+    "weatherSuitability": [
+      "All-Weather",
+      "Wet Weather"
+    ],
     "editorialDescription": "Features five individually removable Ortho-Tec finger protection spines, a flexible Freegel silicone punching zone, and all-weather Fusion latex.",
     "buyingAdvice": "Recommended for keepers recovering from finger sprains or wanting customizable hyperextension protection without sacrificing palm grip.",
     "specifications": {
@@ -243,8 +373,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": true,
-    "relatedProducts": ["reusch-pure-contact-fusion", "uhlsport-comfort-absolutgrip"],
-    "relatedGuides": ["finger-protection-goalkeeper-gloves", "how-to-choose-goalkeeper-gloves"],
+    "relatedProducts": [
+      "reusch-pure-contact-fusion",
+      "uhlsport-comfort-absolutgrip"
+    ],
+    "relatedGuides": [
+      "finger-protection-goalkeeper-gloves",
+      "how-to-choose-goalkeeper-gloves"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -257,21 +393,42 @@
     "model": "Comfort Absolutgrip",
     "productType": "Goalkeeper Gloves",
     "primaryCategory": "goalkeeping",
-    "secondaryCategories": ["match-gloves", "flat-palm-gloves"],
-    "attributes": ["Absolutgrip Latex", "Classic Fit", "All-Weather"],
+    "secondaryCategories": [
+      "match-gloves",
+      "flat-palm-gloves"
+    ],
+    "attributes": [
+      "Absolutgrip Latex",
+      "Classic Fit",
+      "All-Weather"
+    ],
     "gender": "Unisex",
     "ageGroup": "Adult",
     "skillLevel": "Match / Academy",
     "sport": "Football",
-    "sizes": ["7", "8", "9", "10", "11"],
-    "colors": ["Black / White / Fluo"],
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "colors": [
+      "Black / White / Fluo"
+    ],
     "materials": "Patented Absolutgrip latex, textile body, EVA rebound zone",
     "technology": "Absolutgrip + Embossed Rebound Zone",
     "gloveCut": "Classic (Flat Palm)",
     "fingerProtection": "None",
-    "playingSurface": ["Natural Grass", "Artificial Grass"],
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
     "soleType": null,
-    "weatherSuitability": ["Dry", "Wet Weather"],
+    "weatherSuitability": [
+      "Dry",
+      "Wet Weather"
+    ],
     "editorialDescription": "Built with Uhlsport's renowned Absolutgrip latex in a classic flat-palm cut that maximizes catching surface area and comfort.",
     "buyingAdvice": "Great for keepers who prefer a slightly roomier classic fit with reliable grip across dry and damp pitches.",
     "specifications": {
@@ -293,8 +450,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": true,
-    "relatedProducts": ["uhlsport-comfort-absolutgrip-hn", "uhlsport-speed-contact-soft"],
-    "relatedGuides": ["flat-palm-goalkeeper-gloves-explained", "how-to-choose-goalkeeper-gloves"],
+    "relatedProducts": [
+      "uhlsport-comfort-absolutgrip-hn",
+      "uhlsport-speed-contact-soft"
+    ],
+    "relatedGuides": [
+      "flat-palm-goalkeeper-gloves-explained",
+      "how-to-choose-goalkeeper-gloves"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -307,21 +470,42 @@
     "model": "Comfort Absolutgrip HN",
     "productType": "Goalkeeper Gloves",
     "primaryCategory": "goalkeeping",
-    "secondaryCategories": ["match-gloves", "negative-cut-gloves"],
-    "attributes": ["Half-Negative Cut", "Dual Fix System", "Absolutgrip"],
+    "secondaryCategories": [
+      "match-gloves",
+      "negative-cut-gloves"
+    ],
+    "attributes": [
+      "Half-Negative Cut",
+      "Dual Fix System",
+      "Absolutgrip"
+    ],
     "gender": "Unisex",
     "ageGroup": "Adult",
     "skillLevel": "Match / Elite",
     "sport": "Football",
-    "sizes": ["7", "8", "9", "10", "11"],
-    "colors": ["Black / White"],
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "colors": [
+      "Black / White"
+    ],
     "materials": "Absolutgrip latex, breathable textile, Dual Fix wrist closure",
     "technology": "Half-Negative Cut + Dual Fix System",
     "gloveCut": "Half-Negative (HN)",
     "fingerProtection": "None",
-    "playingSurface": ["Natural Grass", "Artificial Grass"],
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
     "soleType": null,
-    "weatherSuitability": ["Dry", "Wet Weather"],
+    "weatherSuitability": [
+      "Dry",
+      "Wet Weather"
+    ],
     "editorialDescription": "Pairs Uhlsport's balanced Absolutgrip latex with a snug Half-Negative cut and the Dual Fix two-wing wrist closure system.",
     "buyingAdvice": "Ideal for keepers wanting a tighter finger feel than a classic flat palm while keeping high wrist stability.",
     "specifications": {
@@ -343,8 +527,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": false,
-    "relatedProducts": ["uhlsport-comfort-absolutgrip", "reusch-attrakt-regrip"],
-    "relatedGuides": ["negative-cut-versus-roll-finger-gloves", "goalkeeper-glove-sizing-guide"],
+    "relatedProducts": [
+      "uhlsport-comfort-absolutgrip",
+      "reusch-attrakt-regrip"
+    ],
+    "relatedGuides": [
+      "negative-cut-versus-roll-finger-gloves",
+      "goalkeeper-glove-sizing-guide"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -357,21 +547,43 @@
     "model": "Speed Contact Soft",
     "productType": "Goalkeeper Gloves",
     "primaryCategory": "goalkeeping",
-    "secondaryCategories": ["training-gloves", "junior-goalkeeper-gloves"],
-    "attributes": ["Training", "Soft Latex", "Beginner Friendly"],
+    "secondaryCategories": [
+      "training-gloves",
+      "junior-goalkeeper-gloves"
+    ],
+    "attributes": [
+      "Training",
+      "Soft Latex",
+      "Beginner Friendly"
+    ],
     "gender": "Unisex",
     "ageGroup": "Youth / Adult",
     "skillLevel": "Beginner / Academy",
     "sport": "Football",
-    "sizes": ["5", "6", "7", "8", "9", "10"],
-    "colors": ["White / Black / Fluo"],
+    "sizes": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "colors": [
+      "White / Black / Fluo"
+    ],
     "materials": "Uhlsport Soft latex, breathable textile backhand",
     "technology": "Soft Grip Latex + Classic Cut",
     "gloveCut": "Classic (Flat Palm)",
     "fingerProtection": "None",
-    "playingSurface": ["Natural Grass", "Artificial Grass"],
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
     "soleType": null,
-    "weatherSuitability": ["Dry", "All-Weather"],
+    "weatherSuitability": [
+      "Dry",
+      "All-Weather"
+    ],
     "editorialDescription": "An accessible, cushioned training glove designed for developing keepers and high-volume practice sessions.",
     "buyingAdvice": "Well suited for academy and recreational goalkeepers building handling fundamentals.",
     "specifications": {
@@ -393,8 +605,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": false,
-    "relatedProducts": ["adidas-predator-training-junior", "adidas-predator-training-adult"],
-    "relatedGuides": ["goalkeeper-gloves-for-beginners", "choosing-junior-goalkeeper-gloves"],
+    "relatedProducts": [
+      "adidas-predator-training-junior",
+      "adidas-predator-training-adult"
+    ],
+    "relatedGuides": [
+      "goalkeeper-gloves-for-beginners",
+      "choosing-junior-goalkeeper-gloves"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -407,21 +625,41 @@
     "model": "Predator Pro",
     "productType": "Goalkeeper Gloves",
     "primaryCategory": "goalkeeping",
-    "secondaryCategories": ["match-gloves", "negative-cut-gloves"],
-    "attributes": ["URG 2.0 Latex", "Strapless Entry", "Pro Match"],
+    "secondaryCategories": [
+      "match-gloves",
+      "negative-cut-gloves"
+    ],
+    "attributes": [
+      "URG 2.0 Latex",
+      "Strapless Entry",
+      "Pro Match"
+    ],
     "gender": "Unisex",
     "ageGroup": "Adult",
     "skillLevel": "Elite / Match",
     "sport": "Football",
-    "sizes": ["7", "8", "9", "10", "11"],
-    "colors": ["Solar Orange / Black"],
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "colors": [
+      "Solar Orange / Black"
+    ],
     "materials": "URG 2.0 latex palm, knitted backhand with silicone grip elements",
     "technology": "URG 2.0 + High-Definition Grip Backhand",
     "gloveCut": "Negative Cut",
     "fingerProtection": "None",
-    "playingSurface": ["Natural Grass"],
+    "playingSurface": [
+      "Natural Grass"
+    ],
     "soleType": null,
-    "weatherSuitability": ["Dry", "Wet Weather"],
+    "weatherSuitability": [
+      "Dry",
+      "Wet Weather"
+    ],
     "editorialDescription": "Adidas's flagship matchday silhouette featuring URG 2.0 latex, a close-fitting negative cut, and textured silicone backhand elements for confident punching.",
     "buyingAdvice": "Save URG 2.0 latex for matchdays; rinse after use to preserve grip.",
     "specifications": {
@@ -443,8 +681,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": true,
-    "relatedProducts": ["adidas-predator-competition", "reusch-pure-contact-gold-x"],
-    "relatedGuides": ["match-gloves-versus-training-gloves", "how-to-wash-goalkeeper-gloves"],
+    "relatedProducts": [
+      "adidas-predator-competition",
+      "reusch-pure-contact-gold-x"
+    ],
+    "relatedGuides": [
+      "match-gloves-versus-training-gloves",
+      "how-to-wash-goalkeeper-gloves"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -457,21 +701,42 @@
     "model": "Predator Competition",
     "productType": "Goalkeeper Gloves",
     "primaryCategory": "goalkeeping",
-    "secondaryCategories": ["match-gloves", "negative-cut-gloves"],
-    "attributes": ["URG 2.0", "Half-Wrap Strap", "Matchday"],
+    "secondaryCategories": [
+      "match-gloves",
+      "negative-cut-gloves"
+    ],
+    "attributes": [
+      "URG 2.0",
+      "Half-Wrap Strap",
+      "Matchday"
+    ],
     "gender": "Unisex",
     "ageGroup": "Adult",
     "skillLevel": "Match",
     "sport": "Football",
-    "sizes": ["7", "8", "9", "10", "11"],
-    "colors": ["Team Navy / White / Volt"],
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "colors": [
+      "Team Navy / White / Volt"
+    ],
     "materials": "URG 2.0 latex, knitted backhand, half-wrap wrist strap",
     "technology": "URG 2.0 + Half-Wrap Wrist Strap",
     "gloveCut": "Negative Cut",
     "fingerProtection": "None",
-    "playingSurface": ["Natural Grass", "Artificial Grass"],
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
     "soleType": null,
-    "weatherSuitability": ["Dry", "All-Weather"],
+    "weatherSuitability": [
+      "Dry",
+      "All-Weather"
+    ],
     "editorialDescription": "Delivers Predator Pro's URG 2.0 match latex paired with an adjustable half-wrap wrist strap for keepers who prefer locked-in wrist security.",
     "buyingAdvice": "An excellent matchday option if you prefer a traditional adjustable strap over a strapless knit entry.",
     "specifications": {
@@ -493,8 +758,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": false,
-    "relatedProducts": ["adidas-predator-pro", "adidas-predator-training-adult"],
-    "relatedGuides": ["how-to-choose-goalkeeper-gloves", "negative-cut-versus-roll-finger-gloves"],
+    "relatedProducts": [
+      "adidas-predator-pro",
+      "adidas-predator-training-adult"
+    ],
+    "relatedGuides": [
+      "how-to-choose-goalkeeper-gloves",
+      "negative-cut-versus-roll-finger-gloves"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -507,21 +778,42 @@
     "model": "Predator Training",
     "productType": "Goalkeeper Gloves",
     "primaryCategory": "goalkeeping",
-    "secondaryCategories": ["training-gloves", "flat-palm-gloves"],
-    "attributes": ["Training", "Soft Grip", "Durable"],
+    "secondaryCategories": [
+      "training-gloves",
+      "flat-palm-gloves"
+    ],
+    "attributes": [
+      "Training",
+      "Soft Grip",
+      "Durable"
+    ],
     "gender": "Unisex",
     "ageGroup": "Adult",
     "skillLevel": "Beginner / Academy",
     "sport": "Football",
-    "sizes": ["7", "8", "9", "10", "11"],
-    "colors": ["Black / Solar Red"],
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "colors": [
+      "Black / Solar Red"
+    ],
     "materials": "Soft Grip latex palm, EVA cushioning, synthetic backhand",
     "technology": "Soft Grip Durable Training Palm",
     "gloveCut": "Positive (Flat) Cut",
     "fingerProtection": "None",
-    "playingSurface": ["Artificial Grass", "Natural Grass"],
+    "playingSurface": [
+      "Artificial Grass",
+      "Natural Grass"
+    ],
     "soleType": null,
-    "weatherSuitability": ["Dry", "All-Weather"],
+    "weatherSuitability": [
+      "Dry",
+      "All-Weather"
+    ],
     "editorialDescription": "Built for daily training repetition with durable Soft Grip latex and a comfortable positive cut for relaxed finger movement.",
     "buyingAdvice": "Pair this training glove with a match glove so you don't burn through expensive match latex during weeknight drills.",
     "specifications": {
@@ -543,8 +835,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": false,
-    "relatedProducts": ["reusch-attrakt-infinity", "adidas-predator-training-junior"],
-    "relatedGuides": ["match-gloves-versus-training-gloves", "building-a-goalkeeper-kit-on-a-budget"],
+    "relatedProducts": [
+      "reusch-attrakt-infinity",
+      "adidas-predator-training-junior"
+    ],
+    "relatedGuides": [
+      "match-gloves-versus-training-gloves",
+      "building-a-goalkeeper-kit-on-a-budget"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -557,21 +855,41 @@
     "model": "Predator Training Junior",
     "productType": "Goalkeeper Gloves",
     "primaryCategory": "goalkeeping",
-    "secondaryCategories": ["junior-goalkeeper-gloves", "training-gloves"],
-    "attributes": ["Junior", "Soft Grip", "Easy Closure"],
+    "secondaryCategories": [
+      "junior-goalkeeper-gloves",
+      "training-gloves"
+    ],
+    "attributes": [
+      "Junior",
+      "Soft Grip",
+      "Easy Closure"
+    ],
     "gender": "Unisex",
     "ageGroup": "Junior",
     "skillLevel": "Beginner / Academy",
     "sport": "Football",
-    "sizes": ["4", "5", "6", "7"],
-    "colors": ["Solar Red / Black"],
+    "sizes": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "colors": [
+      "Solar Red / Black"
+    ],
     "materials": "Soft Grip latex palm, flexible synthetic backhand",
     "technology": "Junior Soft Grip Palm",
     "gloveCut": "Positive (Flat) Cut",
     "fingerProtection": "None",
-    "playingSurface": ["Natural Grass", "Artificial Grass"],
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
     "soleType": null,
-    "weatherSuitability": ["Dry", "All-Weather"],
+    "weatherSuitability": [
+      "Dry",
+      "All-Weather"
+    ],
     "editorialDescription": "Youth-proportioned Predator training gloves offering cushioned ball impact and durable grip for young academy and grassroots goalkeepers.",
     "buyingAdvice": "Great starter glove for junior keepers aged 7–13 learning catching technique and diving confidence.",
     "specifications": {
@@ -593,8 +911,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": true,
-    "relatedProducts": ["uhlsport-speed-contact-soft", "adidas-tiro-24-pants-junior"],
-    "relatedGuides": ["choosing-junior-goalkeeper-gloves", "goalkeeper-equipment-checklist-for-parents"],
+    "relatedProducts": [
+      "uhlsport-speed-contact-soft",
+      "adidas-tiro-24-pants-junior"
+    ],
+    "relatedGuides": [
+      "choosing-junior-goalkeeper-gloves",
+      "goalkeeper-equipment-checklist-for-parents"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -607,21 +931,41 @@
     "model": "BodyShield GK Undershirt",
     "productType": "Padded Protection",
     "primaryCategory": "goalkeeping",
-    "secondaryCategories": ["padded-protection", "base-layers"],
-    "attributes": ["XRD Padding", "Rib & Elbow Protection", "Compression"],
+    "secondaryCategories": [
+      "padded-protection",
+      "base-layers"
+    ],
+    "attributes": [
+      "XRD Padding",
+      "Rib & Elbow Protection",
+      "Compression"
+    ],
     "gender": "Unisex",
     "ageGroup": "Adult",
     "skillLevel": "Academy / Match / Elite",
     "sport": "Football",
-    "sizes": ["S", "M", "L", "XL"],
-    "colors": ["Black"],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black"
+    ],
     "materials": "Poron XRD impact-absorbing foam, moisture-wicking compression fabric",
     "technology": "XRD Extreme Impact Protection",
     "gloveCut": null,
     "fingerProtection": null,
-    "playingSurface": ["Artificial Grass", "Natural Grass", "Hard Ground"],
+    "playingSurface": [
+      "Artificial Grass",
+      "Natural Grass",
+      "Hard Ground"
+    ],
     "soleType": null,
-    "weatherSuitability": ["All-Weather"],
+    "weatherSuitability": [
+      "All-Weather"
+    ],
     "editorialDescription": "Heavy-duty padded compression undershirt engineered to absorb up to 90% of impact on ribs, shoulders, and elbows during aggressive dives.",
     "buyingAdvice": "Size for a snug compression fit so the elbow and rib pads stay aligned during lateral dives on turf.",
     "specifications": {
@@ -643,8 +987,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": true,
-    "relatedProducts": ["storelli-bodyshield-34-leggings", "storelli-bodyshield-leg-guards"],
-    "relatedGuides": ["goalkeeper-protection-and-base-layers", "goalkeeper-padded-trousers-explained"],
+    "relatedProducts": [
+      "storelli-bodyshield-34-leggings",
+      "storelli-bodyshield-leg-guards"
+    ],
+    "relatedGuides": [
+      "goalkeeper-protection-and-base-layers",
+      "goalkeeper-padded-trousers-explained"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -657,21 +1007,41 @@
     "model": "BodyShield 3/4 Leggings",
     "productType": "Padded Protection",
     "primaryCategory": "goalkeeping",
-    "secondaryCategories": ["goalkeeper-trousers", "padded-protection"],
-    "attributes": ["Hip & Knee Padding", "Turf Burn Protection", "3/4 Length"],
+    "secondaryCategories": [
+      "goalkeeper-trousers",
+      "padded-protection"
+    ],
+    "attributes": [
+      "Hip & Knee Padding",
+      "Turf Burn Protection",
+      "3/4 Length"
+    ],
     "gender": "Unisex",
     "ageGroup": "Adult",
     "skillLevel": "Academy / Match / Elite",
     "sport": "Football",
-    "sizes": ["S", "M", "L", "XL"],
-    "colors": ["Black"],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black"
+    ],
     "materials": "Poron XRD foam panels, abrasion-resistant compression stretch",
     "technology": "XRD Hip & Knee Impact Panels",
     "gloveCut": null,
     "fingerProtection": null,
-    "playingSurface": ["Artificial Grass", "Hard Ground", "Natural Grass"],
+    "playingSurface": [
+      "Artificial Grass",
+      "Hard Ground",
+      "Natural Grass"
+    ],
     "soleType": null,
-    "weatherSuitability": ["All-Weather"],
+    "weatherSuitability": [
+      "All-Weather"
+    ],
     "editorialDescription": "Three-quarter padded goalkeeper leggings designed to wear under match shorts, shielding hips, thighs, and knees from turf burn and hard landings.",
     "buyingAdvice": "A favorite for keepers who dislike bulky traditional padded pants but still want serious hip and knee protection on 3G/4G pitches.",
     "specifications": {
@@ -692,8 +1062,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": true,
-    "relatedProducts": ["storelli-bodyshield-ls-undershirt", "storelli-bodyshield-leg-guards"],
-    "relatedGuides": ["goalkeeper-padded-trousers-explained", "goalkeeper-protection-and-base-layers"],
+    "relatedProducts": [
+      "storelli-bodyshield-ls-undershirt",
+      "storelli-bodyshield-leg-guards"
+    ],
+    "relatedGuides": [
+      "goalkeeper-padded-trousers-explained",
+      "goalkeeper-protection-and-base-layers"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -706,21 +1082,40 @@
     "model": "BodyShield Leg Guards",
     "productType": "Protective Equipment",
     "primaryCategory": "football",
-    "secondaryCategories": ["shin-guards", "padded-protection"],
-    "attributes": ["Shin Guard Sleeves", "XRD Ankle/Shin Impact", "Compression"],
+    "secondaryCategories": [
+      "shin-guards",
+      "padded-protection"
+    ],
+    "attributes": [
+      "Shin Guard Sleeves",
+      "XRD Ankle/Shin Impact",
+      "Compression"
+    ],
     "gender": "Unisex",
     "ageGroup": "Youth / Adult",
     "skillLevel": "Academy / Match",
     "sport": "Football",
-    "sizes": ["S", "M", "L", "XL"],
-    "colors": ["Black"],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black"
+    ],
     "materials": "Compression sleeve with integrated XRD impact protection",
     "technology": "BodyShield Shin Guard Pocket + XRD",
     "gloveCut": null,
     "fingerProtection": null,
-    "playingSurface": ["Natural Grass", "Artificial Grass"],
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
     "soleType": null,
-    "weatherSuitability": ["All-Weather"],
+    "weatherSuitability": [
+      "All-Weather"
+    ],
     "editorialDescription": "Compression leg sleeves with built-in shin guard pockets and impact-absorbing side panels to protect ankles and lower legs in 1v1 challenges.",
     "buyingAdvice": "Eliminates shin guard shift during diving and quick footwork without needing tape.",
     "specifications": {
@@ -741,8 +1136,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": false,
-    "relatedProducts": ["storelli-bodyshield-34-leggings", "storelli-bodyshield-ls-undershirt"],
-    "relatedGuides": ["goalkeeper-protection-and-base-layers", "one-on-one-goalkeeper-training"],
+    "relatedProducts": [
+      "storelli-bodyshield-34-leggings",
+      "storelli-bodyshield-ls-undershirt"
+    ],
+    "relatedGuides": [
+      "goalkeeper-protection-and-base-layers",
+      "one-on-one-goalkeeper-training"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -755,21 +1156,46 @@
     "model": "Future Ultimate FG/AG",
     "productType": "Football Boots",
     "primaryCategory": "footwear",
-    "secondaryCategories": ["football", "firm-ground-football-boots", "artificial-ground-football-boots"],
-    "attributes": ["FUZIONFIT360", "PWRTAPE", "Wide-Foot Friendly"],
+    "secondaryCategories": [
+      "football",
+      "firm-ground-football-boots",
+      "artificial-ground-football-boots"
+    ],
+    "attributes": [
+      "FUZIONFIT360",
+      "PWRTAPE",
+      "Wide-Foot Friendly"
+    ],
     "gender": "Men",
     "ageGroup": "Adult",
     "skillLevel": "Elite / Match",
     "sport": "Football",
-    "sizes": ["8", "8.5", "9", "9.5", "10", "10.5", "11", "12"],
-    "colors": ["Multi / Black"],
+    "sizes": [
+      "8",
+      "8.5",
+      "9",
+      "9.5",
+      "10",
+      "10.5",
+      "11",
+      "12"
+    ],
+    "colors": [
+      "Multi / Black"
+    ],
     "materials": "FUZIONFIT360 dual-mesh upper, PEBA Dynamic Motion System outsole",
     "technology": "FUZIONFIT360 + PWRTAPE",
     "gloveCut": null,
     "fingerProtection": null,
-    "playingSurface": ["Natural Grass", "Artificial Grass"],
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
     "soleType": "FG/AG",
-    "weatherSuitability": ["Dry", "All-Weather"],
+    "weatherSuitability": [
+      "Dry",
+      "All-Weather"
+    ],
     "editorialDescription": "Adaptive, wide-foot-friendly match boots with FUZIONFIT360 compression and PWRTAPE support for explosive lateral push-offs and crisp ball distribution.",
     "buyingAdvice": "A top-tier boot choice for goalkeepers and outfield players with medium-to-wide feet who value stability during quick lateral steps.",
     "specifications": {
@@ -790,8 +1216,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": true,
-    "relatedProducts": ["puma-ultra-match-women", "puma-future-pro-junior"],
-    "relatedGuides": ["football-boots-for-goalkeepers", "football-boots-for-wide-feet"],
+    "relatedProducts": [
+      "puma-ultra-match-women",
+      "puma-future-pro-junior"
+    ],
+    "relatedGuides": [
+      "football-boots-for-goalkeepers",
+      "football-boots-for-wide-feet"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -804,21 +1236,46 @@
     "model": "Ultra Match Women FG/AG",
     "productType": "Football Boots",
     "primaryCategory": "footwear",
-    "secondaryCategories": ["football", "firm-ground-football-boots", "artificial-ground-football-boots"],
-    "attributes": ["Women's Fit", "SPEEDPLATE", "Lightweight"],
+    "secondaryCategories": [
+      "football",
+      "firm-ground-football-boots",
+      "artificial-ground-football-boots"
+    ],
+    "attributes": [
+      "Women's Fit",
+      "SPEEDPLATE",
+      "Lightweight"
+    ],
     "gender": "Women",
     "ageGroup": "Adult",
     "skillLevel": "Match / Academy",
     "sport": "Football",
-    "sizes": ["6", "6.5", "7", "7.5", "8", "8.5", "9", "9.5"],
-    "colors": ["Team Violet / Black"],
+    "sizes": [
+      "6",
+      "6.5",
+      "7",
+      "7.5",
+      "8",
+      "8.5",
+      "9",
+      "9.5"
+    ],
+    "colors": [
+      "Team Violet / Black"
+    ],
     "materials": "Lightweight mesh upper with GripControl skin, TPU SPEEDPLATE",
     "technology": "TPU SPEEDPLATE + GripControl Skin",
     "gloveCut": null,
     "fingerProtection": null,
-    "playingSurface": ["Natural Grass", "Artificial Grass"],
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
     "soleType": "FG/AG",
-    "weatherSuitability": ["Dry", "All-Weather"],
+    "weatherSuitability": [
+      "Dry",
+      "All-Weather"
+    ],
     "editorialDescription": "Engineered on a women's-specific last with a dual-density TPU SPEEDPLATE outsole for rapid acceleration on both firm grass and artificial turf.",
     "buyingAdvice": "Designed specifically for female athletes seeking lightweight responsiveness and a secure heel lock.",
     "specifications": {
@@ -839,8 +1296,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": true,
-    "relatedProducts": ["puma-future-ultimate-fg", "asics-gel-excite-10-women"],
-    "relatedGuides": ["choosing-football-boots-by-playing-surface", "goalkeeper-equipment-for-female-players"],
+    "relatedProducts": [
+      "puma-future-ultimate-fg",
+      "asics-gel-excite-10-women"
+    ],
+    "relatedGuides": [
+      "choosing-football-boots-by-playing-surface",
+      "goalkeeper-equipment-for-female-players"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -853,21 +1316,44 @@
     "model": "Future Pro Junior FG/AG",
     "productType": "Football Boots",
     "primaryCategory": "footwear",
-    "secondaryCategories": ["football", "junior-footwear", "firm-ground-football-boots"],
-    "attributes": ["Junior", "NanoGrip Sockliner", "FG/AG"],
+    "secondaryCategories": [
+      "football",
+      "junior-footwear",
+      "firm-ground-football-boots"
+    ],
+    "attributes": [
+      "Junior",
+      "NanoGrip Sockliner",
+      "FG/AG"
+    ],
     "gender": "Unisex",
     "ageGroup": "Junior",
     "skillLevel": "Academy / Match",
     "sport": "Football",
-    "sizes": ["1Y", "2Y", "3Y", "4Y", "5Y", "6Y"],
-    "colors": ["Black / White"],
+    "sizes": [
+      "1Y",
+      "2Y",
+      "3Y",
+      "4Y",
+      "5Y",
+      "6Y"
+    ],
+    "colors": [
+      "Black / White"
+    ],
     "materials": "Dual-layer engineered mesh, 3D grip zones, FG/AG outsole",
     "technology": "3D Grip Zones + NanoGrip Sockliner",
     "gloveCut": null,
     "fingerProtection": null,
-    "playingSurface": ["Natural Grass", "Artificial Grass"],
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
     "soleType": "FG/AG",
-    "weatherSuitability": ["Dry", "All-Weather"],
+    "weatherSuitability": [
+      "Dry",
+      "All-Weather"
+    ],
     "editorialDescription": "Youth match-level football boots combining adaptive upper support with a hybrid FG/AG stud configuration for grass and modern 3G/4G turf.",
     "buyingAdvice": "Check stud compatibility with your local academy pitch; FG/AG plates offer safer versatility than aggressive bladed FG studs.",
     "specifications": {
@@ -888,8 +1374,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": false,
-    "relatedProducts": ["puma-future-play-junior", "adidas-predator-club-sala-junior"],
-    "relatedGuides": ["choosing-junior-football-boots", "firm-ground-versus-artificial-ground-boots"],
+    "relatedProducts": [
+      "puma-future-play-junior",
+      "adidas-predator-club-sala-junior"
+    ],
+    "relatedGuides": [
+      "choosing-junior-football-boots",
+      "firm-ground-versus-artificial-ground-boots"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -902,21 +1394,46 @@
     "model": "Future Play Junior FG/AG",
     "productType": "Football Boots",
     "primaryCategory": "footwear",
-    "secondaryCategories": ["football", "junior-footwear", "firm-ground-football-boots"],
-    "attributes": ["Junior", "Beginner Friendly", "Stretchy Collar"],
+    "secondaryCategories": [
+      "football",
+      "junior-footwear",
+      "firm-ground-football-boots"
+    ],
+    "attributes": [
+      "Junior",
+      "Beginner Friendly",
+      "Stretchy Collar"
+    ],
     "gender": "Unisex",
     "ageGroup": "Junior",
     "skillLevel": "Beginner / Academy",
     "sport": "Football",
-    "sizes": ["11C", "12C", "13C", "1Y", "2Y", "3Y", "4Y", "5Y"],
-    "colors": ["Multi / Black"],
+    "sizes": [
+      "11C",
+      "12C",
+      "13C",
+      "1Y",
+      "2Y",
+      "3Y",
+      "4Y",
+      "5Y"
+    ],
+    "colors": [
+      "Multi / Black"
+    ],
     "materials": "Soft synthetic upper, stretchy collar, TPU FG/AG plate",
     "technology": "Easy-Entry Stretchy Collar",
     "gloveCut": null,
     "fingerProtection": null,
-    "playingSurface": ["Natural Grass", "Artificial Grass"],
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
     "soleType": "FG/AG",
-    "weatherSuitability": ["Dry", "All-Weather"],
+    "weatherSuitability": [
+      "Dry",
+      "All-Weather"
+    ],
     "editorialDescription": "An approachable youth football boot with a soft synthetic upper and easy-entry collar for young players learning ball control and footwork.",
     "buyingAdvice": "Solid entry-level boot for weekend grassroots matches and academy training.",
     "specifications": {
@@ -937,8 +1454,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": false,
-    "relatedProducts": ["puma-future-pro-junior", "adidas-predator-training-junior"],
-    "relatedGuides": ["choosing-junior-football-boots", "goalkeeper-equipment-checklist-for-parents"],
+    "relatedProducts": [
+      "puma-future-pro-junior",
+      "adidas-predator-training-junior"
+    ],
+    "relatedGuides": [
+      "choosing-junior-football-boots",
+      "goalkeeper-equipment-checklist-for-parents"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -951,21 +1474,44 @@
     "model": "Samba Indoor",
     "productType": "Indoor & Lifestyle Footwear",
     "primaryCategory": "footwear",
-    "secondaryCategories": ["indoor-football-shoes", "futsal-shoes", "lifestyle-sneakers"],
-    "attributes": ["Non-Marking Gum Sole", "Leather Upper", "Indoor / Lifestyle"],
+    "secondaryCategories": [
+      "indoor-football-shoes",
+      "futsal-shoes",
+      "lifestyle-sneakers"
+    ],
+    "attributes": [
+      "Non-Marking Gum Sole",
+      "Leather Upper",
+      "Indoor / Lifestyle"
+    ],
     "gender": "Unisex",
     "ageGroup": "Adult",
     "skillLevel": "All Levels",
     "sport": "Futsal / Indoor / Lifestyle",
-    "sizes": ["7", "8", "9", "10", "11", "12"],
-    "colors": ["Black / White / Gum"],
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "colors": [
+      "Black / White / Gum"
+    ],
     "materials": "Full-grain leather upper, suede T-toe overlay, gum rubber outsole",
     "technology": "Non-Marking Gum Rubber Indoor Outsole",
     "gloveCut": null,
     "fingerProtection": null,
-    "playingSurface": ["Indoor Court", "Street / Lifestyle"],
+    "playingSurface": [
+      "Indoor Court",
+      "Street / Lifestyle"
+    ],
     "soleType": "IC (Indoor)",
-    "weatherSuitability": ["Indoor", "Dry"],
+    "weatherSuitability": [
+      "Indoor",
+      "Dry"
+    ],
     "editorialDescription": "An icon of indoor football and off-pitch culture featuring a supple leather upper, suede toe reinforcement, and grippy non-marking gum sole.",
     "buyingAdvice": "Works both for indoor court training and everyday sports lifestyle wear.",
     "specifications": {
@@ -986,8 +1532,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": true,
-    "relatedProducts": ["adidas-predator-club-sala-junior", "asics-gel-excite-10-men"],
-    "relatedGuides": ["choosing-futsal-shoes", "choosing-football-boots-by-playing-surface"],
+    "relatedProducts": [
+      "adidas-predator-club-sala-junior",
+      "asics-gel-excite-10-men"
+    ],
+    "relatedGuides": [
+      "choosing-futsal-shoes",
+      "choosing-football-boots-by-playing-surface"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -1000,21 +1552,42 @@
     "model": "Predator Club Sala Junior",
     "productType": "Futsal Shoes",
     "primaryCategory": "footwear",
-    "secondaryCategories": ["futsal-shoes", "indoor-football-shoes", "junior-footwear"],
-    "attributes": ["Junior", "Non-Marking", "Breathable Mesh"],
+    "secondaryCategories": [
+      "futsal-shoes",
+      "indoor-football-shoes",
+      "junior-footwear"
+    ],
+    "attributes": [
+      "Junior",
+      "Non-Marking",
+      "Breathable Mesh"
+    ],
     "gender": "Unisex",
     "ageGroup": "Junior",
     "skillLevel": "Beginner / Academy",
     "sport": "Futsal / Indoor Football",
-    "sizes": ["1Y", "2Y", "3Y", "4Y", "5Y", "6Y"],
-    "colors": ["Black / White / Red"],
+    "sizes": [
+      "1Y",
+      "2Y",
+      "3Y",
+      "4Y",
+      "5Y",
+      "6Y"
+    ],
+    "colors": [
+      "Black / White / Red"
+    ],
     "materials": "Breathable mesh upper, abrasion-resistant toe cap, non-marking rubber sole",
     "technology": "Sala Non-Marking Indoor Outsole",
     "gloveCut": null,
     "fingerProtection": null,
-    "playingSurface": ["Indoor Court"],
+    "playingSurface": [
+      "Indoor Court"
+    ],
     "soleType": "IC (Indoor)",
-    "weatherSuitability": ["Indoor"],
+    "weatherSuitability": [
+      "Indoor"
+    ],
     "editorialDescription": "Lightweight indoor futsal shoes built for junior keepers and outfield players needing breathable comfort and instant court traction.",
     "buyingAdvice": "Essential for winter indoor tournaments where studded boots are prohibited.",
     "specifications": {
@@ -1035,8 +1608,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": false,
-    "relatedProducts": ["adidas-samba-indoor", "puma-future-play-junior"],
-    "relatedGuides": ["choosing-futsal-shoes", "choosing-junior-football-boots"],
+    "relatedProducts": [
+      "adidas-samba-indoor",
+      "puma-future-play-junior"
+    ],
+    "relatedGuides": [
+      "choosing-futsal-shoes",
+      "choosing-junior-football-boots"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -1049,21 +1628,46 @@
     "model": "Gel-Excite 10",
     "productType": "Running Shoes",
     "primaryCategory": "footwear",
-    "secondaryCategories": ["running-shoes", "gym-shoes"],
-    "attributes": ["AMPLIFOAM+", "Rearfoot GEL", "Conditioning"],
+    "secondaryCategories": [
+      "running-shoes",
+      "gym-shoes"
+    ],
+    "attributes": [
+      "AMPLIFOAM+",
+      "Rearfoot GEL",
+      "Conditioning"
+    ],
     "gender": "Men",
     "ageGroup": "Adult",
     "skillLevel": "All Levels",
     "sport": "Running / Conditioning",
-    "sizes": ["8", "8.5", "9", "9.5", "10", "10.5", "11", "12"],
-    "colors": ["Black / White"],
+    "sizes": [
+      "8",
+      "8.5",
+      "9",
+      "9.5",
+      "10",
+      "10.5",
+      "11",
+      "12"
+    ],
+    "colors": [
+      "Black / White"
+    ],
     "materials": "Engineered jacquard mesh, AMPLIFOAM+ midsole, Rearfoot GEL",
     "technology": "AMPLIFOAM+ + Rearfoot GEL Cushioning",
     "gloveCut": null,
     "fingerProtection": null,
-    "playingSurface": ["Road", "Track", "Gym"],
+    "playingSurface": [
+      "Road",
+      "Track",
+      "Gym"
+    ],
     "soleType": "Neutral Road Running",
-    "weatherSuitability": ["Dry", "All-Weather"],
+    "weatherSuitability": [
+      "Dry",
+      "All-Weather"
+    ],
     "editorialDescription": "Neutral road-running and conditioning shoes with AMPLIFOAM+ stack cushioning and Rearfoot GEL absorption for pre-season fitness blocks.",
     "buyingAdvice": "Use dedicated running shoes for road miles and stadium stair runs to protect joints and extend football boot life.",
     "specifications": {
@@ -1084,8 +1688,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": true,
-    "relatedProducts": ["asics-gel-excite-10-women", "asics-gel-venture-8-men"],
-    "relatedGuides": ["running-shoes-for-football-conditioning", "gym-shoes-versus-running-shoes"],
+    "relatedProducts": [
+      "asics-gel-excite-10-women",
+      "asics-gel-venture-8-men"
+    ],
+    "relatedGuides": [
+      "running-shoes-for-football-conditioning",
+      "gym-shoes-versus-running-shoes"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -1098,21 +1708,46 @@
     "model": "Gel-Excite 10 Women",
     "productType": "Running Shoes",
     "primaryCategory": "footwear",
-    "secondaryCategories": ["running-shoes", "gym-shoes"],
-    "attributes": ["Women's Fit", "AMPLIFOAM+", "Rearfoot GEL"],
+    "secondaryCategories": [
+      "running-shoes",
+      "gym-shoes"
+    ],
+    "attributes": [
+      "Women's Fit",
+      "AMPLIFOAM+",
+      "Rearfoot GEL"
+    ],
     "gender": "Women",
     "ageGroup": "Adult",
     "skillLevel": "All Levels",
     "sport": "Running / Conditioning",
-    "sizes": ["6", "6.5", "7", "7.5", "8", "8.5", "9", "9.5"],
-    "colors": ["Black / White"],
+    "sizes": [
+      "6",
+      "6.5",
+      "7",
+      "7.5",
+      "8",
+      "8.5",
+      "9",
+      "9.5"
+    ],
+    "colors": [
+      "Black / White"
+    ],
     "materials": "Engineered jacquard mesh, AMPLIFOAM+ midsole, Rearfoot GEL",
     "technology": "AMPLIFOAM+ + Rearfoot GEL",
     "gloveCut": null,
     "fingerProtection": null,
-    "playingSurface": ["Road", "Track", "Gym"],
+    "playingSurface": [
+      "Road",
+      "Track",
+      "Gym"
+    ],
     "soleType": "Neutral Road Running",
-    "weatherSuitability": ["Dry", "All-Weather"],
+    "weatherSuitability": [
+      "Dry",
+      "All-Weather"
+    ],
     "editorialDescription": "Lightweight women's conditioning and running shoe built for comfortable impact absorption during aerobic base work and gym sessions.",
     "buyingAdvice": "Ideal for football players logging road conditioning runs alongside pitch sessions.",
     "specifications": {
@@ -1133,8 +1768,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": false,
-    "relatedProducts": ["asics-gel-excite-10-men", "puma-ultra-match-women"],
-    "relatedGuides": ["running-shoes-for-football-conditioning", "gym-shoes-versus-running-shoes"],
+    "relatedProducts": [
+      "asics-gel-excite-10-men",
+      "puma-ultra-match-women"
+    ],
+    "relatedGuides": [
+      "running-shoes-for-football-conditioning",
+      "gym-shoes-versus-running-shoes"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -1147,21 +1788,42 @@
     "model": "Gel-Venture 8",
     "productType": "Running Shoes",
     "primaryCategory": "footwear",
-    "secondaryCategories": ["running-shoes", "cross-training-shoes"],
-    "attributes": ["Trail Lug Outsole", "GEL Cushioning", "Durable"],
+    "secondaryCategories": [
+      "running-shoes",
+      "cross-training-shoes"
+    ],
+    "attributes": [
+      "Trail Lug Outsole",
+      "GEL Cushioning",
+      "Durable"
+    ],
     "gender": "Men",
     "ageGroup": "Adult",
     "skillLevel": "All Levels",
     "sport": "Trail Running / Off-Pitch Conditioning",
-    "sizes": ["8", "9", "10", "11", "12"],
-    "colors": ["Black / Carrier Grey"],
+    "sizes": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "colors": [
+      "Black / Carrier Grey"
+    ],
     "materials": "Synthetic/mesh upper, re-engineered lugged rubber outsole",
     "technology": "Rearfoot GEL + Trail Lug Outsole",
     "gloveCut": null,
     "fingerProtection": null,
-    "playingSurface": ["Trail", "Park Grass", "Gravel"],
+    "playingSurface": [
+      "Trail",
+      "Park Grass",
+      "Gravel"
+    ],
     "soleType": "Trail",
-    "weatherSuitability": ["All-Weather"],
+    "weatherSuitability": [
+      "All-Weather"
+    ],
     "editorialDescription": "Rugged conditioning footwear with multi-directional lugs for hill sprints, park grass runs, and pre-season off-road fitness.",
     "buyingAdvice": "Strong choice for pre-season park and trail conditioning where road shoes lack traction.",
     "specifications": {
@@ -1182,8 +1844,13 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": false,
-    "relatedProducts": ["asics-gel-excite-10-men", "sklz-agility-ladder"],
-    "relatedGuides": ["running-shoes-for-football-conditioning"],
+    "relatedProducts": [
+      "asics-gel-excite-10-men",
+      "sklz-agility-ladder"
+    ],
+    "relatedGuides": [
+      "running-shoes-for-football-conditioning"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -1196,21 +1863,41 @@
     "model": "UA Tech 2.0 SS",
     "productType": "Training Shirts",
     "primaryCategory": "sportswear",
-    "secondaryCategories": ["mens-sportswear", "training-shirts", "fitness-clothing"],
-    "attributes": ["Quick-Dry", "Moisture Wicking", "Lightweight"],
+    "secondaryCategories": [
+      "mens-sportswear",
+      "training-shirts",
+      "fitness-clothing"
+    ],
+    "attributes": [
+      "Quick-Dry",
+      "Moisture Wicking",
+      "Lightweight"
+    ],
     "gender": "Men",
     "ageGroup": "Adult",
     "skillLevel": "All Levels",
     "sport": "Football / Gym / Running",
-    "sizes": ["S", "M", "L", "XL", "XXL"],
-    "colors": ["Black"],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Black"
+    ],
     "materials": "100% Polyester UA Tech fabric",
     "technology": "UA Tech Quick-Dry Moisture Management",
     "gloveCut": null,
     "fingerProtection": null,
     "playingSurface": null,
     "soleType": null,
-    "weatherSuitability": ["Warm", "Indoor", "All-Weather"],
+    "weatherSuitability": [
+      "Warm",
+      "Indoor",
+      "All-Weather"
+    ],
     "editorialDescription": "Ultra-lightweight, fast-drying training shirt with a natural-feeling fabric hand and full shoulder mobility for goalkeeper throws and gym work.",
     "buyingAdvice": "A dependable daily training staple that dries rapidly between double sessions.",
     "specifications": {
@@ -1231,8 +1918,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": true,
-    "relatedProducts": ["nike-academy-jersey-men", "adidas-tiro-23-pants-men"],
-    "relatedGuides": ["summer-football-training-clothing", "how-to-build-a-goalkeeper-training-kit"],
+    "relatedProducts": [
+      "nike-academy-jersey-men",
+      "adidas-tiro-23-pants-men"
+    ],
+    "relatedGuides": [
+      "summer-football-training-clothing",
+      "how-to-build-a-goalkeeper-training-kit"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -1245,21 +1938,40 @@
     "model": "Dri-FIT Academy JSY SS",
     "productType": "Performance Shirts",
     "primaryCategory": "sportswear",
-    "secondaryCategories": ["mens-sportswear", "football", "performance-shirts"],
-    "attributes": ["Dri-FIT", "Mesh Back Panel", "Slim Athletic Fit"],
+    "secondaryCategories": [
+      "mens-sportswear",
+      "football",
+      "performance-shirts"
+    ],
+    "attributes": [
+      "Dri-FIT",
+      "Mesh Back Panel",
+      "Slim Athletic Fit"
+    ],
     "gender": "Men",
     "ageGroup": "Adult",
     "skillLevel": "All Levels",
     "sport": "Football",
-    "sizes": ["S", "M", "L", "XL", "XXL"],
-    "colors": ["Black / White"],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Black / White"
+    ],
     "materials": "100% Recycled Polyester with Dri-FIT",
     "technology": "Nike Dri-FIT + Breathable Mesh Panels",
     "gloveCut": null,
     "fingerProtection": null,
     "playingSurface": null,
     "soleType": null,
-    "weatherSuitability": ["Warm", "All-Weather"],
+    "weatherSuitability": [
+      "Warm",
+      "All-Weather"
+    ],
     "editorialDescription": "Football-specific training jersey with breathable mesh side and back panels and Dri-FIT sweat-wicking fabric.",
     "buyingAdvice": "Tailored for football movement without excess fabric flapping during sprints or dives.",
     "specifications": {
@@ -1280,8 +1992,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": true,
-    "relatedProducts": ["ua-tech-2-tshirt-men", "adidas-tiro-23-pants-men"],
-    "relatedGuides": ["goalkeeper-jersey-buying-guide", "summer-football-training-clothing"],
+    "relatedProducts": [
+      "ua-tech-2-tshirt-men",
+      "adidas-tiro-23-pants-men"
+    ],
+    "relatedGuides": [
+      "goalkeeper-jersey-buying-guide",
+      "summer-football-training-clothing"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -1294,21 +2012,40 @@
     "model": "Tiro 23 League Pants",
     "productType": "Tracksuits & Training Pants",
     "primaryCategory": "sportswear",
-    "secondaryCategories": ["mens-sportswear", "apparel", "joggers"],
-    "attributes": ["AEROREADY", "Ankle Zips", "Tapered Fit"],
+    "secondaryCategories": [
+      "mens-sportswear",
+      "apparel",
+      "joggers"
+    ],
+    "attributes": [
+      "AEROREADY",
+      "Ankle Zips",
+      "Tapered Fit"
+    ],
     "gender": "Men",
     "ageGroup": "Adult",
     "skillLevel": "All Levels",
     "sport": "Football / Training / Lifestyle",
-    "sizes": ["S", "M", "L", "XL", "XXL"],
-    "colors": ["Black / White"],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Black / White"
+    ],
     "materials": "100% Recycled Polyester doubleknit",
     "technology": "AEROREADY + Ankle Zips",
     "gloveCut": null,
     "fingerProtection": null,
     "playingSurface": null,
     "soleType": null,
-    "weatherSuitability": ["Cool", "All-Weather"],
+    "weatherSuitability": [
+      "Cool",
+      "All-Weather"
+    ],
     "editorialDescription": "Tapered football training pants with AEROREADY moisture management and ankle zips for pulling on or off over football boots.",
     "buyingAdvice": "Ankle zips are a huge convenience for goalkeepers warming up before stripping down to match shorts.",
     "specifications": {
@@ -1329,8 +2066,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": true,
-    "relatedProducts": ["adidas-tiro-24-pants-junior", "nike-academy-jersey-men"],
-    "relatedGuides": ["cold-weather-football-training-clothing", "how-to-build-a-goalkeeper-training-kit"],
+    "relatedProducts": [
+      "adidas-tiro-24-pants-junior",
+      "nike-academy-jersey-men"
+    ],
+    "relatedGuides": [
+      "cold-weather-football-training-clothing",
+      "how-to-build-a-goalkeeper-training-kit"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -1343,21 +2086,39 @@
     "model": "Tiro 24 Junior Pants",
     "productType": "Junior Sportswear",
     "primaryCategory": "sportswear",
-    "secondaryCategories": ["junior-sportswear", "junior-apparel", "joggers"],
-    "attributes": ["Junior", "AEROREADY", "Ankle Zips"],
+    "secondaryCategories": [
+      "junior-sportswear",
+      "junior-apparel",
+      "joggers"
+    ],
+    "attributes": [
+      "Junior",
+      "AEROREADY",
+      "Ankle Zips"
+    ],
     "gender": "Unisex",
     "ageGroup": "Junior",
     "skillLevel": "All Levels",
     "sport": "Football / Training",
-    "sizes": ["YS", "YM", "YL", "YXL"],
-    "colors": ["Black / White"],
+    "sizes": [
+      "YS",
+      "YM",
+      "YL",
+      "YXL"
+    ],
+    "colors": [
+      "Black / White"
+    ],
     "materials": "100% Recycled Polyester",
     "technology": "AEROREADY",
     "gloveCut": null,
     "fingerProtection": null,
     "playingSurface": null,
     "soleType": null,
-    "weatherSuitability": ["Cool", "All-Weather"],
+    "weatherSuitability": [
+      "Cool",
+      "All-Weather"
+    ],
     "editorialDescription": "Youth training pants with lightweight moisture-wicking fabric, zip pockets, and ankle zips built for academy and grassroots sessions.",
     "buyingAdvice": "Easy to layer over base leggings or under-shorts during autumn and winter training.",
     "specifications": {
@@ -1378,8 +2139,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": false,
-    "relatedProducts": ["adidas-tiro-23-pants-men", "adidas-predator-training-junior"],
-    "relatedGuides": ["goalkeeper-equipment-checklist-for-parents", "cold-weather-football-training-clothing"],
+    "relatedProducts": [
+      "adidas-tiro-23-pants-men",
+      "adidas-predator-training-junior"
+    ],
+    "relatedGuides": [
+      "goalkeeper-equipment-checklist-for-parents",
+      "cold-weather-football-training-clothing"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -1392,21 +2159,33 @@
     "model": "Defender Small 42L",
     "productType": "Sports Bags",
     "primaryCategory": "accessories",
-    "secondaryCategories": ["sports-bags"],
-    "attributes": ["42L Capacity", "Water-Resistant Base", "Shoe Pocket"],
+    "secondaryCategories": [
+      "sports-bags"
+    ],
+    "attributes": [
+      "42L Capacity",
+      "Water-Resistant Base",
+      "Shoe Pocket"
+    ],
     "gender": "Unisex",
     "ageGroup": "Youth / Adult",
     "skillLevel": "All Levels",
     "sport": "Football / Gym",
-    "sizes": ["42L (Small)"],
-    "colors": ["Black"],
+    "sizes": [
+      "42L (Small)"
+    ],
+    "colors": [
+      "Black"
+    ],
     "materials": "Durable ripstop polyester, water-resistant base",
     "technology": "Reinforced Water-Resistant Base",
     "gloveCut": null,
     "fingerProtection": null,
     "playingSurface": null,
     "soleType": null,
-    "weatherSuitability": ["All-Weather"],
+    "weatherSuitability": [
+      "All-Weather"
+    ],
     "editorialDescription": "Compact 42L sports duffel with a ventilated shoe compartment and durable water-resistant bottom for wet touchlines and locker rooms.",
     "buyingAdvice": "42L fits two pairs of gloves, football boots, a water bottle, and a full change of kit without feeling oversized.",
     "specifications": {
@@ -1427,8 +2206,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": true,
-    "relatedProducts": ["adidas-stadium-ii-backpack", "adidas-stadium-shoe-bag"],
-    "relatedGuides": ["choosing-a-football-equipment-bag", "preparing-for-a-football-match"],
+    "relatedProducts": [
+      "adidas-stadium-ii-backpack",
+      "adidas-stadium-shoe-bag"
+    ],
+    "relatedGuides": [
+      "choosing-a-football-equipment-bag",
+      "preparing-for-a-football-match"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -1441,21 +2226,34 @@
     "model": "Stadium II",
     "productType": "Backpacks",
     "primaryCategory": "accessories",
-    "secondaryCategories": ["backpacks", "sports-bags"],
-    "attributes": ["Ball Compartment", "Ventilated Shoe Pocket", "Ergonomic"],
+    "secondaryCategories": [
+      "backpacks",
+      "sports-bags"
+    ],
+    "attributes": [
+      "Ball Compartment",
+      "Ventilated Shoe Pocket",
+      "Ergonomic"
+    ],
     "gender": "Unisex",
     "ageGroup": "Youth / Adult",
     "skillLevel": "All Levels",
     "sport": "Football",
-    "sizes": ["One Size"],
-    "colors": ["Black"],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Black"
+    ],
     "materials": "Polyester twill, padded shoulder straps, zip mesh ball pocket",
     "technology": "Dedicated Bottom Ball & Boot Storage",
     "gloveCut": null,
     "fingerProtection": null,
     "playingSurface": null,
     "soleType": null,
-    "weatherSuitability": ["All-Weather"],
+    "weatherSuitability": [
+      "All-Weather"
+    ],
     "editorialDescription": "Purpose-built football backpack featuring a bottom zippered compartment for a size 5 football or muddy boots, keeping gloves and dry kit separate.",
     "buyingAdvice": "Ideal for players cycling or commuting to training who want hands-free carry.",
     "specifications": {
@@ -1475,8 +2273,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": false,
-    "relatedProducts": ["adidas-defender-duffel-small", "adidas-stadium-shoe-bag"],
-    "relatedGuides": ["choosing-a-football-equipment-bag", "essential-football-academy-equipment"],
+    "relatedProducts": [
+      "adidas-defender-duffel-small",
+      "adidas-stadium-shoe-bag"
+    ],
+    "relatedGuides": [
+      "choosing-a-football-equipment-bag",
+      "essential-football-academy-equipment"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -1489,21 +2293,34 @@
     "model": "Stadium 2 Shoe Bag",
     "productType": "Goalkeeper Glove Bags",
     "primaryCategory": "accessories",
-    "secondaryCategories": ["goalkeeper-glove-bags", "sports-bags"],
-    "attributes": ["Ventilated", "Compact", "Boot & Glove Storage"],
+    "secondaryCategories": [
+      "goalkeeper-glove-bags",
+      "sports-bags"
+    ],
+    "attributes": [
+      "Ventilated",
+      "Compact",
+      "Boot & Glove Storage"
+    ],
     "gender": "Unisex",
     "ageGroup": "Youth / Adult",
     "skillLevel": "All Levels",
     "sport": "Football",
-    "sizes": ["One Size"],
-    "colors": ["Black"],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Black"
+    ],
     "materials": "Polyester with mesh ventilation",
     "technology": "Ventilated Side Mesh",
     "gloveCut": null,
     "fingerProtection": null,
     "playingSurface": null,
     "soleType": null,
-    "weatherSuitability": ["All-Weather"],
+    "weatherSuitability": [
+      "All-Weather"
+    ],
     "editorialDescription": "Compact zippered carry bag with mesh ventilation to keep muddy boots or damp goalkeeper gloves isolated from clean clothing.",
     "buyingAdvice": "Never trap wet latex gloves inside an unventilated plastic bag—a mesh-vented carry bag prevents odor and latex breakdown.",
     "specifications": {
@@ -1523,8 +2340,14 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": false,
-    "relatedProducts": ["adidas-defender-duffel-small", "reusch-attrakt-regrip"],
-    "relatedGuides": ["goalkeeper-glove-care", "how-to-wash-goalkeeper-gloves"],
+    "relatedProducts": [
+      "adidas-defender-duffel-small",
+      "reusch-attrakt-regrip"
+    ],
+    "relatedGuides": [
+      "goalkeeper-glove-care",
+      "how-to-wash-goalkeeper-gloves"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
@@ -1537,21 +2360,40 @@
     "model": "Quick Ladder 15ft",
     "productType": "Agility Ladders",
     "primaryCategory": "accessories",
-    "secondaryCategories": ["goalkeeping", "football", "agility-ladders", "goalkeeper-training-equipment"],
-    "attributes": ["11 Rungs", "15 Feet", "Footwork Training"],
+    "secondaryCategories": [
+      "goalkeeping",
+      "football",
+      "agility-ladders",
+      "goalkeeper-training-equipment"
+    ],
+    "attributes": [
+      "11 Rungs",
+      "15 Feet",
+      "Footwork Training"
+    ],
     "gender": "Unisex",
     "ageGroup": "Youth / Adult",
     "skillLevel": "All Levels",
     "sport": "Football / Goalkeeping / Fitness",
-    "sizes": ["15ft (11 Rungs)"],
-    "colors": ["Yellow / Black"],
+    "sizes": [
+      "15ft (11 Rungs)"
+    ],
+    "colors": [
+      "Yellow / Black"
+    ],
     "materials": "Heavy-duty nylon straps, shatterproof plastic rungs, carry bag",
     "technology": "Tangle-Free Flat Rung Design",
     "gloveCut": null,
     "fingerProtection": null,
-    "playingSurface": ["Natural Grass", "Artificial Grass", "Indoor Court"],
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass",
+      "Indoor Court"
+    ],
     "soleType": null,
-    "weatherSuitability": ["All-Weather"],
+    "weatherSuitability": [
+      "All-Weather"
+    ],
     "editorialDescription": "A 15-foot, 11-rung agility ladder used by goalkeeper coaches and football academies to train fast feet, lateral shuffles, and set-position balance.",
     "buyingAdvice": "Pair with reaction ball or cone drills to bridge footwork speed directly into diving saves.",
     "specifications": {
@@ -1572,8 +2414,3081 @@
     "authorizedPrice": null,
     "priceTimestamp": null,
     "featured": true,
-    "relatedProducts": ["adidas-stadium-ii-backpack", "ua-tech-2-tshirt-men"],
-    "relatedGuides": ["goalkeeper-footwork-drills", "goalkeeper-training-equipment-essentials"],
+    "relatedProducts": [
+      "adidas-stadium-ii-backpack",
+      "ua-tech-2-tshirt-men"
+    ],
+    "relatedGuides": [
+      "goalkeeper-footwork-drills",
+      "goalkeeper-training-equipment-essentials"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "reusch-attrakt-infinity-finger-support",
+    "slug": "reusch-attrakt-infinity-finger-support",
+    "name": "Reusch Attrakt Infinity Finger Support",
+    "brand": "Reusch",
+    "model": "Attrakt Infinity Finger Support",
+    "productType": "Gloves",
+    "primaryCategory": "goalkeeping",
+    "secondaryCategories": [
+      "gloves",
+      "finger-protection-gloves",
+      "artificial-grass-gloves",
+      "training-gloves"
+    ],
+    "attributes": [
+      "Gloves",
+      "Adult",
+      "Finger Protection"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Attrakt Infinity Finger Support",
+    "gloveCut": "Negative / Hybrid",
+    "fingerProtection": "Finger Protection Spines",
+    "playingSurface": [
+      "Artificial Grass",
+      "Hard Ground"
+    ],
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Reusch Attrakt Infinity Finger Support — verified Reusch gloves listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Reusch Attrakt Infinity Finger Support.",
+    "specifications": {
+      "Brand": "Reusch",
+      "Model": "Attrakt Infinity Finger Support",
+      "Category": "Goalkeeping · Gloves",
+      "ASIN": "B0CTDMGQ5Y"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0CTDMGQ5Y",
+    "affiliateUrl": "https://www.amazon.com/dp/B0CTDMGQ5Y?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-choose-goalkeeper-gloves"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "uhlsport-aquagrip-hn",
+    "slug": "uhlsport-aquagrip-hn",
+    "name": "Uhlsport Aquagrip HN",
+    "brand": "Uhlsport",
+    "model": "Aquagrip HN",
+    "productType": "Gloves",
+    "primaryCategory": "goalkeeping",
+    "secondaryCategories": [
+      "gloves",
+      "wet-weather-gloves",
+      "match-gloves"
+    ],
+    "attributes": [
+      "Gloves",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Match / Elite",
+    "sport": "Football",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Aquagrip HN",
+    "gloveCut": "Half-Negative (HN)",
+    "fingerProtection": "None",
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
+    "soleType": null,
+    "weatherSuitability": [
+      "Wet Weather",
+      "All-Weather"
+    ],
+    "editorialDescription": "Uhlsport Aquagrip HN — verified Uhlsport gloves listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Uhlsport Aquagrip HN.",
+    "specifications": {
+      "Brand": "Uhlsport",
+      "Model": "Aquagrip HN",
+      "Category": "Goalkeeping · Gloves",
+      "ASIN": "B0C74PQFTN"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0C74PQFTN",
+    "affiliateUrl": "https://www.amazon.com/dp/B0C74PQFTN?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-choose-goalkeeper-gloves"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "adidas-predator-league-goalkeeper-gloves",
+    "slug": "adidas-predator-league-goalkeeper-gloves",
+    "name": "Adidas Predator League Goalkeeper Gloves",
+    "brand": "Adidas",
+    "model": "Predator League Goalkeeper Gloves",
+    "productType": "Gloves",
+    "primaryCategory": "goalkeeping",
+    "secondaryCategories": [
+      "gloves",
+      "match-gloves"
+    ],
+    "attributes": [
+      "Gloves",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Predator League Goalkeeper Gloves",
+    "gloveCut": "Negative / Hybrid",
+    "fingerProtection": "None",
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Adidas Predator League Goalkeeper Gloves — verified Adidas gloves listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Adidas Predator League Goalkeeper Gloves.",
+    "specifications": {
+      "Brand": "Adidas",
+      "Model": "Predator League Goalkeeper Gloves",
+      "Category": "Goalkeeping · Gloves",
+      "ASIN": "B0CKWR1MRB"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0CKWR1MRB",
+    "affiliateUrl": "https://www.amazon.com/dp/B0CKWR1MRB?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-choose-goalkeeper-gloves"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "adidas-predator-match-fingersave",
+    "slug": "adidas-predator-match-fingersave",
+    "name": "Adidas Predator Match Fingersave",
+    "brand": "Adidas",
+    "model": "Predator Match Fingersave",
+    "productType": "Gloves",
+    "primaryCategory": "goalkeeping",
+    "secondaryCategories": [
+      "gloves",
+      "finger-protection-gloves"
+    ],
+    "attributes": [
+      "Gloves",
+      "Adult",
+      "Finger Protection"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Predator Match Fingersave",
+    "gloveCut": "Negative / Hybrid",
+    "fingerProtection": "Finger Protection Spines",
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Adidas Predator Match Fingersave — verified Adidas gloves listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Adidas Predator Match Fingersave.",
+    "specifications": {
+      "Brand": "Adidas",
+      "Model": "Predator Match Fingersave",
+      "Category": "Goalkeeping · Gloves",
+      "ASIN": "B0D6Z7YS6R"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0D6Z7YS6R",
+    "affiliateUrl": "https://www.amazon.com/dp/B0D6Z7YS6R?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-choose-goalkeeper-gloves"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "t1tan-legend-professional-goalkeeper-gloves",
+    "slug": "t1tan-legend-professional-goalkeeper-gloves",
+    "name": "T1TAN Legend Professional Goalkeeper Gloves",
+    "brand": "T1TAN",
+    "model": "Legend Professional Goalkeeper Gloves",
+    "productType": "Gloves",
+    "primaryCategory": "goalkeeping",
+    "secondaryCategories": [
+      "gloves",
+      "match-gloves"
+    ],
+    "attributes": [
+      "Gloves",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Match / Elite",
+    "sport": "Football",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Legend Professional Goalkeeper Gloves",
+    "gloveCut": "Negative / Hybrid",
+    "fingerProtection": "None",
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "T1TAN Legend Professional Goalkeeper Gloves — verified T1TAN gloves listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering T1TAN Legend Professional Goalkeeper Gloves.",
+    "specifications": {
+      "Brand": "T1TAN",
+      "Model": "Legend Professional Goalkeeper Gloves",
+      "Category": "Goalkeeping · Gloves",
+      "ASIN": "B0FH5HCMHQ"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0FH5HCMHQ",
+    "affiliateUrl": "https://www.amazon.com/dp/B0FH5HCMHQ?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-choose-goalkeeper-gloves"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "t1tan-classic-1-0-black-out-finger-protection",
+    "slug": "t1tan-classic-1-0-black-out-finger-protection",
+    "name": "T1TAN Classic 1.0 Black-Out Finger Protection",
+    "brand": "T1TAN",
+    "model": "Classic 1.0 Black-Out Finger Protection",
+    "productType": "Gloves",
+    "primaryCategory": "goalkeeping",
+    "secondaryCategories": [
+      "gloves",
+      "finger-protection-gloves"
+    ],
+    "attributes": [
+      "Gloves",
+      "Adult",
+      "Finger Protection"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Match / Elite",
+    "sport": "Football",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Classic 1.0 Black-Out Finger Protection",
+    "gloveCut": "Negative / Hybrid",
+    "fingerProtection": "Finger Protection Spines",
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "T1TAN Classic 1.0 Black-Out Finger Protection — verified T1TAN gloves listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering T1TAN Classic 1.0 Black-Out Finger Protection.",
+    "specifications": {
+      "Brand": "T1TAN",
+      "Model": "Classic 1.0 Black-Out Finger Protection",
+      "Category": "Goalkeeping · Gloves",
+      "ASIN": "B0CSBSNH8P"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0CSBSNH8P",
+    "affiliateUrl": "https://www.amazon.com/dp/B0CSBSNH8P?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-choose-goalkeeper-gloves"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "t1tan-rebel-2-0-finger-protection",
+    "slug": "t1tan-rebel-2-0-finger-protection",
+    "name": "T1TAN Rebel 2.0 Finger Protection",
+    "brand": "T1TAN",
+    "model": "Rebel 2.0 Finger Protection",
+    "productType": "Gloves",
+    "primaryCategory": "goalkeeping",
+    "secondaryCategories": [
+      "gloves",
+      "finger-protection-gloves"
+    ],
+    "attributes": [
+      "Gloves",
+      "Adult",
+      "Finger Protection"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Match / Elite",
+    "sport": "Football",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Rebel 2.0 Finger Protection",
+    "gloveCut": "Negative / Hybrid",
+    "fingerProtection": "Finger Protection Spines",
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "T1TAN Rebel 2.0 Finger Protection — verified T1TAN gloves listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering T1TAN Rebel 2.0 Finger Protection.",
+    "specifications": {
+      "Brand": "T1TAN",
+      "Model": "Rebel 2.0 Finger Protection",
+      "Category": "Goalkeeping · Gloves",
+      "ASIN": "B0DBRGRZ3K"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0DBRGRZ3K",
+    "affiliateUrl": "https://www.amazon.com/dp/B0DBRGRZ3K?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-choose-goalkeeper-gloves"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "gk-saver-professional-3d-blackout",
+    "slug": "gk-saver-professional-3d-blackout",
+    "name": "GK Saver Professional 3D Blackout",
+    "brand": "GK Saver",
+    "model": "Professional 3D Blackout",
+    "productType": "Gloves",
+    "primaryCategory": "goalkeeping",
+    "secondaryCategories": [
+      "gloves",
+      "match-gloves"
+    ],
+    "attributes": [
+      "Gloves",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Match / Elite",
+    "sport": "Football",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Professional 3D Blackout",
+    "gloveCut": "Negative / Hybrid",
+    "fingerProtection": "None",
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "GK Saver Professional 3D Blackout — verified GK Saver gloves listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering GK Saver Professional 3D Blackout.",
+    "specifications": {
+      "Brand": "GK Saver",
+      "Model": "Professional 3D Blackout",
+      "Category": "Goalkeeping · Gloves",
+      "ASIN": "B07CWC34Z3"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B07CWC34Z3",
+    "affiliateUrl": "https://www.amazon.com/dp/B07CWC34Z3?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-choose-goalkeeper-gloves"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "wvvou-performance-goalkeeper-gloves",
+    "slug": "wvvou-performance-goalkeeper-gloves",
+    "name": "WVVOU Performance Goalkeeper Gloves",
+    "brand": "WVVOU",
+    "model": "Performance Goalkeeper Gloves",
+    "productType": "Gloves",
+    "primaryCategory": "goalkeeping",
+    "secondaryCategories": [
+      "gloves",
+      "match-gloves"
+    ],
+    "attributes": [
+      "Gloves",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Performance Goalkeeper Gloves",
+    "gloveCut": "Negative / Hybrid",
+    "fingerProtection": "None",
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "WVVOU Performance Goalkeeper Gloves — verified WVVOU gloves listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering WVVOU Performance Goalkeeper Gloves.",
+    "specifications": {
+      "Brand": "WVVOU",
+      "Model": "Performance Goalkeeper Gloves",
+      "Category": "Goalkeeping · Gloves",
+      "ASIN": "B0DYJD1J9C"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0DYJD1J9C",
+    "affiliateUrl": "https://www.amazon.com/dp/B0DYJD1J9C?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-choose-goalkeeper-gloves"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "storelli-electric-goalkeeper-gloves",
+    "slug": "storelli-electric-goalkeeper-gloves",
+    "name": "Storelli Electric Goalkeeper Gloves",
+    "brand": "Storelli",
+    "model": "Electric Goalkeeper Gloves",
+    "productType": "Gloves",
+    "primaryCategory": "goalkeeping",
+    "secondaryCategories": [
+      "gloves",
+      "match-gloves"
+    ],
+    "attributes": [
+      "Gloves",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Electric Goalkeeper Gloves",
+    "gloveCut": "Negative / Hybrid",
+    "fingerProtection": "None",
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Storelli Electric Goalkeeper Gloves — verified Storelli gloves listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Storelli Electric Goalkeeper Gloves.",
+    "specifications": {
+      "Brand": "Storelli",
+      "Model": "Electric Goalkeeper Gloves",
+      "Category": "Goalkeeping · Gloves",
+      "ASIN": "B0CQ3S5KSG"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0CQ3S5KSG",
+    "affiliateUrl": "https://www.amazon.com/dp/B0CQ3S5KSG?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-choose-goalkeeper-gloves"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "storelli-silencer-menace-goalkeeper-gloves",
+    "slug": "storelli-silencer-menace-goalkeeper-gloves",
+    "name": "Storelli Silencer Menace Goalkeeper Gloves",
+    "brand": "Storelli",
+    "model": "Silencer Menace Goalkeeper Gloves",
+    "productType": "Gloves",
+    "primaryCategory": "goalkeeping",
+    "secondaryCategories": [
+      "gloves",
+      "match-gloves"
+    ],
+    "attributes": [
+      "Gloves",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Silencer Menace Goalkeeper Gloves",
+    "gloveCut": "Negative / Hybrid",
+    "fingerProtection": "None",
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Storelli Silencer Menace Goalkeeper Gloves — verified Storelli gloves listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Storelli Silencer Menace Goalkeeper Gloves.",
+    "specifications": {
+      "Brand": "Storelli",
+      "Model": "Silencer Menace Goalkeeper Gloves",
+      "Category": "Goalkeeping · Gloves",
+      "ASIN": "B08CL67953"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B08CL67953",
+    "affiliateUrl": "https://www.amazon.com/dp/B08CL67953?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-choose-goalkeeper-gloves"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "storelli-lightning-goalkeeper-gloves",
+    "slug": "storelli-lightning-goalkeeper-gloves",
+    "name": "Storelli Lightning Goalkeeper Gloves",
+    "brand": "Storelli",
+    "model": "Lightning Goalkeeper Gloves",
+    "productType": "Gloves",
+    "primaryCategory": "goalkeeping",
+    "secondaryCategories": [
+      "gloves",
+      "match-gloves"
+    ],
+    "attributes": [
+      "Gloves",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Lightning Goalkeeper Gloves",
+    "gloveCut": "Negative / Hybrid",
+    "fingerProtection": "None",
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Storelli Lightning Goalkeeper Gloves — verified Storelli gloves listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Storelli Lightning Goalkeeper Gloves.",
+    "specifications": {
+      "Brand": "Storelli",
+      "Model": "Lightning Goalkeeper Gloves",
+      "Category": "Goalkeeping · Gloves",
+      "ASIN": "B0BXBJ1YV8"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0BXBJ1YV8",
+    "affiliateUrl": "https://www.amazon.com/dp/B0BXBJ1YV8?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-choose-goalkeeper-gloves"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "kelme-goalkeeper-pro-padded-jersey-set",
+    "slug": "kelme-goalkeeper-pro-padded-jersey-set",
+    "name": "Kelme Goalkeeper Pro Padded Jersey Set",
+    "brand": "Kelme",
+    "model": "Goalkeeper Pro Padded Jersey Set",
+    "productType": "Matchwear",
+    "primaryCategory": "goalkeeping",
+    "secondaryCategories": [
+      "matchwear",
+      "goalkeeper-jerseys"
+    ],
+    "attributes": [
+      "Matchwear",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Match / Elite",
+    "sport": "Football",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Goalkeeper Pro Padded Jersey Set",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": null,
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Kelme Goalkeeper Pro Padded Jersey Set — verified Kelme matchwear listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Kelme Goalkeeper Pro Padded Jersey Set.",
+    "specifications": {
+      "Brand": "Kelme",
+      "Model": "Goalkeeper Pro Padded Jersey Set",
+      "Category": "Goalkeeping · Matchwear",
+      "ASIN": "B09KMC87YL"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B09KMC87YL",
+    "affiliateUrl": "https://www.amazon.com/dp/B09KMC87YL?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-build-a-goalkeeper-training-kit"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "kelme-padded-goalkeeper-jersey-and-shorts",
+    "slug": "kelme-padded-goalkeeper-jersey-and-shorts",
+    "name": "Kelme Padded Goalkeeper Jersey and Shorts",
+    "brand": "Kelme",
+    "model": "Padded Goalkeeper Jersey and Shorts",
+    "productType": "Matchwear",
+    "primaryCategory": "goalkeeping",
+    "secondaryCategories": [
+      "matchwear",
+      "goalkeeper-jerseys"
+    ],
+    "attributes": [
+      "Matchwear",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Padded Goalkeeper Jersey and Shorts",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": null,
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Kelme Padded Goalkeeper Jersey and Shorts — verified Kelme matchwear listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Kelme Padded Goalkeeper Jersey and Shorts.",
+    "specifications": {
+      "Brand": "Kelme",
+      "Model": "Padded Goalkeeper Jersey and Shorts",
+      "Category": "Goalkeeping · Matchwear",
+      "ASIN": "B01E87EK2E"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B01E87EK2E",
+    "affiliateUrl": "https://www.amazon.com/dp/B01E87EK2E?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-build-a-goalkeeper-training-kit"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "shinestone-goalkeeper-padded-compression-jersey",
+    "slug": "shinestone-goalkeeper-padded-compression-jersey",
+    "name": "Shinestone Goalkeeper Padded Compression Jersey",
+    "brand": "Shinestone",
+    "model": "Goalkeeper Padded Compression Jersey",
+    "productType": "Protection",
+    "primaryCategory": "goalkeeping",
+    "secondaryCategories": [
+      "protection",
+      "padded-protection",
+      "goalkeeper-jerseys"
+    ],
+    "attributes": [
+      "Protection",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Goalkeeper Padded Compression Jersey",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": null,
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Shinestone Goalkeeper Padded Compression Jersey — verified Shinestone protection listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Shinestone Goalkeeper Padded Compression Jersey.",
+    "specifications": {
+      "Brand": "Shinestone",
+      "Model": "Goalkeeper Padded Compression Jersey",
+      "Category": "Goalkeeping · Protection",
+      "ASIN": "B07MQ3DQBR"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B07MQ3DQBR",
+    "affiliateUrl": "https://www.amazon.com/dp/B07MQ3DQBR?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-build-a-goalkeeper-training-kit"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "catch-and-keep-protection-goalkeeper-jersey",
+    "slug": "catch-and-keep-protection-goalkeeper-jersey",
+    "name": "Catch and Keep Protection Goalkeeper Jersey",
+    "brand": "Catch and Keep",
+    "model": "Protection Goalkeeper Jersey",
+    "productType": "Protection",
+    "primaryCategory": "goalkeeping",
+    "secondaryCategories": [
+      "protection",
+      "padded-protection",
+      "goalkeeper-jerseys"
+    ],
+    "attributes": [
+      "Protection",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Match / Elite",
+    "sport": "Football",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Protection Goalkeeper Jersey",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": null,
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Catch and Keep Protection Goalkeeper Jersey — verified Catch and Keep protection listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Catch and Keep Protection Goalkeeper Jersey.",
+    "specifications": {
+      "Brand": "Catch and Keep",
+      "Model": "Protection Goalkeeper Jersey",
+      "Category": "Goalkeeping · Protection",
+      "ASIN": "B09X1G614Y"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B09X1G614Y",
+    "affiliateUrl": "https://www.amazon.com/dp/B09X1G614Y?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-build-a-goalkeeper-training-kit"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "new-balance-tekela-magia-low-laced-fg-v4",
+    "slug": "new-balance-tekela-magia-low-laced-fg-v4",
+    "name": "New Balance Tekela Magia Low Laced FG V4+",
+    "brand": "New Balance",
+    "model": "Tekela Magia Low Laced FG V4+",
+    "productType": "Football Boots",
+    "primaryCategory": "footwear",
+    "secondaryCategories": [
+      "football-boots",
+      "football",
+      "firm-ground-football-boots"
+    ],
+    "attributes": [
+      "Football Boots",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Tekela Magia Low Laced FG V4+",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": [
+      "Natural Grass"
+    ],
+    "soleType": "FG (Firm Ground)",
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "New Balance Tekela Magia Low Laced FG V4+ — verified New Balance football boots listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering New Balance Tekela Magia Low Laced FG V4+.",
+    "specifications": {
+      "Brand": "New Balance",
+      "Model": "Tekela Magia Low Laced FG V4+",
+      "Category": "Footwear · Football Boots",
+      "ASIN": "B0D35H3Q9R"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0D35H3Q9R",
+    "affiliateUrl": "https://www.amazon.com/dp/B0D35H3Q9R?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "choosing-football-boots-by-playing-surface"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "new-balance-furon-dispatch-fg-v7",
+    "slug": "new-balance-furon-dispatch-fg-v7",
+    "name": "New Balance Furon Dispatch FG V7+",
+    "brand": "New Balance",
+    "model": "Furon Dispatch FG V7+",
+    "productType": "Football Boots",
+    "primaryCategory": "footwear",
+    "secondaryCategories": [
+      "football-boots",
+      "football",
+      "firm-ground-football-boots"
+    ],
+    "attributes": [
+      "Football Boots",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Furon Dispatch FG V7+",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": [
+      "Natural Grass"
+    ],
+    "soleType": "FG (Firm Ground)",
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "New Balance Furon Dispatch FG V7+ — verified New Balance football boots listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering New Balance Furon Dispatch FG V7+.",
+    "specifications": {
+      "Brand": "New Balance",
+      "Model": "Furon Dispatch FG V7+",
+      "Category": "Footwear · Football Boots",
+      "ASIN": "B0CGL1CNHD"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0CGL1CNHD",
+    "affiliateUrl": "https://www.amazon.com/dp/B0CGL1CNHD?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "choosing-football-boots-by-playing-surface"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "adidas-predator-club-firm-multi-ground",
+    "slug": "adidas-predator-club-firm-multi-ground",
+    "name": "Adidas Predator Club Firm Multi Ground",
+    "brand": "Adidas",
+    "model": "Predator Club Firm Multi Ground",
+    "productType": "Football Boots",
+    "primaryCategory": "footwear",
+    "secondaryCategories": [
+      "football-boots",
+      "football",
+      "firm-ground-football-boots"
+    ],
+    "attributes": [
+      "Football Boots",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Predator Club Firm Multi Ground",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": [
+      "Natural Grass"
+    ],
+    "soleType": "FG (Firm Ground)",
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Adidas Predator Club Firm Multi Ground — verified Adidas football boots listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Adidas Predator Club Firm Multi Ground.",
+    "specifications": {
+      "Brand": "Adidas",
+      "Model": "Predator Club Firm Multi Ground",
+      "Category": "Footwear · Football Boots",
+      "ASIN": "B0F34KC2V6"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0F34KC2V6",
+    "affiliateUrl": "https://www.amazon.com/dp/B0F34KC2V6?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "choosing-football-boots-by-playing-surface"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "puma-king-firm-artificial-ground",
+    "slug": "puma-king-firm-artificial-ground",
+    "name": "Puma King Firm Artificial Ground",
+    "brand": "Puma",
+    "model": "King Firm Artificial Ground",
+    "productType": "Football Boots",
+    "primaryCategory": "footwear",
+    "secondaryCategories": [
+      "football-boots",
+      "football",
+      "firm-ground-football-boots",
+      "artificial-ground-football-boots"
+    ],
+    "attributes": [
+      "Football Boots",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "King Firm Artificial Ground",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
+    "soleType": "FG/AG",
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Puma King Firm Artificial Ground — verified Puma football boots listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Puma King Firm Artificial Ground.",
+    "specifications": {
+      "Brand": "Puma",
+      "Model": "King Firm Artificial Ground",
+      "Category": "Footwear · Football Boots",
+      "ASIN": "B0FR6721BY"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0FR6721BY",
+    "affiliateUrl": "https://www.amazon.com/dp/B0FR6721BY?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "choosing-football-boots-by-playing-surface"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "adidas-copa-pure-2-elite-kt-sg",
+    "slug": "adidas-copa-pure-2-elite-kt-sg",
+    "name": "Adidas Copa Pure 2 Elite KT SG",
+    "brand": "Adidas",
+    "model": "Copa Pure 2 Elite KT SG",
+    "productType": "Football Boots",
+    "primaryCategory": "footwear",
+    "secondaryCategories": [
+      "football-boots",
+      "football",
+      "soft-ground-football-boots"
+    ],
+    "attributes": [
+      "Football Boots",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Match / Elite",
+    "sport": "Football",
+    "sizes": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Copa Pure 2 Elite KT SG",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": [
+      "Soft / Wet Natural Grass"
+    ],
+    "soleType": "SG (Soft Ground)",
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Adidas Copa Pure 2 Elite KT SG — verified Adidas football boots listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Adidas Copa Pure 2 Elite KT SG.",
+    "specifications": {
+      "Brand": "Adidas",
+      "Model": "Copa Pure 2 Elite KT SG",
+      "Category": "Footwear · Football Boots",
+      "ASIN": "B0FCVHW32V"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0FCVHW32V",
+    "affiliateUrl": "https://www.amazon.com/dp/B0FCVHW32V?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "choosing-football-boots-by-playing-surface"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "adidas-f50-league-firm-multi-ground",
+    "slug": "adidas-f50-league-firm-multi-ground",
+    "name": "Adidas F50 League Firm Multi Ground",
+    "brand": "Adidas",
+    "model": "F50 League Firm Multi Ground",
+    "productType": "Football Boots",
+    "primaryCategory": "footwear",
+    "secondaryCategories": [
+      "football-boots",
+      "football",
+      "firm-ground-football-boots"
+    ],
+    "attributes": [
+      "Football Boots",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "F50 League Firm Multi Ground",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": [
+      "Natural Grass"
+    ],
+    "soleType": "FG (Firm Ground)",
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Adidas F50 League Firm Multi Ground — verified Adidas football boots listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Adidas F50 League Firm Multi Ground.",
+    "specifications": {
+      "Brand": "Adidas",
+      "Model": "F50 League Firm Multi Ground",
+      "Category": "Footwear · Football Boots",
+      "ASIN": "B0CM821489"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0CM821489",
+    "affiliateUrl": "https://www.amazon.com/dp/B0CM821489?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "choosing-football-boots-by-playing-surface"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "new-balance-tekela-magique-fg-v4",
+    "slug": "new-balance-tekela-magique-fg-v4",
+    "name": "New Balance Tekela Magique FG V4+",
+    "brand": "New Balance",
+    "model": "Tekela Magique FG V4+",
+    "productType": "Junior Football Boots",
+    "primaryCategory": "footwear",
+    "secondaryCategories": [
+      "junior-football-boots",
+      "football",
+      "firm-ground-football-boots",
+      "junior-footwear"
+    ],
+    "attributes": [
+      "Junior Football Boots",
+      "Junior"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Junior",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "1Y",
+      "2Y",
+      "3Y",
+      "4Y",
+      "5Y"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Tekela Magique FG V4+",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": [
+      "Natural Grass"
+    ],
+    "soleType": "FG (Firm Ground)",
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "New Balance Tekela Magique FG V4+ — verified New Balance junior football boots listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering New Balance Tekela Magique FG V4+.",
+    "specifications": {
+      "Brand": "New Balance",
+      "Model": "Tekela Magique FG V4+",
+      "Category": "Footwear · Junior Football Boots",
+      "ASIN": "B0C34FG55Z"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0C34FG55Z",
+    "affiliateUrl": "https://www.amazon.com/dp/B0C34FG55Z?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "choosing-football-boots-by-playing-surface"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "puma-ultra-5-pro-fg-ag",
+    "slug": "puma-ultra-5-pro-fg-ag",
+    "name": "Puma Ultra 5 Pro FG AG",
+    "brand": "Puma",
+    "model": "Ultra 5 Pro FG AG",
+    "productType": "Football Boots",
+    "primaryCategory": "footwear",
+    "secondaryCategories": [
+      "football-boots",
+      "football",
+      "firm-ground-football-boots",
+      "artificial-ground-football-boots"
+    ],
+    "attributes": [
+      "Football Boots",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Match / Elite",
+    "sport": "Football",
+    "sizes": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Ultra 5 Pro FG AG",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
+    "soleType": "FG/AG",
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Puma Ultra 5 Pro FG AG — verified Puma football boots listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Puma Ultra 5 Pro FG AG.",
+    "specifications": {
+      "Brand": "Puma",
+      "Model": "Ultra 5 Pro FG AG",
+      "Category": "Footwear · Football Boots",
+      "ASIN": "B0CZ9LMR6J"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0CZ9LMR6J",
+    "affiliateUrl": "https://www.amazon.com/dp/B0CZ9LMR6J?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "choosing-football-boots-by-playing-surface"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "puma-future-8-match-fg-ag",
+    "slug": "puma-future-8-match-fg-ag",
+    "name": "Puma Future 8 Match FG AG",
+    "brand": "Puma",
+    "model": "Future 8 Match FG AG",
+    "productType": "Football Boots",
+    "primaryCategory": "footwear",
+    "secondaryCategories": [
+      "football-boots",
+      "football",
+      "firm-ground-football-boots",
+      "artificial-ground-football-boots"
+    ],
+    "attributes": [
+      "Football Boots",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Future 8 Match FG AG",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": [
+      "Natural Grass",
+      "Artificial Grass"
+    ],
+    "soleType": "FG/AG",
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Puma Future 8 Match FG AG — verified Puma football boots listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Puma Future 8 Match FG AG.",
+    "specifications": {
+      "Brand": "Puma",
+      "Model": "Future 8 Match FG AG",
+      "Category": "Footwear · Football Boots",
+      "ASIN": "B0FR2GX1XS"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0FR2GX1XS",
+    "affiliateUrl": "https://www.amazon.com/dp/B0FR2GX1XS?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "choosing-football-boots-by-playing-surface"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "adidas-x-crazyfast-pro-firm-ground",
+    "slug": "adidas-x-crazyfast-pro-firm-ground",
+    "name": "Adidas X Crazyfast Pro Firm Ground",
+    "brand": "Adidas",
+    "model": "X Crazyfast Pro Firm Ground",
+    "productType": "Football Boots",
+    "primaryCategory": "footwear",
+    "secondaryCategories": [
+      "football-boots",
+      "football",
+      "firm-ground-football-boots"
+    ],
+    "attributes": [
+      "Football Boots",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Match / Elite",
+    "sport": "Football",
+    "sizes": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "X Crazyfast Pro Firm Ground",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": [
+      "Natural Grass"
+    ],
+    "soleType": "FG (Firm Ground)",
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Adidas X Crazyfast Pro Firm Ground — verified Adidas football boots listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Adidas X Crazyfast Pro Firm Ground.",
+    "specifications": {
+      "Brand": "Adidas",
+      "Model": "X Crazyfast Pro Firm Ground",
+      "Category": "Footwear · Football Boots",
+      "ASIN": "B0C2K4Q9SX"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0C2K4Q9SX",
+    "affiliateUrl": "https://www.amazon.com/dp/B0C2K4Q9SX?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "choosing-football-boots-by-playing-surface"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "adidas-f50-club-messi-turf",
+    "slug": "adidas-f50-club-messi-turf",
+    "name": "Adidas F50 Club Messi Turf",
+    "brand": "Adidas",
+    "model": "F50 Club Messi Turf",
+    "productType": "Turf Shoes",
+    "primaryCategory": "footwear",
+    "secondaryCategories": [
+      "turf-shoes",
+      "turf-football-shoes",
+      "football"
+    ],
+    "attributes": [
+      "Turf Shoes",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "F50 Club Messi Turf",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": [
+      "Artificial Turf (TF)"
+    ],
+    "soleType": "TF (Turf)",
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Adidas F50 Club Messi Turf — verified Adidas turf shoes listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Adidas F50 Club Messi Turf.",
+    "specifications": {
+      "Brand": "Adidas",
+      "Model": "F50 Club Messi Turf",
+      "Category": "Footwear · Turf Shoes",
+      "ASIN": "B0CM83R1NF"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0CM83R1NF",
+    "affiliateUrl": "https://www.amazon.com/dp/B0CM83R1NF?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-build-a-goalkeeper-training-kit"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "adidas-goletto-ix-firm-multi-ground",
+    "slug": "adidas-goletto-ix-firm-multi-ground",
+    "name": "Adidas Goletto IX Firm Multi Ground",
+    "brand": "Adidas",
+    "model": "Goletto IX Firm Multi Ground",
+    "productType": "Junior Football Boots",
+    "primaryCategory": "footwear",
+    "secondaryCategories": [
+      "junior-football-boots",
+      "football",
+      "firm-ground-football-boots",
+      "junior-footwear"
+    ],
+    "attributes": [
+      "Junior Football Boots",
+      "Junior"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Junior",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "1Y",
+      "2Y",
+      "3Y",
+      "4Y",
+      "5Y"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Goletto IX Firm Multi Ground",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": [
+      "Natural Grass"
+    ],
+    "soleType": "FG (Firm Ground)",
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Adidas Goletto IX Firm Multi Ground — verified Adidas junior football boots listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Adidas Goletto IX Firm Multi Ground.",
+    "specifications": {
+      "Brand": "Adidas",
+      "Model": "Goletto IX Firm Multi Ground",
+      "Category": "Footwear · Junior Football Boots",
+      "ASIN": "B0D2JL8HST"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0D2JL8HST",
+    "affiliateUrl": "https://www.amazon.com/dp/B0D2JL8HST?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "choosing-football-boots-by-playing-surface"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "adidas-copa-mundial",
+    "slug": "adidas-copa-mundial",
+    "name": "Adidas Copa Mundial",
+    "brand": "Adidas",
+    "model": "Copa Mundial",
+    "productType": "Football Boots",
+    "primaryCategory": "footwear",
+    "secondaryCategories": [
+      "football-boots",
+      "football",
+      "firm-ground-football-boots"
+    ],
+    "attributes": [
+      "Football Boots",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Match / Elite",
+    "sport": "Football",
+    "sizes": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Copa Mundial",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": [
+      "Natural Grass"
+    ],
+    "soleType": "FG (Firm Ground)",
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Adidas Copa Mundial — verified Adidas football boots listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Adidas Copa Mundial.",
+    "specifications": {
+      "Brand": "Adidas",
+      "Model": "Copa Mundial",
+      "Category": "Footwear · Football Boots",
+      "ASIN": "B000G4MKT4"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B000G4MKT4",
+    "affiliateUrl": "https://www.amazon.com/dp/B000G4MKT4?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "choosing-football-boots-by-playing-surface"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "adidas-lite-racer-adapt-7-0",
+    "slug": "adidas-lite-racer-adapt-7-0",
+    "name": "Adidas Lite Racer Adapt 7.0",
+    "brand": "Adidas",
+    "model": "Lite Racer Adapt 7.0",
+    "productType": "Lifestyle Shoes",
+    "primaryCategory": "footwear",
+    "secondaryCategories": [
+      "lifestyle-shoes",
+      "lifestyle-sneakers"
+    ],
+    "attributes": [
+      "Lifestyle Shoes",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Lite Racer Adapt 7.0",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": null,
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Adidas Lite Racer Adapt 7.0 — verified Adidas lifestyle shoes listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Adidas Lite Racer Adapt 7.0.",
+    "specifications": {
+      "Brand": "Adidas",
+      "Model": "Lite Racer Adapt 7.0",
+      "Category": "Footwear · Lifestyle Shoes",
+      "ASIN": "B0CKM8M2WT"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0CKM8M2WT",
+    "affiliateUrl": "https://www.amazon.com/dp/B0CKM8M2WT?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-build-a-goalkeeper-training-kit"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "adidas-entrada-26-shorts",
+    "slug": "adidas-entrada-26-shorts",
+    "name": "Adidas Entrada 26 Shorts",
+    "brand": "Adidas",
+    "model": "Entrada 26 Shorts",
+    "productType": "Football Shorts",
+    "primaryCategory": "sportswear",
+    "secondaryCategories": [
+      "football-shorts",
+      "training-shorts",
+      "football"
+    ],
+    "attributes": [
+      "Football Shorts",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Entrada 26 Shorts",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": null,
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Adidas Entrada 26 Shorts — verified Adidas football shorts listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Adidas Entrada 26 Shorts.",
+    "specifications": {
+      "Brand": "Adidas",
+      "Model": "Entrada 26 Shorts",
+      "Category": "Sportswear · Football Shorts",
+      "ASIN": "B0F3NPTNXT"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0F3NPTNXT",
+    "affiliateUrl": "https://www.amazon.com/dp/B0F3NPTNXT?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-build-a-goalkeeper-training-kit"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "adidas-train-essentials-pique-3-stripes-shorts",
+    "slug": "adidas-train-essentials-pique-3-stripes-shorts",
+    "name": "Adidas Train Essentials Pique 3-Stripes Shorts",
+    "brand": "Adidas",
+    "model": "Train Essentials Pique 3-Stripes Shorts",
+    "productType": "Training Shorts",
+    "primaryCategory": "sportswear",
+    "secondaryCategories": [
+      "training-shorts",
+      "football"
+    ],
+    "attributes": [
+      "Training Shorts",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Train Essentials Pique 3-Stripes Shorts",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": null,
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Adidas Train Essentials Pique 3-Stripes Shorts — verified Adidas training shorts listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Adidas Train Essentials Pique 3-Stripes Shorts.",
+    "specifications": {
+      "Brand": "Adidas",
+      "Model": "Train Essentials Pique 3-Stripes Shorts",
+      "Category": "Sportswear · Training Shorts",
+      "ASIN": "B09Y2VGF2K"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B09Y2VGF2K",
+    "affiliateUrl": "https://www.amazon.com/dp/B09Y2VGF2K?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-build-a-goalkeeper-training-kit"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "under-armour-base-2-0-crew-neck-shirt",
+    "slug": "under-armour-base-2-0-crew-neck-shirt",
+    "name": "Under Armour Base 2.0 Crew Neck Shirt",
+    "brand": "Under Armour",
+    "model": "Base 2.0 Crew Neck Shirt",
+    "productType": "Base Layers",
+    "primaryCategory": "sportswear",
+    "secondaryCategories": [
+      "base-layers",
+      "compression-wear"
+    ],
+    "attributes": [
+      "Base Layers",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Base 2.0 Crew Neck Shirt",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": null,
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Under Armour Base 2.0 Crew Neck Shirt — verified Under Armour base layers listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Under Armour Base 2.0 Crew Neck Shirt.",
+    "specifications": {
+      "Brand": "Under Armour",
+      "Model": "Base 2.0 Crew Neck Shirt",
+      "Category": "Sportswear · Base Layers",
+      "ASIN": "B07K3H6MX8"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B07K3H6MX8",
+    "affiliateUrl": "https://www.amazon.com/dp/B07K3H6MX8?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-build-a-goalkeeper-training-kit"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "under-armour-tech-2-0-long-sleeve-shirt",
+    "slug": "under-armour-tech-2-0-long-sleeve-shirt",
+    "name": "Under Armour Tech 2.0 Long Sleeve Shirt",
+    "brand": "Under Armour",
+    "model": "Tech 2.0 Long Sleeve Shirt",
+    "productType": "Training Shirts",
+    "primaryCategory": "sportswear",
+    "secondaryCategories": [
+      "training-shirts"
+    ],
+    "attributes": [
+      "Training Shirts",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Tech 2.0 Long Sleeve Shirt",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": null,
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Under Armour Tech 2.0 Long Sleeve Shirt — verified Under Armour training shirts listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Under Armour Tech 2.0 Long Sleeve Shirt.",
+    "specifications": {
+      "Brand": "Under Armour",
+      "Model": "Tech 2.0 Long Sleeve Shirt",
+      "Category": "Sportswear · Training Shirts",
+      "ASIN": "B0785FR36Q"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0785FR36Q",
+    "affiliateUrl": "https://www.amazon.com/dp/B0785FR36Q?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-build-a-goalkeeper-training-kit"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "under-armour-coldgear-leggings",
+    "slug": "under-armour-coldgear-leggings",
+    "name": "Under Armour ColdGear Leggings",
+    "brand": "Under Armour",
+    "model": "ColdGear Leggings",
+    "productType": "Compression Clothing",
+    "primaryCategory": "sportswear",
+    "secondaryCategories": [
+      "compression-clothing",
+      "compression-wear",
+      "base-layers"
+    ],
+    "attributes": [
+      "Compression Clothing",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "ColdGear Leggings",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": null,
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Under Armour ColdGear Leggings — verified Under Armour compression clothing listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Under Armour ColdGear Leggings.",
+    "specifications": {
+      "Brand": "Under Armour",
+      "Model": "ColdGear Leggings",
+      "Category": "Sportswear · Compression Clothing",
+      "ASIN": "B08LNYYQSK"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B08LNYYQSK",
+    "affiliateUrl": "https://www.amazon.com/dp/B08LNYYQSK?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-build-a-goalkeeper-training-kit"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "under-armour-armour-fleece-joggers",
+    "slug": "under-armour-armour-fleece-joggers",
+    "name": "Under Armour Armour Fleece Joggers",
+    "brand": "Under Armour",
+    "model": "Armour Fleece Joggers",
+    "productType": "Joggers",
+    "primaryCategory": "apparel",
+    "secondaryCategories": [
+      "joggers",
+      "sportswear"
+    ],
+    "attributes": [
+      "Joggers",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Armour Fleece Joggers",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": null,
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Under Armour Armour Fleece Joggers — verified Under Armour joggers listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Under Armour Armour Fleece Joggers.",
+    "specifications": {
+      "Brand": "Under Armour",
+      "Model": "Armour Fleece Joggers",
+      "Category": "Apparel · Joggers",
+      "ASIN": "B09JKZH8VQ"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B09JKZH8VQ",
+    "affiliateUrl": "https://www.amazon.com/dp/B09JKZH8VQ?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-build-a-goalkeeper-training-kit"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "adidas-all-szn-soft-lux-full-zip-track-top",
+    "slug": "adidas-all-szn-soft-lux-full-zip-track-top",
+    "name": "Adidas All SZN Soft Lux Full-Zip Track Top",
+    "brand": "Adidas",
+    "model": "All SZN Soft Lux Full-Zip Track Top",
+    "productType": "Women's Track Tops",
+    "primaryCategory": "apparel",
+    "secondaryCategories": [
+      "women-s-track-tops",
+      "sportswear",
+      "womens-sportswear",
+      "training-jackets"
+    ],
+    "attributes": [
+      "Women's Track Tops",
+      "Adult"
+    ],
+    "gender": "Women",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "All SZN Soft Lux Full-Zip Track Top",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": null,
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Adidas All SZN Soft Lux Full-Zip Track Top — verified Adidas women's track tops listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Adidas All SZN Soft Lux Full-Zip Track Top.",
+    "specifications": {
+      "Brand": "Adidas",
+      "Model": "All SZN Soft Lux Full-Zip Track Top",
+      "Category": "Apparel · Women's Track Tops",
+      "ASIN": "B0DQFFFRQS"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0DQFFFRQS",
+    "affiliateUrl": "https://www.amazon.com/dp/B0DQFFFRQS?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-build-a-goalkeeper-training-kit"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "maestro-soccer-grip-socks",
+    "slug": "maestro-soccer-grip-socks",
+    "name": "Maestro Soccer Grip Socks",
+    "brand": "Maestro",
+    "model": "Soccer Grip Socks",
+    "productType": "Grip Socks",
+    "primaryCategory": "accessories",
+    "secondaryCategories": [
+      "grip-socks"
+    ],
+    "attributes": [
+      "Grip Socks",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Soccer Grip Socks",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": null,
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Maestro Soccer Grip Socks — verified Maestro grip socks listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Maestro Soccer Grip Socks.",
+    "specifications": {
+      "Brand": "Maestro",
+      "Model": "Soccer Grip Socks",
+      "Category": "Accessories · Grip Socks",
+      "ASIN": "B0BHM92JN9"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0BHM92JN9",
+    "affiliateUrl": "https://www.amazon.com/dp/B0BHM92JN9?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-build-a-goalkeeper-training-kit"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "nike-mercurial-lite-shin-guards",
+    "slug": "nike-mercurial-lite-shin-guards",
+    "name": "Nike Mercurial Lite Shin Guards",
+    "brand": "Nike",
+    "model": "Mercurial Lite Shin Guards",
+    "productType": "Shin Guards",
+    "primaryCategory": "accessories",
+    "secondaryCategories": [
+      "shin-guards",
+      "football"
+    ],
+    "attributes": [
+      "Shin Guards",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Mercurial Lite Shin Guards",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": null,
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Nike Mercurial Lite Shin Guards — verified Nike shin guards listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Nike Mercurial Lite Shin Guards.",
+    "specifications": {
+      "Brand": "Nike",
+      "Model": "Mercurial Lite Shin Guards",
+      "Category": "Accessories · Shin Guards",
+      "ASIN": "B0B5HDKBVL"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0B5HDKBVL",
+    "affiliateUrl": "https://www.amazon.com/dp/B0B5HDKBVL?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-build-a-goalkeeper-training-kit"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "g-form-pro-s-blade-soccer-shin-guards",
+    "slug": "g-form-pro-s-blade-soccer-shin-guards",
+    "name": "G-Form Pro S Blade Soccer Shin Guards",
+    "brand": "G-Form",
+    "model": "Pro S Blade Soccer Shin Guards",
+    "productType": "Shin Guards",
+    "primaryCategory": "accessories",
+    "secondaryCategories": [
+      "shin-guards",
+      "football"
+    ],
+    "attributes": [
+      "Shin Guards",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Match / Elite",
+    "sport": "Football",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Pro S Blade Soccer Shin Guards",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": null,
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "G-Form Pro S Blade Soccer Shin Guards — verified G-Form shin guards listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering G-Form Pro S Blade Soccer Shin Guards.",
+    "specifications": {
+      "Brand": "G-Form",
+      "Model": "Pro S Blade Soccer Shin Guards",
+      "Category": "Accessories · Shin Guards",
+      "ASIN": "B08D2P8877"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B08D2P8877",
+    "affiliateUrl": "https://www.amazon.com/dp/B08D2P8877?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-build-a-goalkeeper-training-kit"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "under-armour-undeniable-sackpack",
+    "slug": "under-armour-undeniable-sackpack",
+    "name": "Under Armour Undeniable Sackpack",
+    "brand": "Under Armour",
+    "model": "Undeniable Sackpack",
+    "productType": "Sports Bags",
+    "primaryCategory": "accessories",
+    "secondaryCategories": [
+      "sports-bags"
+    ],
+    "attributes": [
+      "Sports Bags",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Undeniable Sackpack",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": null,
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Under Armour Undeniable Sackpack — verified Under Armour sports bags listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Under Armour Undeniable Sackpack.",
+    "specifications": {
+      "Brand": "Under Armour",
+      "Model": "Undeniable Sackpack",
+      "Category": "Accessories · Sports Bags",
+      "ASIN": "B093LQPSV9"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B093LQPSV9",
+    "affiliateUrl": "https://www.amazon.com/dp/B093LQPSV9?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-build-a-goalkeeper-training-kit"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "under-armour-blitzing-cap",
+    "slug": "under-armour-blitzing-cap",
+    "name": "Under Armour Blitzing Cap",
+    "brand": "Under Armour",
+    "model": "Blitzing Cap",
+    "productType": "Caps",
+    "primaryCategory": "accessories",
+    "secondaryCategories": [
+      "caps",
+      "apparel"
+    ],
+    "attributes": [
+      "Caps",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Blitzing Cap",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": null,
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Under Armour Blitzing Cap — verified Under Armour caps listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Under Armour Blitzing Cap.",
+    "specifications": {
+      "Brand": "Under Armour",
+      "Model": "Blitzing Cap",
+      "Category": "Accessories · Caps",
+      "ASIN": "B0C131VR9M"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0C131VR9M",
+    "affiliateUrl": "https://www.amazon.com/dp/B0C131VR9M?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-build-a-goalkeeper-training-kit"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "under-armour-launch-run-visor",
+    "slug": "under-armour-launch-run-visor",
+    "name": "Under Armour Launch Run Visor",
+    "brand": "Under Armour",
+    "model": "Launch Run Visor",
+    "productType": "Visors",
+    "primaryCategory": "accessories",
+    "secondaryCategories": [
+      "visors",
+      "apparel"
+    ],
+    "attributes": [
+      "Visors",
+      "Adult"
+    ],
+    "gender": "Unisex",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Launch Run Visor",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": null,
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Under Armour Launch Run Visor — verified Under Armour visors listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Under Armour Launch Run Visor.",
+    "specifications": {
+      "Brand": "Under Armour",
+      "Model": "Launch Run Visor",
+      "Category": "Accessories · Visors",
+      "ASIN": "B089KHHRRR"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B089KHHRRR",
+    "affiliateUrl": "https://www.amazon.com/dp/B089KHHRRR?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-build-a-goalkeeper-training-kit"
+    ],
+    "commerceType": "amazon_affiliate",
+    "futureSku": null,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "adidas-women-s-cushioned-3-stripe-socks",
+    "slug": "adidas-women-s-cushioned-3-stripe-socks",
+    "name": "Adidas Women's Cushioned 3-Stripe Socks",
+    "brand": "Adidas",
+    "model": "Women's Cushioned 3-Stripe Socks",
+    "productType": "Sports Socks",
+    "primaryCategory": "accessories",
+    "secondaryCategories": [
+      "sports-socks"
+    ],
+    "attributes": [
+      "Sports Socks",
+      "Adult"
+    ],
+    "gender": "Women",
+    "ageGroup": "Adult",
+    "skillLevel": "Academy / Match",
+    "sport": "Football",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Standard"
+    ],
+    "materials": "Manufacturer specification (see Amazon listing)",
+    "technology": "Women's Cushioned 3-Stripe Socks",
+    "gloveCut": null,
+    "fingerProtection": null,
+    "playingSurface": null,
+    "soleType": null,
+    "weatherSuitability": [
+      "All-Weather"
+    ],
+    "editorialDescription": "Adidas Women's Cushioned 3-Stripe Socks — verified Adidas sports socks listing on Amazon.com.",
+    "buyingAdvice": "Check sizing and surface compatibility on Amazon.com before ordering Adidas Women's Cushioned 3-Stripe Socks.",
+    "specifications": {
+      "Brand": "Adidas",
+      "Model": "Women's Cushioned 3-Stripe Socks",
+      "Category": "Accessories · Sports Socks",
+      "ASIN": "B0F3L5W7HB"
+    },
+    "imageSource": "withheld_pending_api",
+    "imageRights": "Requires Amazon Creators API or manufacturer authorization",
+    "authorizedImageUrl": null,
+    "imageExpiresAt": null,
+    "marketplace": "US",
+    "asin": "B0F3L5W7HB",
+    "affiliateUrl": "https://www.amazon.com/dp/B0F3L5W7HB?tag=xelarindo-20",
+    "verificationStatus": "verified_asin",
+    "lastVerified": "2026-11-27",
+    "availabilityStatus": "check_on_amazon",
+    "authorizedPrice": null,
+    "priceTimestamp": null,
+    "featured": false,
+    "relatedProducts": [],
+    "relatedGuides": [
+      "how-to-build-a-goalkeeper-training-kit"
+    ],
     "commerceType": "amazon_affiliate",
     "futureSku": null,
     "publicationStatus": "published"
