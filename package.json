@@ -7,6 +7,8 @@
     "build": "node scripts/build-site.mjs",
     "validate": "node scripts/validate-catalog.mjs",
     "audit": "node scripts/seo-audit.mjs",
+    "export": "node scripts/export-catalogue-files.mjs",
+    "sync:creators": "node scripts/creators-api-sync.mjs",
     "serve": "python3 -m http.server 8787"
   },
   "devDependencies": {}
