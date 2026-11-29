@@ -112,19 +112,14 @@
       var mps = window.S1GK_AFFILIATE.MARKETPLACES;
       mpSelect.innerHTML = Object.keys(mps).map(function (code) {
         var m = mps[code];
-        var label = m.configured ? (m.code + ' · ' + m.domain) : (m.code + ' · ' + m.name + ' (Soon)');
-        return '<option value="' + code + '">' + label + '</option>';
+        return '<option value="' + code + '">' + m.code + ' · ' + m.name + ' (Global Earning)</option>';
       }).join('');
       mpSelect.value = window.S1GK_AFFILIATE.getSelectedMarketplaceCode();
       mpSelect.addEventListener('change', function () {
         window.S1GK_AFFILIATE.setSelectedMarketplaceCode(mpSelect.value);
         window.S1GK_AFFILIATE.hydrateAffiliateLinks();
         var active = window.S1GK_AFFILIATE.getActiveMarketplace();
-        if (mpSelect.value !== active.code) {
-          toast(mpSelect.value + ' marketplace is not yet active; affiliate links route via ' + active.domain + '.');
-        } else {
-          toast('Marketplace set to ' + active.domain);
-        }
+        toast('Region set to ' + active.name + ' · Global Earning active via Amazon.com');
       });
     }
   }
@@ -409,12 +404,96 @@
     });
   }
 
+  function hydrateGearPick() {
+    var section = $('#gearPickSection');
+    if (!section) return;
+
+    function renderGearPickData(data) {
+      if (!data || !data.ok) return;
+      var visualEl = $('#gearPickVisual');
+      var kickerEl = $('#gearPickKicker');
+      var titleEl = $('#gearPickTitle');
+      var guidanceEl = $('#gearPickGuidance');
+      var specsEl = $('#gearPickSpecs');
+      var actionsEl = $('#gearPickActions');
+      var disclosureEl = $('#gearPickDisclosure');
+
+      if (data.pickType === 'amazon_affiliate' && data.product) {
+        var p = data.product;
+        var url = window.S1GK_AFFILIATE ? window.S1GK_AFFILIATE.buildAmazonProductUrl(p.asin) : data.affiliateUrl;
+        if (visualEl) {
+          visualEl.innerHTML =
+            '<div class="gear-pick-badge-row">' +
+              '<span class="gear-pick-live-pill">OWN THE BOX · GEAR PICK OF THE DAY</span>' +
+              '<span class="spec-tag">' + (data.slotWeight || p.productType) + '</span>' +
+            '</div>' +
+            (p.authorizedImageUrl
+              ? '<img src="' + p.authorizedImageUrl + '" alt="' + p.name + '" loading="eager">'
+              : '<div style="padding:1.25rem 0;">' +
+                  '<span class="product-brand-pill">' + p.brand + '</span>' +
+                  '<h3 style="margin:0.75rem 0 0.25rem;font-size:1.35rem;">' + p.model + '</h3>' +
+                  '<p class="product-asin-note" style="margin:0;">Verified ASIN: ' + p.asin + ' · Authorized photo pending Creators API</p>' +
+                '</div>') +
+            '<div class="product-asin-note">' + data.date + ' (' + (data.timezone || 'Europe/Amsterdam') + ') · Day ' + (data.dayIndex || 1) + ' of 30</div>';
+        }
+        if (kickerEl) kickerEl.textContent = p.brand + ' · ' + p.productType;
+        if (titleEl) titleEl.innerHTML = '<a href="/products/' + p.slug + '/">' + p.name + '</a>';
+        if (guidanceEl) guidanceEl.textContent = p.buyingAdvice || p.editorialDescription;
+        if (specsEl) {
+          var specs = [p.brand, p.productType, p.gloveCut || p.soleType || p.skillLevel].concat((p.playingSurface || []).slice(0, 2)).filter(Boolean);
+          specsEl.innerHTML = specs.map(function (s) { return '<span class="spec-tag">' + s + '</span>'; }).join('');
+        }
+        if (actionsEl) {
+          actionsEl.innerHTML =
+            '<a class="btn btn-primary" id="gearPickCta" href="' + url + '" data-asin="' + p.asin + '" data-product-id="' + p.id + '" data-brand="' + p.brand + '" data-category="' + p.primaryCategory + '" data-gear-pick="true" rel="sponsored noopener noreferrer" target="_blank">CHECK PRICE ON AMAZON</a>' +
+            '<a class="btn btn-secondary" href="/products/' + p.slug + '/">Full Specs &amp; Sizing</a>' +
+            '<button class="btn btn-ghost" type="button" data-save-kit="' + p.id + '">Save to My Kit</button>';
+        }
+        if (disclosureEl) disclosureEl.textContent = 'Sold by Amazon · ' + (data.disclosure || 'As an Amazon Associate I earn from qualifying purchases.');
+        if (window.S1GK_CONSENT) {
+          window.S1GK_CONSENT.track('gear_pick_impression', { productId: p.id, brand: p.brand, asin: p.asin, category: p.primaryCategory, metadata: { date: data.date, dayIndex: data.dayIndex } });
+        }
+      } else if (data.editorial) {
+        var ed = data.editorial;
+        if (visualEl) {
+          visualEl.innerHTML =
+            '<div class="gear-pick-badge-row">' +
+              '<span class="gear-pick-live-pill">OWN THE BOX · S1GK ORIGINALS CONCEPT</span>' +
+              '<span class="spec-tag">Forthcoming Release</span>' +
+            '</div>' +
+            '<div style="padding:1.25rem 0;">' +
+              '<span class="product-brand-pill">S1GK ORIGINALS</span>' +
+              '<h3 style="margin:0.75rem 0 0.25rem;font-size:1.35rem;">' + ed.name + '</h3>' +
+              '<p class="product-asin-note" style="margin:0;">Forthcoming proprietary concept — not yet available for purchase</p>' +
+            '</div>' +
+            '<div class="product-asin-note">' + data.date + ' (' + (data.timezone || 'Europe/Amsterdam') + ')</div>';
+        }
+        if (kickerEl) kickerEl.textContent = 'S1GK Originals · ' + (ed.category || 'Concept');
+        if (titleEl) titleEl.innerHTML = '<a href="' + (ed.slug || '/originals/') + '">' + ed.name + '</a>';
+        if (guidanceEl) guidanceEl.textContent = ed.description;
+        if (specsEl) specsEl.innerHTML = '<span class="spec-tag">Forthcoming Concept</span><span class="spec-tag">Waitlist Open</span>';
+        if (actionsEl) actionsEl.innerHTML = '<a class="btn btn-primary" href="' + (ed.slug || '/originals/') + '">Explore S1GK Originals Concept</a>';
+        if (disclosureEl) disclosureEl.textContent = data.disclosure || 'Forthcoming S1GK Originals concept — not yet available for purchase.';
+      }
+    }
+
+    fetch('/api/gear-pick')
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (data) {
+        if (data && data.ok) {
+          renderGearPickData(data);
+        }
+      })
+      .catch(function () { /* Keep static SSR fallback if offline */ });
+  }
+
   function init() {
     wireMegaMenu();
     wireDrawers();
     wireUtilitySelectors();
     wireForms();
     wireKitActions();
+    hydrateGearPick();
     if (window.S1GK_MYKIT) window.S1GK_MYKIT.updateBadge();
     if (window.S1GK_AFFILIATE) window.S1GK_AFFILIATE.hydrateAffiliateLinks();
 

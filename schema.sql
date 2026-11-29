@@ -48,3 +48,27 @@ CREATE TABLE IF NOT EXISTS analytics_events (
   metadata TEXT,
   created_at TEXT NOT NULL
 );
+
+CREATE INDEX IF NOT EXISTS idx_analytics_event_date ON analytics_events(event_name, created_at);
+
+CREATE TABLE IF NOT EXISTS gear_pick_overrides (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  override_date TEXT,
+  override_type TEXT NOT NULL,
+  product_id TEXT,
+  asin TEXT,
+  note TEXT,
+  active INTEGER NOT NULL DEFAULT 1,
+  created_at TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS integrity_reports (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  run_date TEXT NOT NULL,
+  total_products INTEGER NOT NULL,
+  total_links INTEGER NOT NULL,
+  issue_count INTEGER NOT NULL DEFAULT 0,
+  status TEXT NOT NULL,
+  details TEXT,
+  created_at TEXT NOT NULL
+);

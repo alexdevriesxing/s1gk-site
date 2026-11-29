@@ -1,0 +1,21 @@
+name: Daily Affiliate Integrity Monitor
+
+on:
+  schedule:
+    - cron: '15 2 * * *'
+  workflow_dispatch:
+
+jobs:
+  integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run catalog validation
+        run: node scripts/validate-catalog.mjs
+      - name: Run SEO & affiliate link audit
+        run: node scripts/seo-audit.mjs
+      - name: Run daily integrity check (including live production endpoints)
+        run: node scripts/daily-integrity-check.mjs --live

@@ -1,0 +1,353 @@
+{
+  "version": "1.0.0",
+  "timezone": "Europe/Amsterdam",
+  "epochDate": "2026-11-01",
+  "rotationDays": 30,
+  "generatedAt": "2026-11-29T11:38:49.434Z",
+  "weights": {
+    "goalkeeping": "50%",
+    "footwear": "26.7%",
+    "sportswearAndAccessories": "23.3%"
+  },
+  "schedule": [
+    {
+      "dayIndex": 1,
+      "slotWeight": "Goalkeeper Equipment",
+      "productId": "reusch-attrakt-regrip",
+      "asin": "B0CP5QL3KR",
+      "brand": "Reusch",
+      "name": "Reusch Attrakt RE:GRIP Goalkeeper Gloves",
+      "productType": "Goalkeeper Gloves",
+      "primaryCategory": "goalkeeping",
+      "affiliateUrl": "https://www.amazon.com/dp/B0CP5QL3KR?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 2,
+      "slotWeight": "Football Boots & Footwear",
+      "productId": "puma-future-ultimate-fg",
+      "asin": "B0CBYHNPH6",
+      "brand": "Puma",
+      "name": "PUMA Men's Future Ultimate Firm Ground Football Boots",
+      "productType": "Football Boots",
+      "primaryCategory": "footwear",
+      "affiliateUrl": "https://www.amazon.com/dp/B0CBYHNPH6?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 3,
+      "slotWeight": "Goalkeeper Equipment",
+      "productId": "reusch-attrakt-infinity",
+      "asin": "B0BRYGH1MP",
+      "brand": "Reusch",
+      "name": "Reusch Attrakt Infinity Goalkeeper Gloves",
+      "productType": "Goalkeeper Gloves",
+      "primaryCategory": "goalkeeping",
+      "affiliateUrl": "https://www.amazon.com/dp/B0BRYGH1MP?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 4,
+      "slotWeight": "Sportswear & Accessories",
+      "productId": "storelli-bodyshield-leg-guards",
+      "asin": "B01J1ZCUBQ",
+      "brand": "Storelli",
+      "name": "Storelli BodyShield Leg Guards",
+      "productType": "Protective Equipment",
+      "primaryCategory": "football",
+      "affiliateUrl": "https://www.amazon.com/dp/B01J1ZCUBQ?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 5,
+      "slotWeight": "Goalkeeper Equipment",
+      "productId": "reusch-pure-contact-gold-x",
+      "asin": "B0BHHRPZNG",
+      "brand": "Reusch",
+      "name": "Reusch Pure Contact Gold X AdaptiveFlex Goalkeeper Gloves",
+      "productType": "Goalkeeper Gloves",
+      "primaryCategory": "goalkeeping",
+      "affiliateUrl": "https://www.amazon.com/dp/B0BHHRPZNG?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 6,
+      "slotWeight": "Football Boots & Footwear",
+      "productId": "puma-ultra-match-women",
+      "asin": "B0CN35B7LB",
+      "brand": "Puma",
+      "name": "PUMA Women's Ultra Match FG/AG Football Boots",
+      "productType": "Football Boots",
+      "primaryCategory": "footwear",
+      "affiliateUrl": "https://www.amazon.com/dp/B0CN35B7LB?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 7,
+      "slotWeight": "Goalkeeper Equipment",
+      "productId": "reusch-pure-contact-fusion",
+      "asin": "B09YMT9HX8",
+      "brand": "Reusch",
+      "name": "Reusch Pure Contact Fusion Goalkeeper Gloves",
+      "productType": "Goalkeeper Gloves",
+      "primaryCategory": "goalkeeping",
+      "affiliateUrl": "https://www.amazon.com/dp/B09YMT9HX8?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 8,
+      "slotWeight": "Sportswear & Accessories",
+      "productId": "ua-tech-2-tshirt-men",
+      "asin": "B0785VXRX2",
+      "brand": "Under Armour",
+      "name": "Under Armour Men's Tech 2.0 Short-Sleeve Training Shirt",
+      "productType": "Training Shirts",
+      "primaryCategory": "sportswear",
+      "affiliateUrl": "https://www.amazon.com/dp/B0785VXRX2?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 9,
+      "slotWeight": "Goalkeeper Equipment",
+      "productId": "reusch-attrakt-freegel-orthotec",
+      "asin": "B0CP5Q57T7",
+      "brand": "Reusch",
+      "name": "Reusch Attrakt Freegel Fusion Ortho-Tec Goalkeeper Gloves",
+      "productType": "Goalkeeper Gloves",
+      "primaryCategory": "goalkeeping",
+      "affiliateUrl": "https://www.amazon.com/dp/B0CP5Q57T7?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 10,
+      "slotWeight": "Football Boots & Footwear",
+      "productId": "adidas-samba-indoor",
+      "asin": "B0CKMKQ768",
+      "brand": "Adidas",
+      "name": "Adidas Samba Classic Indoor Football & Lifestyle Sneakers",
+      "productType": "Indoor & Lifestyle Footwear",
+      "primaryCategory": "footwear",
+      "affiliateUrl": "https://www.amazon.com/dp/B0CKMKQ768?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 11,
+      "slotWeight": "Goalkeeper Equipment",
+      "productId": "uhlsport-comfort-absolutgrip",
+      "asin": "B0CSFWKPD1",
+      "brand": "Uhlsport",
+      "name": "Uhlsport Comfort Absolutgrip Goalkeeper Gloves",
+      "productType": "Goalkeeper Gloves",
+      "primaryCategory": "goalkeeping",
+      "affiliateUrl": "https://www.amazon.com/dp/B0CSFWKPD1?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 12,
+      "slotWeight": "Sportswear & Accessories",
+      "productId": "nike-academy-jersey-men",
+      "asin": "B09XMTW5F2",
+      "brand": "Nike",
+      "name": "Nike Men's Dri-FIT Academy Short-Sleeve Training Jersey",
+      "productType": "Performance Shirts",
+      "primaryCategory": "sportswear",
+      "affiliateUrl": "https://www.amazon.com/dp/B09XMTW5F2?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 13,
+      "slotWeight": "Goalkeeper Equipment",
+      "productId": "uhlsport-comfort-absolutgrip-hn",
+      "asin": "B0CSFTWFFZ",
+      "brand": "Uhlsport",
+      "name": "Uhlsport Comfort Absolutgrip HN Goalkeeper Gloves",
+      "productType": "Goalkeeper Gloves",
+      "primaryCategory": "goalkeeping",
+      "affiliateUrl": "https://www.amazon.com/dp/B0CSFTWFFZ?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 14,
+      "slotWeight": "Football Boots & Footwear",
+      "productId": "asics-gel-excite-10-men",
+      "asin": "B0CFNDXGD7",
+      "brand": "ASICS",
+      "name": "ASICS Men's Gel-Excite 10 Running Shoes",
+      "productType": "Running Shoes",
+      "primaryCategory": "footwear",
+      "affiliateUrl": "https://www.amazon.com/dp/B0CFNDXGD7?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 15,
+      "slotWeight": "Goalkeeper Equipment",
+      "productId": "uhlsport-speed-contact-soft",
+      "asin": "B0B7BWWHBC",
+      "brand": "Uhlsport",
+      "name": "Uhlsport Speed Contact Soft Goalkeeper Gloves",
+      "productType": "Goalkeeper Gloves",
+      "primaryCategory": "goalkeeping",
+      "affiliateUrl": "https://www.amazon.com/dp/B0B7BWWHBC?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 16,
+      "slotWeight": "Sportswear & Accessories",
+      "productId": "adidas-tiro-23-pants-men",
+      "asin": "B09XLK4GK7",
+      "brand": "Adidas",
+      "name": "Adidas Men's Tiro 23 League Training Pants",
+      "productType": "Tracksuits & Training Pants",
+      "primaryCategory": "sportswear",
+      "affiliateUrl": "https://www.amazon.com/dp/B09XLK4GK7?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 17,
+      "slotWeight": "Goalkeeper Equipment",
+      "productId": "storelli-bodyshield-ls-undershirt",
+      "asin": "B09F9M5ND6",
+      "brand": "Storelli",
+      "name": "Storelli BodyShield Long Sleeve Goalkeeper Undershirt",
+      "productType": "Padded Protection",
+      "primaryCategory": "goalkeeping",
+      "affiliateUrl": "https://www.amazon.com/dp/B09F9M5ND6?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 18,
+      "slotWeight": "Football Boots & Footwear",
+      "productId": "asics-gel-excite-10-women",
+      "asin": "B0CFNT9B3P",
+      "brand": "ASICS",
+      "name": "ASICS Women's Gel-Excite 10 Running Shoes",
+      "productType": "Running Shoes",
+      "primaryCategory": "footwear",
+      "affiliateUrl": "https://www.amazon.com/dp/B0CFNT9B3P?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 19,
+      "slotWeight": "Goalkeeper Equipment",
+      "productId": "adidas-predator-pro",
+      "asin": "B0C5J8YQCQ",
+      "brand": "Adidas",
+      "name": "Adidas Predator Pro Goalkeeper Gloves",
+      "productType": "Goalkeeper Gloves",
+      "primaryCategory": "goalkeeping",
+      "affiliateUrl": "https://www.amazon.com/dp/B0C5J8YQCQ?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 20,
+      "slotWeight": "Sportswear & Accessories",
+      "productId": "sklz-agility-ladder",
+      "asin": "B002CLM300",
+      "brand": "SKLZ",
+      "name": "SKLZ Quick Ladder 15-Foot Speed & Agility Ladder",
+      "productType": "Agility Ladders",
+      "primaryCategory": "accessories",
+      "affiliateUrl": "https://www.amazon.com/dp/B002CLM300?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 21,
+      "slotWeight": "Goalkeeper Equipment",
+      "productId": "adidas-predator-competition",
+      "asin": "B0CKWQ3QTD",
+      "brand": "Adidas",
+      "name": "Adidas Predator Competition Goalkeeper Gloves",
+      "productType": "Goalkeeper Gloves",
+      "primaryCategory": "goalkeeping",
+      "affiliateUrl": "https://www.amazon.com/dp/B0CKWQ3QTD?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 22,
+      "slotWeight": "Football Boots & Footwear",
+      "productId": "asics-gel-venture-8-men",
+      "asin": "B09WC88TGM",
+      "brand": "ASICS",
+      "name": "ASICS Men's Gel-Venture 8 Trail & Conditioning Shoes",
+      "productType": "Running Shoes",
+      "primaryCategory": "footwear",
+      "affiliateUrl": "https://www.amazon.com/dp/B09WC88TGM?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 23,
+      "slotWeight": "Goalkeeper Equipment",
+      "productId": "adidas-predator-training-adult",
+      "asin": "B0CCQWFBSK",
+      "brand": "Adidas",
+      "name": "Adidas Predator Training Goalkeeper Gloves (Adult)",
+      "productType": "Goalkeeper Gloves",
+      "primaryCategory": "goalkeeping",
+      "affiliateUrl": "https://www.amazon.com/dp/B0CCQWFBSK?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 24,
+      "slotWeight": "Sportswear & Accessories",
+      "productId": "under-armour-base-2-0-crew-neck-shirt",
+      "asin": "B07K3H6MX8",
+      "brand": "Under Armour",
+      "name": "Under Armour Base 2.0 Crew Neck Shirt",
+      "productType": "Base Layers",
+      "primaryCategory": "sportswear",
+      "affiliateUrl": "https://www.amazon.com/dp/B07K3H6MX8?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 25,
+      "slotWeight": "Goalkeeper Equipment",
+      "productId": "storelli-bodyshield-34-leggings",
+      "asin": "B09FY9SKBK",
+      "brand": "Storelli",
+      "name": "Storelli BodyShield 3/4 Goalkeeper Leggings",
+      "productType": "Padded Protection",
+      "primaryCategory": "goalkeeping",
+      "affiliateUrl": "https://www.amazon.com/dp/B09FY9SKBK?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 26,
+      "slotWeight": "Football Boots & Footwear",
+      "productId": "new-balance-tekela-magia-low-laced-fg-v4",
+      "asin": "B0D35H3Q9R",
+      "brand": "New Balance",
+      "name": "New Balance Tekela Magia Low Laced FG V4+",
+      "productType": "Football Boots",
+      "primaryCategory": "footwear",
+      "affiliateUrl": "https://www.amazon.com/dp/B0D35H3Q9R?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 27,
+      "slotWeight": "Goalkeeper Equipment",
+      "productId": "reusch-attrakt-infinity-finger-support",
+      "asin": "B0CTDMGQ5Y",
+      "brand": "Reusch",
+      "name": "Reusch Attrakt Infinity Finger Support",
+      "productType": "Gloves",
+      "primaryCategory": "goalkeeping",
+      "affiliateUrl": "https://www.amazon.com/dp/B0CTDMGQ5Y?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 28,
+      "slotWeight": "Sportswear & Accessories",
+      "productId": "adidas-defender-duffel-small",
+      "asin": "B0CYTKDVBY",
+      "brand": "Adidas",
+      "name": "Adidas Defender Duffel Bag (Small 42L)",
+      "productType": "Sports Bags",
+      "primaryCategory": "accessories",
+      "affiliateUrl": "https://www.amazon.com/dp/B0CYTKDVBY?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 29,
+      "slotWeight": "Goalkeeper Equipment",
+      "productId": "uhlsport-aquagrip-hn",
+      "asin": "B0C74PQFTN",
+      "brand": "Uhlsport",
+      "name": "Uhlsport Aquagrip HN",
+      "productType": "Gloves",
+      "primaryCategory": "goalkeeping",
+      "affiliateUrl": "https://www.amazon.com/dp/B0C74PQFTN?tag=xelarindo-20"
+    },
+    {
+      "dayIndex": 30,
+      "slotWeight": "Football Boots & Footwear",
+      "productId": "new-balance-furon-dispatch-fg-v7",
+      "asin": "B0CGL1CNHD",
+      "brand": "New Balance",
+      "name": "New Balance Furon Dispatch FG V7+",
+      "productType": "Football Boots",
+      "primaryCategory": "footwear",
+      "affiliateUrl": "https://www.amazon.com/dp/B0CGL1CNHD?tag=xelarindo-20"
+    }
+  ],
+  "fallbackEditorial": {
+    "type": "originals_editorial",
+    "id": "junior-one-glove",
+    "name": "S1GK Junior One Glove",
+    "category": "Goalkeeper Gloves",
+    "description": "Forthcoming junior goalkeeper glove concept designed around comfort, easy wrist entry, and confidence-building training habits.",
+    "slug": "/products/junior-one-glove/",
+    "statusLabel": "Forthcoming S1GK Originals Concept — Not Yet Available for Purchase"
+  }
+}

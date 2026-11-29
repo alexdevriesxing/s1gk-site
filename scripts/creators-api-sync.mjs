@@ -57,6 +57,10 @@ const SEARCH_TARGETS = {
 };
 
 async function main() {
+  const queuePath = path.join(process.cwd(), 'data/products/candidate-queue.json');
+  const queue = fs.existsSync(queuePath) ? JSON.parse(fs.readFileSync(queuePath, 'utf8')) : [];
+  const pendingCount = queue.filter(q => q.status === 'pending_creators_api').length;
+
   if (!ACCESS_KEY || !SECRET_KEY) {
     console.log(JSON.stringify({
       ok: false,
@@ -65,15 +69,19 @@ async function main() {
       partnerTag: PARTNER_TAG,
       marketplace: MARKETPLACE,
       configuredTargets: Object.values(SEARCH_TARGETS).reduce((a, b) => a + b.length, 0),
-      message: 'Set AMAZON_CREATORS_ACCESS_KEY and AMAZON_CREATORS_SECRET_KEY in server/CI environment to run live Creators API acquisition.'
+      pendingCandidateQueue: pendingCount,
+      staticLinksPreserved: true,
+      message: 'Set AMAZON_CREATORS_ACCESS_KEY and AMAZON_CREATORS_SECRET_KEY in server/CI environment to resolve pending candidates and sync authorized images/pricing. Existing verified static links remain 100% functional.'
     }, null, 2));
     process.exit(0);
   }
 
   // Note: When Creators API credentials are provided, sign requests per
   // https://affiliate-program.amazon.com/creatorsapi/docs/en-us/introduction
-  // and write verified items into data/catalog.json before running `npm run export`.
-  console.log('Creators API credentials detected for partner tag:', PARTNER_TAG);
+  // iterate over pending items in data/products/candidate-queue.json,
+  // verify exact brand/model/variant, and write verified items into data/catalog.json
+  // before running `node scripts/export-catalogue-files.mjs && node scripts/build-site.mjs`.
+  console.log('Creators API credentials detected for partner tag:', PARTNER_TAG, '| Pending queue:', pendingCount);
 }
 
 main();

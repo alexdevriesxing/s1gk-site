@@ -72,10 +72,25 @@
       score += 15;
     }
 
-    if (prefs.surface === 'indoor' && p.soleType && p.soleType.indexOf('IC') !== -1) {
-      score += 40; reasons.push('Non-marking indoor court outsole');
-    } else if ((prefs.surface === 'fg' || prefs.surface === 'ag') && p.soleType && p.soleType.indexOf('FG/AG') !== -1) {
-      score += 30; reasons.push('Versatile FG/AG stud geometry');
+    if (prefs.surface === 'indoor') {
+      if (p.soleType && p.soleType.indexOf('IC') !== -1) {
+        score += 45; reasons.push('Non-marking indoor court outsole');
+      } else {
+        return -1; // Never recommend cleated FG/SG/AG boots for indoor courts
+      }
+    } else if (prefs.surface === 'turf') {
+      if (p.soleType && (p.soleType.indexOf('TF') !== -1 || p.soleType.indexOf('FG/AG') !== -1)) {
+        score += 38; reasons.push('Turf-safe outsole (' + p.soleType + ')');
+      } else if (p.soleType && p.soleType.indexOf('SG') !== -1) {
+        return -1; // Never recommend metal SG studs on turf
+      }
+    } else if (prefs.surface === 'ag') {
+      if (p.soleType && p.soleType.indexOf('SG') !== -1) return -1;
+      if (p.soleType && (p.soleType.indexOf('AG') !== -1 || p.soleType.indexOf('FG/AG') !== -1 || p.soleType.indexOf('MG') !== -1)) {
+        score += 35; reasons.push('Artificial turf compatible (' + p.soleType + ')');
+      }
+    } else if (prefs.surface === 'fg' && p.soleType && (p.soleType.indexOf('FG') !== -1 || p.soleType.indexOf('SG') !== -1)) {
+      score += 30; reasons.push('Natural grass traction (' + p.soleType + ')');
     }
 
     if (prefs.width === 'wide' && (p.attributes || []).indexOf('Wide-Foot Friendly') !== -1) {

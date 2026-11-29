@@ -91,12 +91,16 @@
     document.addEventListener('click', function (e) {
       var a = e.target.closest('a[data-asin]');
       if (!a) return;
-      track('affiliate_click', {
+      var payload = {
         asin: a.getAttribute('data-asin'),
         productId: a.getAttribute('data-product-id') || null,
         brand: a.getAttribute('data-brand') || null,
         category: a.getAttribute('data-category') || null
-      });
+      };
+      track('affiliate_click', payload);
+      if (a.getAttribute('data-gear-pick') === 'true') {
+        track('gear_pick_click', payload);
+      }
     });
   }
 

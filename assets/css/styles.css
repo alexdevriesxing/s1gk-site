@@ -377,3 +377,105 @@ th { background: var(--bg-elevated); color: var(--accent); font-size: 0.78rem; t
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; scroll-behavior: auto !important; }
 }
+
+/* OWN THE BOX — Gear Pick of the Day Showcase */
+.gear-pick-section {
+  background: radial-gradient(circle at 12% 15%, rgba(163, 230, 53, 0.12), transparent 46%),
+              linear-gradient(180deg, #0d1016 0%, #0a0c0f 100%);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border-accent);
+  padding: 2.5rem 0;
+}
+.gear-pick-card {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.9fr) 1.35fr;
+  gap: 2rem;
+  align-items: center;
+  background: var(--bg-card);
+  border: 1px solid var(--border-accent);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: var(--shadow);
+}
+.gear-pick-visual {
+  background: linear-gradient(145deg, #151b24 0%, #0d1117 100%);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.5rem;
+  position: relative;
+  overflow: hidden;
+}
+.gear-pick-visual img {
+  width: 100%;
+  height: 240px;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+}
+.gear-pick-badge-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.gear-pick-live-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: rgba(163, 230, 53, 0.15);
+  color: var(--accent);
+  border: 1px solid var(--border-accent);
+  border-radius: 999px;
+  padding: 0.25rem 0.7rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.gear-pick-body h2 {
+  margin: 0.45rem 0 0.7rem;
+  font-size: clamp(1.45rem, 2.5vw, 2.05rem);
+  line-height: 1.18;
+}
+.gear-pick-guidance {
+  color: var(--text-secondary);
+  font-size: 0.96rem;
+  line-height: 1.6;
+  margin: 0 0 1rem;
+}
+.gear-pick-specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 1.25rem;
+}
+.gear-pick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+.gear-pick-disclosure {
+  font-size: 0.78rem;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+  padding-top: 0.7rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+@media (max-width: 860px) {
+  .gear-pick-card {
+    grid-template-columns: 1fr;
+    padding: 1.35rem;
+  }
+  .gear-pick-visual {
+    min-height: 200px;
+  }
+}

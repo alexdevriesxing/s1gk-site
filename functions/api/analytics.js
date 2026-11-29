@@ -1,7 +1,10 @@
 const ALLOWED_EVENTS = new Set([
   'view_category',
   'view_product',
+  'product_impression',
   'affiliate_click',
+  'gear_pick_impression',
+  'gear_pick_click',
   'save_product',
   'compare_product',
   'glove_finder_complete',

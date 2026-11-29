@@ -1,139 +1,118 @@
 {
   "defaultMarketplace": "US",
+  "trackingId": "xelarindo-20",
+  "canonicalDomain": "www.amazon.com",
+  "globalEarningActive": true,
   "marketplaces": [
     {
       "code": "US",
       "name": "United States",
-      "domain": "amazon.com",
+      "domain": "www.amazon.com",
       "currency": "USD",
       "trackingId": "xelarindo-20",
       "configured": true,
       "active": true,
-      "oneLinkSupported": true,
+      "globalEarningSupported": true,
       "disclosure": "As an Amazon Associate I earn from qualifying purchases."
     },
     {
       "code": "NL",
       "name": "Netherlands",
-      "domain": "amazon.nl",
+      "domain": "www.amazon.com",
+      "localDomain": "www.amazon.nl",
       "currency": "EUR",
-      "trackingId": null,
-      "configured": false,
-      "active": false,
-      "oneLinkSupported": true,
-      "note": "Pending Amazon.nl Associates tracking ID configuration."
+      "trackingId": "xelarindo-20",
+      "configured": true,
+      "active": true,
+      "globalEarningSupported": true
     },
     {
       "code": "DE",
       "name": "Germany",
-      "domain": "amazon.de",
+      "domain": "www.amazon.com",
+      "localDomain": "www.amazon.de",
       "currency": "EUR",
-      "trackingId": null,
-      "configured": false,
-      "active": false,
-      "oneLinkSupported": true,
-      "note": "Pending Amazon.de Associates tracking ID configuration."
+      "trackingId": "xelarindo-20",
+      "configured": true,
+      "active": true,
+      "globalEarningSupported": true
     },
     {
       "code": "UK",
       "name": "United Kingdom",
-      "domain": "amazon.co.uk",
+      "domain": "www.amazon.com",
+      "localDomain": "www.amazon.co.uk",
       "currency": "GBP",
-      "trackingId": null,
-      "configured": false,
-      "active": false,
-      "oneLinkSupported": true,
-      "note": "Pending Amazon.co.uk Associates tracking ID configuration."
+      "trackingId": "xelarindo-20",
+      "configured": true,
+      "active": true,
+      "globalEarningSupported": true
     },
     {
       "code": "FR",
       "name": "France",
-      "domain": "amazon.fr",
+      "domain": "www.amazon.com",
+      "localDomain": "www.amazon.fr",
       "currency": "EUR",
-      "trackingId": null,
-      "configured": false,
-      "active": false,
-      "oneLinkSupported": true
+      "trackingId": "xelarindo-20",
+      "configured": true,
+      "active": true,
+      "globalEarningSupported": true
     },
     {
       "code": "IT",
       "name": "Italy",
-      "domain": "amazon.it",
+      "domain": "www.amazon.com",
+      "localDomain": "www.amazon.it",
       "currency": "EUR",
-      "trackingId": null,
-      "configured": false,
-      "active": false,
-      "oneLinkSupported": true
+      "trackingId": "xelarindo-20",
+      "configured": true,
+      "active": true,
+      "globalEarningSupported": true
     },
     {
       "code": "ES",
       "name": "Spain",
-      "domain": "amazon.es",
+      "domain": "www.amazon.com",
+      "localDomain": "www.amazon.es",
       "currency": "EUR",
-      "trackingId": null,
-      "configured": false,
-      "active": false,
-      "oneLinkSupported": true
-    },
-    {
-      "code": "BE",
-      "name": "Belgium",
-      "domain": "amazon.com.be",
-      "currency": "EUR",
-      "trackingId": null,
-      "configured": false,
-      "active": false,
-      "oneLinkSupported": false
-    },
-    {
-      "code": "SE",
-      "name": "Sweden",
-      "domain": "amazon.se",
-      "currency": "SEK",
-      "trackingId": null,
-      "configured": false,
-      "active": false,
-      "oneLinkSupported": false
-    },
-    {
-      "code": "PL",
-      "name": "Poland",
-      "domain": "amazon.pl",
-      "currency": "PLN",
-      "trackingId": null,
-      "configured": false,
-      "active": false,
-      "oneLinkSupported": false
+      "trackingId": "xelarindo-20",
+      "configured": true,
+      "active": true,
+      "globalEarningSupported": true
     },
     {
       "code": "CA",
       "name": "Canada",
-      "domain": "amazon.ca",
+      "domain": "www.amazon.com",
+      "localDomain": "www.amazon.ca",
       "currency": "CAD",
-      "trackingId": null,
-      "configured": false,
-      "active": false,
-      "oneLinkSupported": true
+      "trackingId": "xelarindo-20",
+      "configured": true,
+      "active": true,
+      "globalEarningSupported": true
     },
     {
       "code": "AU",
       "name": "Australia",
-      "domain": "amazon.com.au",
+      "domain": "www.amazon.com",
+      "localDomain": "www.amazon.com.au",
       "currency": "AUD",
-      "trackingId": null,
-      "configured": false,
-      "active": false,
-      "oneLinkSupported": true
+      "trackingId": "xelarindo-20",
+      "configured": true,
+      "active": true,
+      "globalEarningSupported": true
     },
     {
       "code": "JP",
       "name": "Japan",
-      "domain": "amazon.co.jp",
+      "domain": "www.amazon.com",
+      "localDomain": "www.amazon.co.jp",
       "currency": "JPY",
-      "trackingId": null,
-      "configured": false,
-      "active": false,
-      "oneLinkSupported": true
+      "trackingId": "xelarindo-20",
+      "configured": true,
+      "active": true,
+      "globalEarningSupported": true
     }
   ]
 }

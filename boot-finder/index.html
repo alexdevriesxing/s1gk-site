@@ -198,15 +198,29 @@
 <section class="page-hero"><div class="wrap"><nav class="breadcrumb"><a href="/">Home</a> / <span>Boot Finder</span></nav><span class="kicker">Interactive Matching Tool</span><h1>Football Boot Finder</h1><p class="lead">Select your playing surface, foot width, and position for safe soleplate recommendations.</p></div></section>
 <section class="section"><div class="wrap">
   <form id="bootFinderForm" class="finder-panel finder-grid">
-    <div class="field-group"><label for="bfSurface">Playing Surface</label><select id="bfSurface" name="surface" class="select"><option value="fg">Natural Grass (FG / FG-AG)</option><option value="ag">Artificial Turf 3G/4G (AG / FG-AG)</option><option value="indoor">Indoor Court / Futsal (IC)</option></select></div>
+    <div class="field-group"><label for="bfSurface">Playing Surface</label><select id="bfSurface" name="surface" class="select"><option value="fg">Natural Grass (FG / FG-AG)</option><option value="ag">Artificial Turf 3G/4G (AG / FG-AG)</option><option value="turf">Astro / Short Turf (TF)</option><option value="indoor">Indoor Court / Futsal (IC)</option></select></div>
     <div class="field-group"><label for="bfPos">Position</label><select id="bfPos" name="position" class="select"><option value="gk">Goalkeeper</option><option value="outfield">Outfield Player</option></select></div>
     <div class="field-group"><label for="bfWidth">Foot Width</label><select id="bfWidth" name="width" class="select"><option value="medium">Standard / Medium</option><option value="wide">Wide Foot</option></select></div>
     <div class="field-group"><label for="bfAge">Age Group</label><select id="bfAge" name="age" class="select"><option value="adult">Adult</option><option value="junior">Junior / Youth</option></select></div>
-    <div class="field-group"><label for="bfBrand">Preferred Brand</label><select id="bfBrand" name="brand" class="select"><option value="any">Any Brand</option><option value="Puma">Puma</option><option value="Adidas">Adidas</option></select></div>
+    <div class="field-group"><label for="bfBrand">Preferred Brand</label><select id="bfBrand" name="brand" class="select"><option value="any">Any Brand</option><option value="Adidas">Adidas</option><option value="Puma">Puma</option><option value="New Balance">New Balance</option><option value="Nike">Nike</option></select></div>
     <div style="display:flex;align-items:flex-end;"><button class="btn btn-primary" type="submit" style="width:100%;">Find My Boots</button></div>
   </form>
-  <div class="card" style="margin-top:1.25rem;"><strong>Soleplate Safety Note:</strong> Never wear metal soft-ground (SG) or long bladed FG studs on artificial 3G/4G turf or indoor courts. Use conical FG/AG plates for mixed grass/turf or non-marking IC soles indoors.</div>
+  <div class="card" style="margin-top:1.25rem;border-color:var(--border-accent);"><strong>Soleplate Safety Note:</strong> Never wear metal soft-ground (SG) or long bladed FG studs on artificial 3G/4G turf or indoor courts. Use conical FG/AG plates for mixed grass/turf, TF rubber studs for carpet astro, or non-marking IC soles indoors.</div>
   <div id="bootFinderResults" style="margin-top:2rem;"></div>
+  <div class="card" style="margin-top:2.5rem;">
+    <h2>Outsole Compatibility &amp; Size Conversion Guide</h2>
+    <div class="table-wrap" style="margin-top:1rem;">
+      <table>
+        <thead><tr><th>Outsole Code</th><th>Intended Surface</th><th>Goalkeeper Suitability</th><th>Avoid On</th></tr></thead>
+        <tbody>
+          <tr><td><strong>FG / AG</strong></td><td>Firm natural grass &amp; modern 3G/4G turf</td><td>High lateral stability with conical stud distribution</td><td>Indoor hardwood / futsal courts</td></tr>
+          <tr><td><strong>SG</strong></td><td>Wet, muddy natural grass pitches</td><td>Maximum push-off traction on soft grass only</td><td>Artificial turf (high knee/ankle risk)</td></tr>
+          <tr><td><strong>TF</strong></td><td>Short artificial carpet &amp; hard cages</td><td>Low-profile shock absorption for hard turf</td><td>Deep muddy natural grass</td></tr>
+          <tr><td><strong>IC / IN</strong></td><td>Indoor court &amp; street futsal</td><td>Non-marking rubber grip for quick low saves</td><td>Wet grass or outdoor mud</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
 </div></section>
 </main>
 <footer class="site-footer">

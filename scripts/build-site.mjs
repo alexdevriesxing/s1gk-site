@@ -523,6 +523,16 @@ ${bodyHtml}
 const featuredGloves = catalog.filter(p => p.primaryCategory === 'goalkeeping').slice(0, 4);
 const featuredBoots = catalog.filter(p => p.primaryCategory === 'footwear').slice(0, 4);
 const featuredSportswear = catalog.filter(p => p.primaryCategory === 'sportswear').slice(0, 4);
+const gearPickSchedulePath = path.join(ROOT, 'data/gear-pick-schedule.json');
+const gearPickSchedule = fs.existsSync(gearPickSchedulePath) ? JSON.parse(fs.readFileSync(gearPickSchedulePath, 'utf8')) : null;
+const defaultPickId = gearPickSchedule?.schedule?.[0]?.productId;
+const gearPickDefault = catalog.find(p => p.id === defaultPickId) || featuredGloves[0] || catalog[0];
+const gearPickSpecs = [
+  gearPickDefault.brand,
+  gearPickDefault.productType,
+  gearPickDefault.gloveCut || gearPickDefault.soleType || gearPickDefault.skillLevel,
+  ...(gearPickDefault.playingSurface || []).slice(0, 2)
+].filter(Boolean);
 
 const homeBody = `
 <section class="hero">
@@ -540,6 +550,45 @@ const homeBody = `
       <span><strong>${catalog.length}</strong> Verified Amazon Products</span>
       <span><strong>${brands.length}</strong> Leading Sports Brands</span>
       <span><strong>${guides.length}</strong> Keeper Academy Guides</span>
+    </div>
+  </div>
+</section>
+
+<section class="gear-pick-section" id="gearPickSection" aria-label="Own The Box Gear Pick of the Day">
+  <div class="wrap">
+    <div class="gear-pick-card" id="gearPickCard">
+      <div class="gear-pick-visual" id="gearPickVisual">
+        <div class="gear-pick-badge-row">
+          <span class="gear-pick-live-pill">OWN THE BOX · GEAR PICK OF THE DAY</span>
+          <span class="spec-tag" id="gearPickSlotTag">Goalkeeper Equipment</span>
+        </div>
+        ${gearPickDefault.authorizedImageUrl
+          ? `<img src="${esc(gearPickDefault.authorizedImageUrl)}" alt="${esc(gearPickDefault.name)}" loading="eager">`
+          : `<div style="padding:1.25rem 0;">
+              <span class="product-brand-pill">${esc(gearPickDefault.brand)}</span>
+              <h3 style="margin:0.75rem 0 0.25rem;font-size:1.35rem;">${esc(gearPickDefault.model)}</h3>
+              <p class="product-asin-note" style="margin:0;">Verified ASIN: ${esc(gearPickDefault.asin)} · Authorized photo pending Creators API</p>
+            </div>`
+        }
+        <div class="product-asin-note" id="gearPickRotationMeta">Rotates daily at 00:00 Europe/Amsterdam · 30-day verified rotation</div>
+      </div>
+      <div class="gear-pick-body">
+        <span class="kicker" id="gearPickKicker">${esc(gearPickDefault.brand)} · ${esc(gearPickDefault.productType)}</span>
+        <h2 id="gearPickTitle"><a href="/products/${esc(gearPickDefault.slug)}/">${esc(gearPickDefault.name)}</a></h2>
+        <p class="gear-pick-guidance" id="gearPickGuidance">${esc(gearPickDefault.buyingAdvice || gearPickDefault.editorialDescription)}</p>
+        <div class="gear-pick-specs" id="gearPickSpecs">
+          ${gearPickSpecs.map(s => `<span class="spec-tag">${esc(s)}</span>`).join('')}
+        </div>
+        <div class="gear-pick-actions" id="gearPickActions">
+          <a class="btn btn-primary" id="gearPickCta" href="${amazonUrl(gearPickDefault.asin)}" data-asin="${esc(gearPickDefault.asin)}" data-product-id="${esc(gearPickDefault.id)}" data-brand="${esc(gearPickDefault.brand)}" data-category="${esc(gearPickDefault.primaryCategory)}" data-gear-pick="true" rel="sponsored noopener noreferrer" target="_blank">CHECK PRICE ON AMAZON</a>
+          <a class="btn btn-secondary" id="gearPickDetails" href="/products/${esc(gearPickDefault.slug)}/">Full Specs &amp; Sizing</a>
+          <button class="btn btn-ghost" id="gearPickSave" type="button" data-save-kit="${esc(gearPickDefault.id)}">Save to My Kit</button>
+        </div>
+        <div class="gear-pick-disclosure">
+          <span id="gearPickDisclosure">Sold by Amazon · As an Amazon Associate I earn from qualifying purchases.</span>
+          <a href="/affiliate-disclosure/">Affiliate Disclosure</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -773,6 +822,11 @@ const uniqueBrands = [...new Set(catalog.map(p => p.brand))].sort();
 PLP_ROUTES.forEach(r => {
   const initialMatches = catalog.filter(p => !r.cat || p.primaryCategory === r.cat || (p.secondaryCategories || []).includes(r.cat));
   const rel = r.path.replace(/^\//, '') + 'index.html';
+  const isJuniorRoute = r.path.includes('junior');
+  const guardianNotice = isJuniorRoute ? `
+    <div class="card" style="margin-bottom:1.5rem;border-color:var(--border-accent);">
+      <strong>Parent, Coach &amp; Adult Guardian Purchasing Notice (18+):</strong> Youth and junior sizing guides on S1GK are provided to help parents, coaches, and adult guardians select safe, properly fitted equipment. External Amazon checkout is intended for adults aged 18+.
+    </div>` : '';
   const body = `
 <section class="page-hero">
   <div class="wrap">
@@ -784,6 +838,7 @@ PLP_ROUTES.forEach(r => {
 </section>
 <section class="section">
   <div class="wrap">
+    ${guardianNotice}
     <div class="filter-bar">
       <div class="field-group"><label for="filterBrand">Brand</label><select id="filterBrand" class="select"><option value="">All Brands</option>${uniqueBrands.map(b => `<option value="${esc(b)}">${esc(b)}</option>`).join('')}</select></div>
       <div class="field-group"><label for="filterAge">Age Group</label><select id="filterAge" class="select"><option value="">All Ages</option><option value="Adult">Adult</option><option value="Junior">Junior</option></select></div>
@@ -997,6 +1052,21 @@ writePage('glove-finder/index.html', renderShell({
     <div style="display:flex;align-items:flex-end;"><button class="btn btn-primary" type="submit" style="width:100%;">Find My Gloves</button></div>
   </form>
   <div id="gloveFinderResults" style="margin-top:2rem;"></div>
+  <div class="card" style="margin-top:2.5rem;">
+    <h2>Goalkeeper Glove Size &amp; Latex Reference</h2>
+    <p style="color:var(--muted);">Measure from the tip of your middle finger to the base of your palm in centimetres and round up by 0.5–1 cm for match fit.</p>
+    <div class="table-wrap" style="margin-top:1rem;">
+      <table>
+        <thead><tr><th>Palm-to-Tip (cm)</th><th>Glove Size</th><th>Typical Age / Fit</th><th>Recommended Cut &amp; Latex Notes</th></tr></thead>
+        <tbody>
+          <tr><td>14.5 – 16.0 cm</td><td>Size 4 – 5</td><td>Junior (6–9 yrs)</td><td>Flat / Expanse cut with durable Soft or Infinity latex</td></tr>
+          <tr><td>16.5 – 18.0 cm</td><td>Size 6 – 7</td><td>Youth / Small Adult</td><td>Negative or Hybrid cut; consider Finger Protection for training</td></tr>
+          <tr><td>18.5 – 20.0 cm</td><td>Size 8 – 9</td><td>Adult Standard</td><td>Absolutgrip / URG 2.0 / Gold X for matchday catching</td></tr>
+          <tr><td>20.5 – 22.0 cm</td><td>Size 10 – 11</td><td>Adult Large</td><td>Negative or Rollfinger cut; Infinity/Soft latex for 3G/4G turf</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
 </div></section>`
 }));
 
@@ -1008,15 +1078,29 @@ writePage('boot-finder/index.html', renderShell({
 <section class="page-hero"><div class="wrap"><nav class="breadcrumb"><a href="/">Home</a> / <span>Boot Finder</span></nav><span class="kicker">Interactive Matching Tool</span><h1>Football Boot Finder</h1><p class="lead">Select your playing surface, foot width, and position for safe soleplate recommendations.</p></div></section>
 <section class="section"><div class="wrap">
   <form id="bootFinderForm" class="finder-panel finder-grid">
-    <div class="field-group"><label for="bfSurface">Playing Surface</label><select id="bfSurface" name="surface" class="select"><option value="fg">Natural Grass (FG / FG-AG)</option><option value="ag">Artificial Turf 3G/4G (AG / FG-AG)</option><option value="indoor">Indoor Court / Futsal (IC)</option></select></div>
+    <div class="field-group"><label for="bfSurface">Playing Surface</label><select id="bfSurface" name="surface" class="select"><option value="fg">Natural Grass (FG / FG-AG)</option><option value="ag">Artificial Turf 3G/4G (AG / FG-AG)</option><option value="turf">Astro / Short Turf (TF)</option><option value="indoor">Indoor Court / Futsal (IC)</option></select></div>
     <div class="field-group"><label for="bfPos">Position</label><select id="bfPos" name="position" class="select"><option value="gk">Goalkeeper</option><option value="outfield">Outfield Player</option></select></div>
     <div class="field-group"><label for="bfWidth">Foot Width</label><select id="bfWidth" name="width" class="select"><option value="medium">Standard / Medium</option><option value="wide">Wide Foot</option></select></div>
     <div class="field-group"><label for="bfAge">Age Group</label><select id="bfAge" name="age" class="select"><option value="adult">Adult</option><option value="junior">Junior / Youth</option></select></div>
-    <div class="field-group"><label for="bfBrand">Preferred Brand</label><select id="bfBrand" name="brand" class="select"><option value="any">Any Brand</option><option value="Puma">Puma</option><option value="Adidas">Adidas</option></select></div>
+    <div class="field-group"><label for="bfBrand">Preferred Brand</label><select id="bfBrand" name="brand" class="select"><option value="any">Any Brand</option><option value="Adidas">Adidas</option><option value="Puma">Puma</option><option value="New Balance">New Balance</option><option value="Nike">Nike</option></select></div>
     <div style="display:flex;align-items:flex-end;"><button class="btn btn-primary" type="submit" style="width:100%;">Find My Boots</button></div>
   </form>
-  <div class="card" style="margin-top:1.25rem;"><strong>Soleplate Safety Note:</strong> Never wear metal soft-ground (SG) or long bladed FG studs on artificial 3G/4G turf or indoor courts. Use conical FG/AG plates for mixed grass/turf or non-marking IC soles indoors.</div>
+  <div class="card" style="margin-top:1.25rem;border-color:var(--border-accent);"><strong>Soleplate Safety Note:</strong> Never wear metal soft-ground (SG) or long bladed FG studs on artificial 3G/4G turf or indoor courts. Use conical FG/AG plates for mixed grass/turf, TF rubber studs for carpet astro, or non-marking IC soles indoors.</div>
   <div id="bootFinderResults" style="margin-top:2rem;"></div>
+  <div class="card" style="margin-top:2.5rem;">
+    <h2>Outsole Compatibility &amp; Size Conversion Guide</h2>
+    <div class="table-wrap" style="margin-top:1rem;">
+      <table>
+        <thead><tr><th>Outsole Code</th><th>Intended Surface</th><th>Goalkeeper Suitability</th><th>Avoid On</th></tr></thead>
+        <tbody>
+          <tr><td><strong>FG / AG</strong></td><td>Firm natural grass &amp; modern 3G/4G turf</td><td>High lateral stability with conical stud distribution</td><td>Indoor hardwood / futsal courts</td></tr>
+          <tr><td><strong>SG</strong></td><td>Wet, muddy natural grass pitches</td><td>Maximum push-off traction on soft grass only</td><td>Artificial turf (high knee/ankle risk)</td></tr>
+          <tr><td><strong>TF</strong></td><td>Short artificial carpet &amp; hard cages</td><td>Low-profile shock absorption for hard turf</td><td>Deep muddy natural grass</td></tr>
+          <tr><td><strong>IC / IN</strong></td><td>Indoor court &amp; street futsal</td><td>Non-marking rubber grip for quick low saves</td><td>Wet grass or outdoor mud</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
 </div></section>`
 }));
 

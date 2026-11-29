@@ -1,8 +1,8 @@
-/* S1GK Centralized Amazon Associates & Marketplace Module
- * - Enforces tracking ID xelarindo-20 for Amazon.com
+/* S1GK Centralized Amazon Associates & Global Earning Module
+ * - Enforces canonical URL: https://www.amazon.com/dp/<ASIN>?tag=xelarindo-20
+ * - Global Earning active for all 10 supported countries via Amazon.com (xelarindo-20)
  * - Validates ASIN format (^[A-Z0-9]{10}$)
- * - Validates marketplace domains against an approved allowlist
- * - Prevents duplicate/stripped tracking parameters
+ * - Zero search fallbacks, zero geo-redirection blocking, zero unapproved regional routing
  * - Applies rel="sponsored noopener noreferrer"
  * - Independent of analytics cookie consent (essential commerce navigation)
  */
@@ -10,27 +10,22 @@
   'use strict';
 
   var DEFAULT_MARKETPLACE = 'US';
+  var CANONICAL_DOMAIN = 'www.amazon.com';
+  var TRACKING_ID = 'xelarindo-20';
   var STORAGE_KEY = 's1gk-marketplace';
 
   var MARKETPLACES = {
-    US: { code: 'US', name: 'United States', domain: 'www.amazon.com', currency: 'USD', trackingId: 'xelarindo-20', configured: true },
-    NL: { code: 'NL', name: 'Netherlands', domain: 'www.amazon.nl', currency: 'EUR', trackingId: null, configured: false },
-    DE: { code: 'DE', name: 'Germany', domain: 'www.amazon.de', currency: 'EUR', trackingId: null, configured: false },
-    UK: { code: 'UK', name: 'United Kingdom', domain: 'www.amazon.co.uk', currency: 'GBP', trackingId: null, configured: false },
-    FR: { code: 'FR', name: 'France', domain: 'www.amazon.fr', currency: 'EUR', trackingId: null, configured: false },
-    IT: { code: 'IT', name: 'Italy', domain: 'www.amazon.it', currency: 'EUR', trackingId: null, configured: false },
-    ES: { code: 'ES', name: 'Spain', domain: 'www.amazon.es', currency: 'EUR', trackingId: null, configured: false },
-    BE: { code: 'BE', name: 'Belgium', domain: 'www.amazon.com.be', currency: 'EUR', trackingId: null, configured: false },
-    SE: { code: 'SE', name: 'Sweden', domain: 'www.amazon.se', currency: 'SEK', trackingId: null, configured: false },
-    PL: { code: 'PL', name: 'Poland', domain: 'www.amazon.pl', currency: 'PLN', trackingId: null, configured: false },
-    CA: { code: 'CA', name: 'Canada', domain: 'www.amazon.ca', currency: 'CAD', trackingId: null, configured: false },
-    AU: { code: 'AU', name: 'Australia', domain: 'www.amazon.com.au', currency: 'AUD', trackingId: null, configured: false },
-    JP: { code: 'JP', name: 'Japan', domain: 'www.amazon.co.jp', currency: 'JPY', trackingId: null, configured: false }
+    US: { code: 'US', name: 'United States', domain: CANONICAL_DOMAIN, localDomain: 'www.amazon.com', currency: 'USD', trackingId: TRACKING_ID, configured: true, globalEarning: true },
+    NL: { code: 'NL', name: 'Netherlands', domain: CANONICAL_DOMAIN, localDomain: 'www.amazon.nl', currency: 'EUR', trackingId: TRACKING_ID, configured: true, globalEarning: true },
+    DE: { code: 'DE', name: 'Germany', domain: CANONICAL_DOMAIN, localDomain: 'www.amazon.de', currency: 'EUR', trackingId: TRACKING_ID, configured: true, globalEarning: true },
+    UK: { code: 'UK', name: 'United Kingdom', domain: CANONICAL_DOMAIN, localDomain: 'www.amazon.co.uk', currency: 'GBP', trackingId: TRACKING_ID, configured: true, globalEarning: true },
+    FR: { code: 'FR', name: 'France', domain: CANONICAL_DOMAIN, localDomain: 'www.amazon.fr', currency: 'EUR', trackingId: TRACKING_ID, configured: true, globalEarning: true },
+    IT: { code: 'IT', name: 'Italy', domain: CANONICAL_DOMAIN, localDomain: 'www.amazon.it', currency: 'EUR', trackingId: TRACKING_ID, configured: true, globalEarning: true },
+    ES: { code: 'ES', name: 'Spain', domain: CANONICAL_DOMAIN, localDomain: 'www.amazon.es', currency: 'EUR', trackingId: TRACKING_ID, configured: true, globalEarning: true },
+    CA: { code: 'CA', name: 'Canada', domain: CANONICAL_DOMAIN, localDomain: 'www.amazon.ca', currency: 'CAD', trackingId: TRACKING_ID, configured: true, globalEarning: true },
+    AU: { code: 'AU', name: 'Australia', domain: CANONICAL_DOMAIN, localDomain: 'www.amazon.com.au', currency: 'AUD', trackingId: TRACKING_ID, configured: true, globalEarning: true },
+    JP: { code: 'JP', name: 'Japan', domain: CANONICAL_DOMAIN, localDomain: 'www.amazon.co.jp', currency: 'JPY', trackingId: TRACKING_ID, configured: true, globalEarning: true }
   };
-
-  var DOMAIN_ALLOWLIST = Object.keys(MARKETPLACES).map(function (k) {
-    return MARKETPLACES[k].domain;
-  });
 
   function isValidAsin(asin) {
     return typeof asin === 'string' && /^[A-Z0-9]{10}$/.test(asin.trim());
@@ -53,26 +48,13 @@
 
   function getActiveMarketplace() {
     var code = getSelectedMarketplaceCode();
-    var m = MARKETPLACES[code];
-    // Only use marketplace-specific tracking IDs once configured and verified;
-    // otherwise fall back to configured US Amazon.com + xelarindo-20.
-    if (m && m.configured && m.trackingId) return m;
-    return MARKETPLACES[DEFAULT_MARKETPLACE];
+    return MARKETPLACES[code] || MARKETPLACES[DEFAULT_MARKETPLACE];
   }
 
-  function buildAmazonProductUrl(asin, preferredMarketplace) {
+  function buildAmazonProductUrl(asin) {
     if (!isValidAsin(asin)) return null;
     var cleanAsin = asin.trim();
-    var m = (preferredMarketplace && MARKETPLACES[preferredMarketplace] && MARKETPLACES[preferredMarketplace].configured)
-      ? MARKETPLACES[preferredMarketplace]
-      : getActiveMarketplace();
-
-    if (DOMAIN_ALLOWLIST.indexOf(m.domain) === -1) return null;
-    var url = new URL('https://' + m.domain + '/dp/' + cleanAsin);
-    if (m.trackingId) {
-      url.searchParams.set('tag', m.trackingId);
-    }
-    return url.toString();
+    return 'https://' + CANONICAL_DOMAIN + '/dp/' + cleanAsin + '?tag=' + TRACKING_ID;
   }
 
   function hydrateAffiliateLinks(root) {
@@ -92,6 +74,7 @@
   global.S1GK_AFFILIATE = {
     MARKETPLACES: MARKETPLACES,
     DEFAULT_MARKETPLACE: DEFAULT_MARKETPLACE,
+    TRACKING_ID: TRACKING_ID,
     isValidAsin: isValidAsin,
     getSelectedMarketplaceCode: getSelectedMarketplaceCode,
     setSelectedMarketplaceCode: setSelectedMarketplaceCode,
