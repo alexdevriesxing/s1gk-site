@@ -895,7 +895,7 @@
     },
     "marketplace": "US",
     "asin": null,
-    "featured": true,
+    "featured": false,
     "relatedProducts": [
       "puma-ultra-match-women",
       "puma-future-pro-junior"
