@@ -3,6 +3,8 @@
  * - Supports D1 overrides (pin_product, pin_editorial, unavailable ASINs)
  * - Sets Cloudflare s-maxage to exact seconds remaining until midnight in timezone
  * - Never fabricates prices or AI images; falls back to S1GK Originals editorial if needed
+ * - Shows only cards with an identifier in data/catalog.json (cards unlinked by the identity review have none)
+ * - Returns no link or image: the page builds the Amazon link with assets/js/affiliate.js
  */
 function getZonedDateInfo(timeZone) {
   const now = new Date();
@@ -83,7 +85,7 @@ export async function onRequestGet(context) {
     isOverride = true;
   } else if (todayOverride && todayOverride.override_type === 'pin_product' && todayOverride.product_id) {
     const p = catalogById.get(todayOverride.product_id);
-    if (p && !unavailableAsins.has(p.asin)) {
+    if (p && p.asin && !unavailableAsins.has(p.asin)) {
       selectedProduct = p;
       isOverride = true;
       slotWeight = 'Curated Override';
@@ -121,7 +123,6 @@ export async function onRequestGet(context) {
     isOverride,
     pickType: 'amazon_affiliate',
     disclosure: 'As an Amazon Associate I earn from qualifying purchases.',
-    affiliateUrl: `https://www.amazon.com/dp/${selectedProduct.asin}?tag=xelarindo-20`,
     product: {
       id: selectedProduct.id,
       slug: selectedProduct.slug,
@@ -137,7 +138,6 @@ export async function onRequestGet(context) {
       skillLevel: selectedProduct.skillLevel,
       editorialDescription: selectedProduct.editorialDescription,
       buyingAdvice: selectedProduct.buyingAdvice,
-      authorizedImageUrl: selectedProduct.authorizedImageUrl || null,
       specifications: selectedProduct.specifications || {}
     }
   } : {
