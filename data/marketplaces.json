@@ -1,118 +1,16 @@
 {
-  "defaultMarketplace": "US",
-  "trackingId": "xelarindo-20",
-  "canonicalDomain": "www.amazon.com",
-  "globalEarningActive": true,
-  "marketplaces": [
-    {
-      "code": "US",
-      "name": "United States",
-      "domain": "www.amazon.com",
-      "currency": "USD",
-      "trackingId": "xelarindo-20",
-      "configured": true,
-      "active": true,
-      "globalEarningSupported": true,
-      "disclosure": "As an Amazon Associate I earn from qualifying purchases."
-    },
-    {
-      "code": "NL",
-      "name": "Netherlands",
-      "domain": "www.amazon.com",
-      "localDomain": "www.amazon.nl",
-      "currency": "EUR",
-      "trackingId": "xelarindo-20",
-      "configured": true,
-      "active": true,
-      "globalEarningSupported": true
-    },
-    {
-      "code": "DE",
-      "name": "Germany",
-      "domain": "www.amazon.com",
-      "localDomain": "www.amazon.de",
-      "currency": "EUR",
-      "trackingId": "xelarindo-20",
-      "configured": true,
-      "active": true,
-      "globalEarningSupported": true
-    },
-    {
-      "code": "UK",
-      "name": "United Kingdom",
-      "domain": "www.amazon.com",
-      "localDomain": "www.amazon.co.uk",
-      "currency": "GBP",
-      "trackingId": "xelarindo-20",
-      "configured": true,
-      "active": true,
-      "globalEarningSupported": true
-    },
-    {
-      "code": "FR",
-      "name": "France",
-      "domain": "www.amazon.com",
-      "localDomain": "www.amazon.fr",
-      "currency": "EUR",
-      "trackingId": "xelarindo-20",
-      "configured": true,
-      "active": true,
-      "globalEarningSupported": true
-    },
-    {
-      "code": "IT",
-      "name": "Italy",
-      "domain": "www.amazon.com",
-      "localDomain": "www.amazon.it",
-      "currency": "EUR",
-      "trackingId": "xelarindo-20",
-      "configured": true,
-      "active": true,
-      "globalEarningSupported": true
-    },
-    {
-      "code": "ES",
-      "name": "Spain",
-      "domain": "www.amazon.com",
-      "localDomain": "www.amazon.es",
-      "currency": "EUR",
-      "trackingId": "xelarindo-20",
-      "configured": true,
-      "active": true,
-      "globalEarningSupported": true
-    },
-    {
-      "code": "CA",
-      "name": "Canada",
-      "domain": "www.amazon.com",
-      "localDomain": "www.amazon.ca",
-      "currency": "CAD",
-      "trackingId": "xelarindo-20",
-      "configured": true,
-      "active": true,
-      "globalEarningSupported": true
-    },
-    {
-      "code": "AU",
-      "name": "Australia",
-      "domain": "www.amazon.com",
-      "localDomain": "www.amazon.com.au",
-      "currency": "AUD",
-      "trackingId": "xelarindo-20",
-      "configured": true,
-      "active": true,
-      "globalEarningSupported": true
-    },
-    {
-      "code": "JP",
-      "name": "Japan",
-      "domain": "www.amazon.com",
-      "localDomain": "www.amazon.co.jp",
-      "currency": "JPY",
-      "trackingId": "xelarindo-20",
-      "configured": true,
-      "active": true,
-      "globalEarningSupported": true
-    }
+  "linkHost": "www.amazon.com",
+  "note": "Descriptive only. Every product link goes to www.amazon.com; shoppers in the countries below use the same links. Links are built by assets/js/affiliate.js and nothing in this file changes them.",
+  "activeMarketplaces": [
+    { "code": "US", "name": "United States", "storefront": "amazon.com" },
+    { "code": "CA", "name": "Canada", "storefront": "amazon.ca" },
+    { "code": "UK", "name": "United Kingdom", "storefront": "amazon.co.uk" },
+    { "code": "DE", "name": "Germany", "storefront": "amazon.de" },
+    { "code": "FR", "name": "France", "storefront": "amazon.fr" },
+    { "code": "IT", "name": "Italy", "storefront": "amazon.it" },
+    { "code": "ES", "name": "Spain", "storefront": "amazon.es" },
+    { "code": "NL", "name": "Netherlands", "storefront": "amazon.nl" },
+    { "code": "PL", "name": "Poland", "storefront": "amazon.pl" },
+    { "code": "SE", "name": "Sweden", "storefront": "amazon.se" }
   ]
 }
