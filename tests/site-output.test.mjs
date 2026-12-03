@@ -62,7 +62,7 @@ test('structured data has no offers or ratings, and unlinked cards publish no id
   for (const [id] of unlinkedEntries(review)) {
     const page = pages.find((p) => p.rel === `products/${id}/index.html`);
     assert.ok(page, `${id} keeps its page`);
-    assert.equal(amazonAnchors(page.html).length, 0, id);
+    assert.equal(amazonAnchors(page.html).filter((a) => attr(a, 'data-product-id') === id).length, 0, id);
     assert.ok(visibleText(page.html).includes(affiliate.NO_LINK_NOTE), id);
   }
 });

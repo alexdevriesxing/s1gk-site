@@ -27,7 +27,7 @@ export function publishedFiles({ ext = TEXT_EXT } = {}) {
       if (entry.name === '.git' || entry.name === 'node_modules') continue;
       const full = path.join(dir, entry.name);
       if (entry.isDirectory()) walk(full);
-      else if (ext.has(path.extname(entry.name).toLowerCase()) || entry.name === '_headers' || entry.name === '_redirects') out.push(full);
+      else if (ext.has(path.extname(entry.name).toLowerCase()) || (ext === TEXT_EXT && ['_headers', '_redirects'].includes(entry.name))) out.push(full);
     }
   })(ROOT);
   return out;

@@ -1,12 +1,15 @@
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
+import { affiliate, loadLinkedCatalogue } from './lib/linked-catalogue.mjs';
 
 const ROOT = process.cwd();
 const SITE_URL = 'https://www.s1gk.com';
-const TRACKING_ID = 'xelarindo-20';
 const TODAY = '2026-11-27';
 
-const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/catalog.json'), 'utf8'));
+// Cards carry `linked: true` only when the identity review links their identifier (scripts/lib/linked-catalogue.mjs).
+const { catalog } = loadLinkedCatalogue(ROOT);
+const linkedCount = catalog.filter(p => p.linked).length;
 const originals = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/originals.json'), 'utf8'));
 const brands = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/brands.json'), 'utf8'));
 const guides = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/guides.json'), 'utf8'));
@@ -257,8 +260,20 @@ function writePage(relPath, html) {
   fs.writeFileSync(full, html, 'utf8');
 }
 
-function amazonUrl(asin) {
-  return `https://www.amazon.com/dp/${asin}?tag=${TRACKING_ID}`;
+// Content-hashed asset URLs: any edit to a script or stylesheet changes its ?v= value.
+function asset(rel) {
+  const hash = crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, rel))).digest('hex').slice(0, 12);
+  return `/${rel}?v=${hash}`;
+}
+
+// The one place the build renders an Amazon anchor: the shared builder in assets/js/affiliate.js.
+function amazonLink(p, className, extraData = {}, id) {
+  if (!p.linked) return '';
+  return affiliate.linkHtml(p.asin, { className, id, data: { productId: p.id, brand: p.brand, category: p.primaryCategory, ...extraData } });
+}
+
+function identifierNote(p) {
+  return p.linked ? `Amazon ASIN ${esc(p.asin)}` : affiliate.NO_LINK_NOTE;
 }
 
 function productCardHtml(p) {
@@ -269,7 +284,7 @@ function productCardHtml(p) {
       <span class="product-brand-pill">${esc(p.brand)}</span>
       <div>
         <strong>${esc(p.model)}</strong>
-        <div class="product-asin-note">Verified ASIN: ${esc(p.asin)} · Amazon.com</div>
+        <div class="product-asin-note">${identifierNote(p)}</div>
       </div>
     </div>
   </div>
@@ -280,13 +295,18 @@ function productCardHtml(p) {
   </div>
   <div class="product-foot">
     <div class="product-cta-row">
-      <a class="btn btn-primary btn-sm" href="${amazonUrl(p.asin)}" data-asin="${esc(p.asin)}" data-product-id="${esc(p.id)}" data-brand="${esc(p.brand)}" data-category="${esc(p.primaryCategory)}" rel="sponsored noopener noreferrer" target="_blank">Check Price on Amazon</a>
+      ${amazonLink(p, 'btn btn-primary btn-sm')}
       <button class="btn btn-secondary btn-sm" type="button" data-save-kit="${esc(p.id)}">Save</button>
       <button class="btn btn-ghost btn-sm" type="button" data-compare-kit="${esc(p.id)}" title="Compare">⇄</button>
     </div>
-    <span class="affiliate-micro">Sold by Amazon · As an Amazon Associate I earn from qualifying purchases.</span>
   </div>
 </article>`;
+}
+
+// A set of product cards; the disclosure closes every set that contains an Amazon link.
+function productGridHtml(products, className, attrs = '') {
+  const disclosure = products.some(p => p.linked) ? affiliate.disclosureHtml() : '';
+  return `<div class="${className}"${attrs}>${products.map(productCardHtml).join('')}${disclosure}</div>`;
 }
 
 function originalCardHtml(o) {
@@ -329,6 +349,7 @@ function renderShell({ title, description, canonicalPath, bodyHtml, extraJsonLd 
     }
   };
   const allJsonLd = [orgJsonLd, siteJsonLd, ...extraJsonLd];
+  const hasAmazonLinks = bodyHtml.includes(`href="https://${affiliate.CANONICAL_HOST}/dp/`);
 
   const hreflangTags = includeHreflang
     ? `<link rel="alternate" hreflang="x-default" href="${canonical}">\n` +
@@ -395,7 +416,7 @@ ${hreflangTags}
 <meta name="twitter:description" content="${esc(description)}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/assets/css/styles.css?v=20261127">
+<link rel="stylesheet" href="${asset('assets/css/styles.css')}">
 ${allJsonLd.map(j => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n')}
 </head>
 <body>
@@ -404,8 +425,8 @@ ${allJsonLd.map(j => `<script type="application/ld+json">${JSON.stringify(j)}</s
   <div class="wrap announcement-inner">
     <div class="announcement-msg"><span class="announcement-dot" aria-hidden="true"></span><span>Own the Box. · Goalkeeper DNA. Athlete Mentality.</span></div>
     <div class="utility-controls">
-      <label for="marketplaceSelect" class="sr-only">Amazon Marketplace</label>
-      <select id="marketplaceSelect" class="utility-select" aria-label="Amazon Marketplace"></select>
+      <label for="marketplaceSelect" class="sr-only">Shopping region</label>
+      <select id="marketplaceSelect" class="utility-select" aria-label="Shopping region"></select>
       <div id="langMount"></div>
     </div>
   </div>
@@ -449,7 +470,7 @@ ${bodyHtml}
 <footer class="site-footer">
   <div class="wrap">
     <div class="affiliate-disclosure-box">
-      <strong>Amazon Associates Disclosure:</strong> As an Amazon Associate I earn from qualifying purchases. All third-party products featured in the S1GK catalogue are sold and fulfilled by Amazon or its applicable sellers, who handle checkout, pricing, shipping, returns, and customer service. S1GK Originals are forthcoming concept designs not yet available for order. <a href="/affiliate-disclosure/" style="color:var(--accent);text-decoration:underline;">Read full Affiliate Disclosure</a>.
+      ${hasAmazonLinks ? `<strong>Amazon Associates Disclosure:</strong> ${affiliate.DISCLOSURE} Product links open Amazon.com, where purchases are completed. ` : ''}S1GK Originals are forthcoming concept designs not yet available for order. <a href="/affiliate-disclosure/" style="color:var(--accent);text-decoration:underline;">Read full Affiliate Disclosure</a>.
     </div>
     <div class="footer-grid">
       <div>
@@ -509,12 +530,12 @@ ${bodyHtml}
     </div>
   </div>
 </footer>
-<script src="/assets/js/affiliate.js?v=20261127" defer></script>
-<script src="/assets/js/consent.js?v=20261127" defer></script>
-<script src="/assets/js/mykit.js?v=20261127" defer></script>
-<script src="/assets/js/finders.js?v=20261127" defer></script>
-<script src="/assets/js/i18n.js?v=20261127" defer></script>
-<script src="/assets/js/app.js?v=20261127" defer></script>
+<script src="${asset('assets/js/affiliate.js')}" defer></script>
+<script src="${asset('assets/js/consent.js')}" defer></script>
+<script src="${asset('assets/js/mykit.js')}" defer></script>
+<script src="${asset('assets/js/finders.js')}" defer></script>
+<script src="${asset('assets/js/i18n.js')}" defer></script>
+<script src="${asset('assets/js/app.js')}" defer></script>
 </body>
 </html>`;
 }
@@ -525,8 +546,10 @@ const featuredBoots = catalog.filter(p => p.primaryCategory === 'footwear').slic
 const featuredSportswear = catalog.filter(p => p.primaryCategory === 'sportswear').slice(0, 4);
 const gearPickSchedulePath = path.join(ROOT, 'data/gear-pick-schedule.json');
 const gearPickSchedule = fs.existsSync(gearPickSchedulePath) ? JSON.parse(fs.readFileSync(gearPickSchedulePath, 'utf8')) : null;
-const defaultPickId = gearPickSchedule?.schedule?.[0]?.productId;
-const gearPickDefault = catalog.find(p => p.id === defaultPickId) || featuredGloves[0] || catalog[0];
+// Static fallback before /api/gear-pick answers: the first rotation slot whose card is linked, shown with that slot's own label.
+const gearPickSlot = (gearPickSchedule?.schedule || []).find(s => catalog.some(p => p.id === s.productId && p.linked));
+const gearPickDefault = gearPickSlot ? catalog.find(p => p.id === gearPickSlot.productId) : catalog.find(p => p.linked);
+const gearPickSlotLabel = gearPickSlot ? gearPickSlot.slotWeight : gearPickDefault.productType;
 const gearPickSpecs = [
   gearPickDefault.brand,
   gearPickDefault.productType,
@@ -540,14 +563,14 @@ const homeBody = `
   <div class="wrap hero-content">
     <span class="kicker">Goalkeeper DNA. Athlete Mentality.</span>
     <h1>Own The <span>Box.</span></h1>
-    <p class="hero-lead">International goalkeeper-first equipment platform. Discover verified match gloves, turf protection, football boots, performance sportswear, and 50+ Keeper Academy guides.</p>
+    <p class="hero-lead">International goalkeeper-first equipment platform. Discover match gloves, turf protection, football boots, performance sportswear, and 50+ Keeper Academy guides.</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="/gloves/">Shop Goalkeeper Gloves</a>
       <a class="btn btn-secondary" href="/footwear/">Shop Football Boots</a>
       <a class="btn btn-ghost" href="/glove-finder/">Launch Glove Finder</a>
     </div>
     <div class="hero-meta">
-      <span><strong>${catalog.length}</strong> Verified Amazon Products</span>
+      <span><strong>${catalog.length}</strong> Catalogue Products</span>
       <span><strong>${brands.length}</strong> Leading Sports Brands</span>
       <span><strong>${guides.length}</strong> Keeper Academy Guides</span>
     </div>
@@ -560,17 +583,14 @@ const homeBody = `
       <div class="gear-pick-visual" id="gearPickVisual">
         <div class="gear-pick-badge-row">
           <span class="gear-pick-live-pill">OWN THE BOX · GEAR PICK OF THE DAY</span>
-          <span class="spec-tag" id="gearPickSlotTag">Goalkeeper Equipment</span>
+          <span class="spec-tag" id="gearPickSlotTag">${esc(gearPickSlotLabel)}</span>
         </div>
-        ${gearPickDefault.authorizedImageUrl
-          ? `<img src="${esc(gearPickDefault.authorizedImageUrl)}" alt="${esc(gearPickDefault.name)}" loading="eager">`
-          : `<div style="padding:1.25rem 0;">
-              <span class="product-brand-pill">${esc(gearPickDefault.brand)}</span>
-              <h3 style="margin:0.75rem 0 0.25rem;font-size:1.35rem;">${esc(gearPickDefault.model)}</h3>
-              <p class="product-asin-note" style="margin:0;">Verified ASIN: ${esc(gearPickDefault.asin)} · Authorized photo pending Creators API</p>
-            </div>`
-        }
-        <div class="product-asin-note" id="gearPickRotationMeta">Rotates daily at 00:00 Europe/Amsterdam · 30-day verified rotation</div>
+        <div style="padding:1.25rem 0;">
+          <span class="product-brand-pill">${esc(gearPickDefault.brand)}</span>
+          <h3 style="margin:0.75rem 0 0.25rem;font-size:1.35rem;">${esc(gearPickDefault.model)}</h3>
+          <p class="product-asin-note" style="margin:0;">${identifierNote(gearPickDefault)}</p>
+        </div>
+        <div class="product-asin-note" id="gearPickRotationMeta">Rotates daily at 00:00 Europe/Amsterdam · 30-day rotation</div>
       </div>
       <div class="gear-pick-body">
         <span class="kicker" id="gearPickKicker">${esc(gearPickDefault.brand)} · ${esc(gearPickDefault.productType)}</span>
@@ -580,12 +600,12 @@ const homeBody = `
           ${gearPickSpecs.map(s => `<span class="spec-tag">${esc(s)}</span>`).join('')}
         </div>
         <div class="gear-pick-actions" id="gearPickActions">
-          <a class="btn btn-primary" id="gearPickCta" href="${amazonUrl(gearPickDefault.asin)}" data-asin="${esc(gearPickDefault.asin)}" data-product-id="${esc(gearPickDefault.id)}" data-brand="${esc(gearPickDefault.brand)}" data-category="${esc(gearPickDefault.primaryCategory)}" data-gear-pick="true" rel="sponsored noopener noreferrer" target="_blank">CHECK PRICE ON AMAZON</a>
+          ${amazonLink(gearPickDefault, 'btn btn-primary', { gearPick: 'true' }, 'gearPickCta')}
           <a class="btn btn-secondary" id="gearPickDetails" href="/products/${esc(gearPickDefault.slug)}/">Full Specs &amp; Sizing</a>
           <button class="btn btn-ghost" id="gearPickSave" type="button" data-save-kit="${esc(gearPickDefault.id)}">Save to My Kit</button>
         </div>
         <div class="gear-pick-disclosure">
-          <span id="gearPickDisclosure">Sold by Amazon · As an Amazon Associate I earn from qualifying purchases.</span>
+          <span id="gearPickDisclosure">${affiliate.DISCLOSURE}</span>
           <a href="/affiliate-disclosure/">Affiliate Disclosure</a>
         </div>
       </div>
@@ -613,7 +633,7 @@ const homeBody = `
       <div><span class="kicker">Featured Goalkeeper Gloves</span><h2>Grip. Control. Protection.</h2></div>
       <a class="btn btn-secondary btn-sm" href="/gloves/">All Goalkeeper Gloves</a>
     </div>
-    <div class="grid-4">${featuredGloves.map(productCardHtml).join('')}</div>
+    ${productGridHtml(featuredGloves, 'grid-4')}
   </div>
 </section>
 
@@ -623,7 +643,7 @@ const homeBody = `
       <div><span class="kicker">Featured Footwear</span><h2>Boots &amp; Conditioning Shoes</h2></div>
       <a class="btn btn-secondary btn-sm" href="/footwear/">All Footwear</a>
     </div>
-    <div class="grid-4">${featuredBoots.map(productCardHtml).join('')}</div>
+    ${productGridHtml(featuredBoots, 'grid-4')}
   </div>
 </section>
 
@@ -633,7 +653,7 @@ const homeBody = `
       <div><span class="kicker">Trending Sportswear &amp; Gear</span><h2>Training &amp; Matchday Kit</h2></div>
       <a class="btn btn-secondary btn-sm" href="/sportswear/">All Sportswear</a>
     </div>
-    <div class="grid-4">${featuredSportswear.map(productCardHtml).join('')}</div>
+    ${productGridHtml(featuredSportswear, 'grid-4')}
   </div>
 </section>
 
@@ -668,7 +688,7 @@ const homeBody = `
       <div class="finder-panel">
         <span class="kicker">Interactive Tool</span>
         <h2>Goalkeeper Glove Finder</h2>
-        <p style="color:var(--muted);">Match verified gloves to your age group, surface, cut, and protection needs.</p>
+        <p style="color:var(--muted);">Match gloves to your age group, surface, cut, and protection needs.</p>
         <a class="btn btn-primary" href="/glove-finder/">Open Glove Finder</a>
       </div>
       <div class="finder-panel">
@@ -715,7 +735,7 @@ const homeBody = `
 
 writePage('index.html', renderShell({
   title: 'S1GK | Goalkeeper Gloves, Football Boots, Sportswear & Gear | Own the Box',
-  description: 'S1GK is an international goalkeeper-first sports platform featuring verified Amazon goalkeeper gloves, football boots, sportswear, footwear, and 50+ Keeper Academy guides.',
+  description: 'S1GK is an international goalkeeper-first sports platform featuring goalkeeper gloves, football boots, sportswear, footwear, and 50+ Keeper Academy guides.',
   canonicalPath: '/',
   bodyHtml: homeBody,
   includeHreflang: true
@@ -723,7 +743,7 @@ writePage('index.html', renderShell({
 
 // 2. Build All Category & Subcategory PLPs
 const PLP_ROUTES = [
-  { path: '/products/', title: 'All Verified Sports & Goalkeeper Products | S1GK', h1: 'All Verified Products', desc: 'Browse our complete verified Amazon catalogue across goalkeeping, football, sportswear, footwear, and accessories.', cat: '' },
+  { path: '/products/', title: 'All Sports & Goalkeeper Products | S1GK', h1: 'All Products', desc: 'Browse the complete S1GK catalogue across goalkeeping, football, sportswear, footwear, and accessories.', cat: '' },
   { path: '/gloves/', title: 'Goalkeeper Gloves | Reusch, Uhlsport, Adidas | S1GK', h1: 'Goalkeeper Gloves', desc: 'Compare match, training, junior, wet-weather, and finger-protection goalkeeper gloves.', cat: 'goalkeeping' },
   { path: '/goalkeeping/', title: 'All Goalkeeper Equipment | S1GK', h1: 'Goalkeeping Equipment', desc: 'Gloves, padded protection, goalkeeper trousers, bags, and training gear.', cat: 'goalkeeping' },
   { path: '/goalkeeping/match-gloves/', title: 'Match Goalkeeper Gloves | S1GK', h1: 'Match Goalkeeper Gloves', desc: 'High-grip matchday goalkeeper gloves from Reusch, Uhlsport, and Adidas.', cat: 'match-gloves' },
@@ -831,7 +851,7 @@ PLP_ROUTES.forEach(r => {
 <section class="page-hero">
   <div class="wrap">
     <nav class="breadcrumb"><a href="/">Home</a> / <span>${esc(r.h1)}</span></nav>
-    <span class="kicker">Verified Amazon Catalogue</span>
+    <span class="kicker">S1GK Catalogue</span>
     <h1>${esc(r.h1)}</h1>
     <p class="lead">${esc(r.desc)}</p>
   </div>
@@ -846,10 +866,8 @@ PLP_ROUTES.forEach(r => {
       <div class="field-group"><label for="filterCut">Glove Cut</label><select id="filterCut" class="select"><option value="">Any Cut</option><option value="negative">Negative / HN</option><option value="classic">Classic / Flat</option><option value="expanse">Expanse</option></select></div>
       <div class="field-group"><label for="filterSort">Sort By</label><select id="filterSort" class="select"><option value="featured">Editor's Picks</option><option value="brand">Brand (A–Z)</option><option value="name">Product Name (A–Z)</option></select></div>
     </div>
-    <p id="catalogCount" style="color:var(--muted);margin-bottom:1rem;">${initialMatches.length} verified products</p>
-    <div id="catalogGrid" class="grid-3" data-category="${esc(r.cat)}">
-      ${initialMatches.map(productCardHtml).join('')}
-    </div>
+    <p id="catalogCount" style="color:var(--muted);margin-bottom:1rem;">${initialMatches.length} products</p>
+    ${productGridHtml(initialMatches, 'grid-3', ` id="catalogGrid" data-category="${esc(r.cat)}"`)}
   </div>
 </section>`;
   writePage(rel, renderShell({
@@ -868,7 +886,7 @@ PLP_ROUTES.forEach(r => {
   }));
 });
 
-// 3. Build 38 Verified Amazon Product Detail Pages
+// 3. Build Product Detail Pages (cards unlinked by the identity review keep their page without a link)
 catalog.forEach(p => {
   const related = catalog.filter(x => (p.relatedProducts || []).includes(x.id));
   const relGuides = guides.filter(g => (p.relatedGuides || []).includes(g.slug));
@@ -887,16 +905,16 @@ catalog.forEach(p => {
     <div class="grid-2">
       <div class="card">
         <div class="product-placeholder-spec" style="min-height:240px;">
-          <span class="product-brand-pill">${esc(p.brand)} · Verified ASIN ${esc(p.asin)}</span>
+          <span class="product-brand-pill">${esc(p.brand)}${p.linked ? ` · Amazon ASIN ${esc(p.asin)}` : ''}</span>
           <div>
             <h2 style="margin-bottom:0.5rem;">${esc(p.model)}</h2>
-            <p style="color:var(--muted);">Authorized Amazon product photography requires active Creators API credentials. Click below to inspect live images, sizes, and pricing directly on Amazon.com.</p>
+            <p style="color:var(--muted);">${p.linked ? 'Photos, sizes and the current price are shown on Amazon.com.' : affiliate.NO_LINK_NOTE}</p>
           </div>
           <div class="product-cta-row">
-            <a class="btn btn-primary" href="${amazonUrl(p.asin)}" data-asin="${esc(p.asin)}" data-product-id="${esc(p.id)}" data-brand="${esc(p.brand)}" rel="sponsored noopener noreferrer" target="_blank">Check Price on Amazon</a>
+            ${amazonLink(p, 'btn btn-primary')}
             <button class="btn btn-secondary" type="button" data-save-kit="${esc(p.id)}">Save to My Kit</button>
           </div>
-          <span class="affiliate-micro">Sold by Amazon · As an Amazon Associate I earn from qualifying purchases.</span>
+          ${p.linked ? affiliate.disclosureHtml() : ''}
         </div>
       </div>
       <div class="card">
@@ -908,7 +926,6 @@ catalog.forEach(p => {
             <tbody>
               <tr><th>Brand</th><td>${esc(p.brand)}</td></tr>
               <tr><th>Age Group / Level</th><td>${esc(p.ageGroup)} · ${esc(p.skillLevel)}</td></tr>
-              <tr><th>Available Sizes</th><td>${esc((p.sizes || []).join(', '))}</td></tr>
               <tr><th>Playing Surface</th><td>${esc((p.playingSurface || ['All-Purpose']).join(', '))}</td></tr>
               ${specsRows}
             </tbody>
@@ -919,7 +936,7 @@ catalog.forEach(p => {
   </div>
 </section>
 ${relGuides.length ? `<section class="section section-alt"><div class="wrap"><span class="kicker">Keeper Academy</span><h2>Related Buying Guides</h2><div class="grid-3">${relGuides.map(g => `<a class="card" href="/guides/${g.slug}/"><h3>${esc(g.title)}</h3><p style="color:var(--muted);">${esc(g.summary)}</p></a>`).join('')}</div></div></section>` : ''}
-${related.length ? `<section class="section"><div class="wrap"><span class="kicker">Alternatives &amp; Complements</span><h2>Pair With</h2><div class="grid-3">${related.map(productCardHtml).join('')}</div></div></section>` : ''}
+${related.length ? `<section class="section"><div class="wrap"><span class="kicker">Alternatives &amp; Complements</span><h2>Pair With</h2>${productGridHtml(related, 'grid-3')}</div></section>` : ''}
 `;
   const pdpSchema = {
     '@context': 'https://schema.org',
@@ -927,7 +944,7 @@ ${related.length ? `<section class="section"><div class="wrap"><span class="kick
     name: p.name,
     brand: { '@type': 'Brand', name: p.brand },
     model: p.model,
-    sku: p.asin,
+    ...(p.linked ? { sku: p.asin } : {}),
     description: p.editorialDescription,
     url: `${SITE_URL}/products/${p.slug}/`
   };
@@ -994,10 +1011,10 @@ writePage('originals/index.html', renderShell({
 // 5. Build Dedicated Brand Pages & Brands Directory
 writePage('brands/index.html', renderShell({
   title: 'Sports & Goalkeeper Brands | S1GK',
-  description: 'Explore verified goalkeeper, football boot, sportswear, and running brands at S1GK.',
+  description: 'Explore goalkeeper, football boot, sportswear, and running brands at S1GK.',
   canonicalPath: '/brands/',
   bodyHtml: `
-<section class="page-hero"><div class="wrap"><nav class="breadcrumb"><a href="/">Home</a> / <span>Brands</span></nav><span class="kicker">Brand Directory</span><h1>Featured Equipment Brands</h1><p class="lead">Independent guides and verified Amazon listings from leading goalkeeper and football brands.</p></div></section>
+<section class="page-hero"><div class="wrap"><nav class="breadcrumb"><a href="/">Home</a> / <span>Brands</span></nav><span class="kicker">Brand Directory</span><h1>Featured Equipment Brands</h1><p class="lead">Independent guides and Amazon links for leading goalkeeper and football brands.</p></div></section>
 <section class="section"><div class="wrap"><div class="grid-3">${brands.map(b => `<a class="card" href="/brands/${b.slug}/"><span class="kicker">${esc(b.country)}</span><h2>${esc(b.name)}</h2><p style="color:var(--muted);">${esc(b.summary)}</p></a>`).join('')}</div></div></section>`
 }));
 
@@ -1020,8 +1037,8 @@ brands.forEach(b => {
 </section>
 <section class="section section-alt">
   <div class="wrap">
-    <h2>Verified ${esc(b.name)} Products on Amazon</h2>
-    <div class="grid-3" style="margin-top:1.5rem;">${prods.length ? prods.map(productCardHtml).join('') : '<div class="card"><p>Verified ASINs for this brand are pending Amazon Creators API onboarding.</p></div>'}</div>
+    <h2>${esc(b.name)} Products</h2>
+    ${prods.length ? productGridHtml(prods, 'grid-3', ' style="margin-top:1.5rem;"') : '<div class="grid-3" style="margin-top:1.5rem;"><div class="card"><p>No products from this brand are listed yet.</p></div></div>'}
   </div>
 </section>`;
   writePage(`brands/${b.slug}/index.html`, renderShell({
@@ -1036,14 +1053,13 @@ brands.forEach(b => {
 // 6. Build Interactive Tools & Discovery Pages (Glove Finder, Boot Finder, My Kit, Deals, New Arrivals)
 writePage('glove-finder/index.html', renderShell({
   title: 'Interactive Goalkeeper Glove Finder | S1GK',
-  description: 'Find verified goalkeeper gloves matched to your age group, surface, weather, glove cut, and finger protection needs.',
+  description: 'Find goalkeeper gloves matched to your age group, surface, weather, glove cut, and finger protection needs.',
   canonicalPath: '/glove-finder/',
   bodyHtml: `
-<section class="page-hero"><div class="wrap"><nav class="breadcrumb"><a href="/">Home</a> / <span>Glove Finder</span></nav><span class="kicker">Interactive Matching Tool</span><h1>Goalkeeper Glove Finder</h1><p class="lead">Select your playing conditions and preferences to match verified goalkeeper gloves.</p></div></section>
+<section class="page-hero"><div class="wrap"><nav class="breadcrumb"><a href="/">Home</a> / <span>Glove Finder</span></nav><span class="kicker">Interactive Matching Tool</span><h1>Goalkeeper Glove Finder</h1><p class="lead">Select your playing conditions and preferences to match goalkeeper gloves.</p></div></section>
 <section class="section"><div class="wrap">
   <form id="gloveFinderForm" class="finder-panel finder-grid">
     <div class="field-group"><label for="gfAge">Age Group</label><select id="gfAge" name="age" class="select"><option value="adult">Adult / Teen</option><option value="junior">Junior / Youth</option></select></div>
-    <div class="field-group"><label for="gfSize">Glove Size</label><select id="gfSize" name="size" class="select"><option value="">Any Size</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option></select></div>
     <div class="field-group"><label for="gfSurface">Primary Surface</label><select id="gfSurface" name="surface" class="select"><option value="grass">Natural Grass</option><option value="turf">Artificial Grass (3G/4G Turf)</option></select></div>
     <div class="field-group"><label for="gfWeather">Weather Conditions</label><select id="gfWeather" name="weather" class="select"><option value="all">All-Weather</option><option value="wet">Wet / Rainy</option><option value="dry">Dry</option></select></div>
     <div class="field-group"><label for="gfCut">Preferred Cut</label><select id="gfCut" name="cut" class="select"><option value="any">Any Cut</option><option value="negative">Negative / Half-Negative</option><option value="classic">Classic / Flat Palm</option><option value="expanse">Expanse</option></select></div>
@@ -1072,7 +1088,7 @@ writePage('glove-finder/index.html', renderShell({
 
 writePage('boot-finder/index.html', renderShell({
   title: 'Interactive Football Boot Finder | S1GK',
-  description: 'Match verified football boots and futsal shoes to your playing surface, foot width, position, and age group.',
+  description: 'Match football boots and futsal shoes to your playing surface, foot width, position, and age group.',
   canonicalPath: '/boot-finder/',
   bodyHtml: `
 <section class="page-hero"><div class="wrap"><nav class="breadcrumb"><a href="/">Home</a> / <span>Boot Finder</span></nav><span class="kicker">Interactive Matching Tool</span><h1>Football Boot Finder</h1><p class="lead">Select your playing surface, foot width, and position for safe soleplate recommendations.</p></div></section>
@@ -1109,7 +1125,7 @@ writePage('my-kit/index.html', renderShell({
   description: 'Save favorite goalkeeper gloves, football boots, and training gear, load curated starter/matchday kits, and compare products side by side.',
   canonicalPath: '/my-kit/',
   bodyHtml: `
-<section class="page-hero"><div class="wrap"><nav class="breadcrumb"><a href="/">Home</a> / <span>My Kit</span></nav><span class="kicker">Equipment Planner</span><h1>My Kit &amp; Comparison</h1><p class="lead">Save products, load curated kits, and compare attributes side by side. Each item links directly to Amazon for checkout.</p></div></section>
+<section class="page-hero"><div class="wrap"><nav class="breadcrumb"><a href="/">Home</a> / <span>My Kit</span></nav><span class="kicker">Equipment Planner</span><h1>My Kit &amp; Comparison</h1><p class="lead">Save products, load curated kits, and compare attributes side by side. Items with an Amazon link open Amazon.com.</p></div></section>
 <section class="section"><div class="wrap">
   <h2>Curated Kit Presets</h2>
   <div class="grid-4" style="margin:1.25rem 0 2.5rem;">
@@ -1136,20 +1152,20 @@ writePage('cart/index.html', renderShell({
 
 writePage('deals/index.html', renderShell({
   title: "Editor's Picks & Product Discovery | S1GK",
-  description: 'Curated goalkeeper, football, sportswear, and footwear highlights. Live pricing is checked directly on Amazon.',
+  description: 'Curated goalkeeper, football, sportswear, and footwear highlights. Current prices are shown on Amazon.',
   canonicalPath: '/deals/',
   bodyHtml: `
-<section class="page-hero"><div class="wrap"><nav class="breadcrumb"><a href="/">Home</a> / <span>Editor's Picks</span></nav><span class="kicker">Curated Highlights</span><h1>Editor's Picks &amp; Discovery</h1><p class="lead">Live deal pricing requires active Amazon Creators API feeds. Below are our editor-selected verified products—click Check Price on Amazon for current pricing and promotions.</p></div></section>
-<section class="section"><div class="wrap"><div class="grid-3">${catalog.filter(p => p.featured).map(productCardHtml).join('')}</div></div></section>`
+<section class="page-hero"><div class="wrap"><nav class="breadcrumb"><a href="/">Home</a> / <span>Editor's Picks</span></nav><span class="kicker">Curated Highlights</span><h1>Editor's Picks &amp; Discovery</h1><p class="lead">Editor-selected products from the S1GK catalogue. Use “${affiliate.CTA_LABEL}” to see the current price.</p></div></section>
+<section class="section"><div class="wrap">${productGridHtml(catalog.filter(p => p.featured), 'grid-3')}</div></section>`
 }));
 
 writePage('new-arrivals/index.html', renderShell({
   title: 'New Product Discoveries | S1GK',
-  description: 'Recently verified Amazon additions across goalkeeper gloves, boots, sportswear, and training gear.',
+  description: 'Recent additions across goalkeeper gloves, boots, sportswear, and training gear.',
   canonicalPath: '/new-arrivals/',
   bodyHtml: `
-<section class="page-hero"><div class="wrap"><nav class="breadcrumb"><a href="/">Home</a> / <span>New Arrivals</span></nav><span class="kicker">Recently Verified</span><h1>New Product Discoveries</h1><p class="lead">Latest verified additions to the S1GK multi-brand equipment catalogue.</p></div></section>
-<section class="section"><div class="wrap"><div class="grid-3">${catalog.slice(0, 12).map(productCardHtml).join('')}</div></div></section>`
+<section class="page-hero"><div class="wrap"><nav class="breadcrumb"><a href="/">Home</a> / <span>New Arrivals</span></nav><span class="kicker">Recently Added</span><h1>New Product Discoveries</h1><p class="lead">Latest additions to the S1GK multi-brand equipment catalogue.</p></div></section>
+<section class="section"><div class="wrap">${productGridHtml(catalog.slice(0, 12), 'grid-3')}</div></section>`
 }));
 
 // 7. Build Keeper Academy Hub + 50 Guides
@@ -1186,7 +1202,7 @@ guides.forEach(g => {
     </div>
   </div>
 </section>
-${relProds.length ? `<section class="section section-alt"><div class="wrap"><h2>Recommended Equipment</h2><div class="grid-3" style="margin-top:1.25rem;">${relProds.map(productCardHtml).join('')}</div></div></section>` : ''}
+${relProds.length ? `<section class="section section-alt"><div class="wrap"><h2>Recommended Equipment</h2>${productGridHtml(relProds, 'grid-3', ' style="margin-top:1.25rem;"')}</div></section>` : ''}
 `;
   const articleLd = {
     '@context': 'https://schema.org',
@@ -1219,7 +1235,7 @@ writePage('keepers-club/index.html', renderShell({
     <h2>Member Benefits</h2>
     <ul>
       <li>Weekly goalkeeper training &amp; glove care briefings</li>
-      <li>New verified equipment discoveries</li>
+      <li>New equipment discoveries</li>
       <li>S1GK Originals early-access launch announcements</li>
       <li>Club &amp; academy partnership updates</li>
     </ul>
@@ -1279,7 +1295,7 @@ writePage('about/index.html', renderShell({
   <h2>What We Do</h2>
   <p style="color:var(--text-secondary);">Goalkeepers are often treated as an afterthought by general sports stores. S1GK reverses that—putting goalkeeper gloves, turf protection, surface-safe boots, and 50+ Keeper Academy guides at the center while serving the complete training and lifestyle needs of football athletes.</p>
   <h2>How S1GK Operates</h2>
-  <p style="color:var(--text-secondary);">Today, S1GK curates verified third-party equipment through Amazon Associates (tracking ID <code>xelarindo-20</code>) while developing our forthcoming proprietary <a href="/originals/" style="color:var(--accent);">S1GK Originals</a> collection.</p>
+  <p style="color:var(--text-secondary);">Today, S1GK links to third-party equipment on Amazon.com as an Amazon Associate (tracking ID <code>xelarindo-20</code>) while developing our forthcoming proprietary <a href="/originals/" style="color:var(--accent);">S1GK Originals</a> collection.</p>
 </div></section>`
 }));
 
@@ -1320,19 +1336,19 @@ const LEGAL_PAGES = [
     path: '/affiliate-disclosure/',
     title: 'Affiliate Disclosure | S1GK',
     h1: 'Amazon Associates & Affiliate Disclosure',
-    body: `<p><strong>As an Amazon Associate I earn from qualifying purchases.</strong></p><p>S1GK (www.s1gk.com) participates in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com (using tracking ID <code>xelarindo-20</code>) and future configured Amazon marketplaces.</p><p>When you click an Amazon product link on S1GK and complete a purchase, Amazon or its third-party sellers handle the entire transaction, payment processing, shipping, returns, and customer service. S1GK does not sell third-party Amazon products directly and never adds markup to Amazon prices.</p>`
+    body: `<p><strong>As an Amazon Associate I earn from qualifying purchases.</strong></p><p>S1GK (www.s1gk.com) participates in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com (tracking ID <code>xelarindo-20</code>). Every product link opens Amazon.com.</p><p>When you click an Amazon product link on S1GK and complete a purchase, Amazon or its third-party sellers handle the entire transaction, payment processing, shipping, returns, and customer service. S1GK does not sell third-party Amazon products directly and never adds markup to Amazon prices.</p>`
   },
   {
     path: '/privacy/',
     title: 'Privacy Policy | S1GK',
     h1: 'Privacy Policy',
-    body: `<p>S1GK respects your privacy and complies with applicable European GDPR and consumer transparency obligations.</p><h3>Data We Collect</h3><p>When you voluntarily submit your email via Keepers Club, the S1GK Originals waitlist, or a partnership/contact form, we store your submission and consent timestamp in our secure Cloudflare D1 database solely to fulfill your request. We do not collect personal data directly from children.</p><h3>Essential Storage &amp; Optional Analytics</h3><p>Essential local storage remembers your language, Amazon marketplace, and My Kit list. Optional first-party analytics only run if you click <strong>Accept All</strong> on our cookie banner. Affiliate links work identically if you click <strong>Reject Optional</strong>.</p><h3>Your Rights</h3><p>You can unsubscribe at any time or request data access/deletion via <a href="mailto:info@s1gk.com" style="color:var(--accent);">info@s1gk.com</a>.</p>`
+    body: `<p>S1GK respects your privacy and complies with applicable European GDPR and consumer transparency obligations.</p><h3>Data We Collect</h3><p>When you voluntarily submit your email via Keepers Club, the S1GK Originals waitlist, or a partnership/contact form, we store your submission and consent timestamp in our secure Cloudflare D1 database solely to fulfill your request. We do not collect personal data directly from children.</p><h3>Essential Storage &amp; Optional Analytics</h3><p>Essential local storage remembers your language, shopping region, and My Kit list. Optional first-party analytics only run if you click <strong>Accept All</strong> on our cookie banner. Affiliate links work identically if you click <strong>Reject Optional</strong>.</p><h3>Your Rights</h3><p>You can unsubscribe at any time or request data access/deletion via <a href="mailto:info@s1gk.com" style="color:var(--accent);">info@s1gk.com</a>.</p>`
   },
   {
     path: '/cookies/',
     title: 'Cookie Policy | S1GK',
     h1: 'Cookie & Local Storage Policy',
-    body: `<p>S1GK uses minimal browser storage:</p><ul><li><strong>Essential Storage:</strong> <code>s1gk-lang</code> (language), <code>s1gk-marketplace</code> (Amazon storefront), <code>s1gk-mykit-v1</code> (saved My Kit items), and <code>s1gk-consent-v1</code> (your cookie choice).</li><li><strong>Optional Analytics:</strong> First-party event tracking is disabled by default and only enabled after explicit consent.</li></ul><p><button class="btn btn-secondary btn-sm" type="button" onclick="window.S1GK_CONSENT && window.S1GK_CONSENT.openPreferences();">Update Cookie Preferences</button></p>`
+    body: `<p>S1GK uses minimal browser storage:</p><ul><li><strong>Essential Storage:</strong> <code>s1gk-lang</code> (language), <code>s1gk-marketplace</code> (shopping region; product links always open Amazon.com), <code>s1gk-mykit-v1</code> (saved My Kit items), and <code>s1gk-consent-v1</code> (your cookie choice).</li><li><strong>Optional Analytics:</strong> First-party event tracking is disabled by default and only enabled after explicit consent.</li></ul><p><button class="btn btn-secondary btn-sm" type="button" onclick="window.S1GK_CONSENT && window.S1GK_CONSENT.openPreferences();">Update Cookie Preferences</button></p>`
   },
   {
     path: '/terms/',
@@ -1356,7 +1372,7 @@ const LEGAL_PAGES = [
     path: '/marketplace-disclaimer/',
     title: 'Marketplace Disclaimer | S1GK',
     h1: 'Marketplace Disclaimer',
-    body: `<p>S1GK currently routes affiliate product links through Amazon.com (tracking ID <code>xelarindo-20</code>). International Amazon marketplaces (such as Amazon.nl, Amazon.de, and Amazon.co.uk) will be activated only after dedicated tracking IDs are configured and verified.</p>`
+    body: `<p>Every S1GK product link opens Amazon.com (tracking ID <code>xelarindo-20</code>). Shoppers in other countries use the same Amazon.com links; S1GK does not link to regional Amazon storefronts.</p><p>Active Amazon marketplaces for S1GK: ${affiliate.ACTIVE_MARKETPLACES.map(m => `${esc(m.name)} (${esc(m.storefront)})`).join(', ')}.</p>`
   }
 ];
 
@@ -1421,8 +1437,8 @@ writePage('llms.txt', `# S1GK — Goalkeeper DNA. Athlete Mentality.
 - As an Amazon Associate I earn from qualifying purchases.
 - S1GK Originals (/originals/) are forthcoming proprietary product concepts and are not yet available for commercial order.
 
-## Verified Catalogue Summary
-- ${catalog.length} verified Amazon.com products across Goalkeeper Gloves, Padded Protection, Football Boots, Sportswear, Running/Indoor Footwear, and Training Equipment.
+## Catalogue Summary
+- ${catalog.length} products (${linkedCount} with Amazon.com links) across Goalkeeper Gloves, Padded Protection, Football Boots, Sportswear, Running/Indoor Footwear, and Training Equipment.
 - Featured Brands: ${brands.map(b => b.name).join(', ')}.
 
 ## Keeper Academy (${guides.length} Original Guides)
@@ -1461,4 +1477,4 @@ writePage('_headers', `/*
   Content-Type: application/xml; charset=utf-8
 `);
 
-console.log(`Built S1GK static site: ${uniqueSitemapUrls.length} URLs, ${catalog.length} verified Amazon products, ${originals.length} Originals concepts, ${guides.length} Keeper Academy guides.`);
+console.log(`Built S1GK static site: ${uniqueSitemapUrls.length} URLs, ${catalog.length} products (${linkedCount} linked to Amazon), ${originals.length} Originals concepts, ${guides.length} Keeper Academy guides.`);
