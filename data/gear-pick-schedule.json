@@ -3,7 +3,7 @@
   "timezone": "Europe/Amsterdam",
   "epochDate": "2026-11-01",
   "rotationDays": 30,
-  "generatedAt": "2026-11-29T11:38:49.434Z",
+  "generatedAt": "2026-12-03T09:26:58.719Z",
   "weights": {
     "goalkeeping": "50%",
     "footwear": "26.7%",
@@ -22,9 +22,9 @@
     {
       "dayIndex": 2,
       "slotWeight": "Football Boots & Footwear",
-      "productId": "puma-future-ultimate-fg",
+      "productId": "puma-ultra-match-women",
       "brand": "Puma",
-      "name": "PUMA Men's Future Ultimate Firm Ground Football Boots",
+      "name": "PUMA Women's Ultra Match FG/AG Football Boots",
       "productType": "Football Boots",
       "primaryCategory": "footwear"
     },
@@ -58,10 +58,10 @@
     {
       "dayIndex": 6,
       "slotWeight": "Football Boots & Footwear",
-      "productId": "puma-ultra-match-women",
-      "brand": "Puma",
-      "name": "PUMA Women's Ultra Match FG/AG Football Boots",
-      "productType": "Football Boots",
+      "productId": "adidas-samba-indoor",
+      "brand": "Adidas",
+      "name": "Adidas Samba Classic Indoor Football & Lifestyle Sneakers",
+      "productType": "Indoor & Lifestyle Footwear",
       "primaryCategory": "footwear"
     },
     {
@@ -94,10 +94,10 @@
     {
       "dayIndex": 10,
       "slotWeight": "Football Boots & Footwear",
-      "productId": "adidas-samba-indoor",
-      "brand": "Adidas",
-      "name": "Adidas Samba Classic Indoor Football & Lifestyle Sneakers",
-      "productType": "Indoor & Lifestyle Footwear",
+      "productId": "asics-gel-excite-10-men",
+      "brand": "ASICS",
+      "name": "ASICS Men's Gel-Excite 10 Running Shoes",
+      "productType": "Running Shoes",
       "primaryCategory": "footwear"
     },
     {
@@ -130,9 +130,9 @@
     {
       "dayIndex": 14,
       "slotWeight": "Football Boots & Footwear",
-      "productId": "asics-gel-excite-10-men",
+      "productId": "asics-gel-excite-10-women",
       "brand": "ASICS",
-      "name": "ASICS Men's Gel-Excite 10 Running Shoes",
+      "name": "ASICS Women's Gel-Excite 10 Running Shoes",
       "productType": "Running Shoes",
       "primaryCategory": "footwear"
     },
@@ -166,9 +166,9 @@
     {
       "dayIndex": 18,
       "slotWeight": "Football Boots & Footwear",
-      "productId": "asics-gel-excite-10-women",
+      "productId": "asics-gel-venture-8-men",
       "brand": "ASICS",
-      "name": "ASICS Women's Gel-Excite 10 Running Shoes",
+      "name": "ASICS Men's Gel-Venture 8 Trail & Conditioning Shoes",
       "productType": "Running Shoes",
       "primaryCategory": "footwear"
     },
@@ -202,10 +202,10 @@
     {
       "dayIndex": 22,
       "slotWeight": "Football Boots & Footwear",
-      "productId": "asics-gel-venture-8-men",
-      "brand": "ASICS",
-      "name": "ASICS Men's Gel-Venture 8 Trail & Conditioning Shoes",
-      "productType": "Running Shoes",
+      "productId": "new-balance-tekela-magia-low-laced-fg-v4",
+      "brand": "New Balance",
+      "name": "New Balance Tekela Magia Low Laced FG V4+",
+      "productType": "Football Boots",
       "primaryCategory": "footwear"
     },
     {
@@ -238,9 +238,9 @@
     {
       "dayIndex": 26,
       "slotWeight": "Football Boots & Footwear",
-      "productId": "new-balance-tekela-magia-low-laced-fg-v4",
+      "productId": "new-balance-furon-dispatch-fg-v7",
       "brand": "New Balance",
-      "name": "New Balance Tekela Magia Low Laced FG V4+",
+      "name": "New Balance Furon Dispatch FG V7+",
       "productType": "Football Boots",
       "primaryCategory": "footwear"
     },
@@ -274,9 +274,9 @@
     {
       "dayIndex": 30,
       "slotWeight": "Football Boots & Footwear",
-      "productId": "new-balance-furon-dispatch-fg-v7",
-      "brand": "New Balance",
-      "name": "New Balance Furon Dispatch FG V7+",
+      "productId": "adidas-predator-club-firm-multi-ground",
+      "brand": "Adidas",
+      "name": "Adidas Predator Club Firm Multi Ground",
       "productType": "Football Boots",
       "primaryCategory": "footwear"
     }

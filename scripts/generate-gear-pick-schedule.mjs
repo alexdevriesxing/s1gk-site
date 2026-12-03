@@ -93,12 +93,12 @@ export function renderMarkdown(output, catalog) {
     `- **Unique Products in 30-Day Cycle:** ${new Set(output.schedule.map(s => s.productId)).size} / 30`,
     `- **Weighting:** 15 Goalkeeper Equipment (50%), 8 Football Boots & Footwear (26.7%), 7 Sportswear & Accessories (23.3%)`,
     `- **Audience Eligibility:** Adult/Unisex products only (Junior-only items excluded)`,
-    `- **Amazon links:** built on the page by \`assets/js/affiliate.js\`; a slot whose card has no Amazon link is skipped and the next linked slot is shown with its own label`,
+    `- **Amazon links:** built on the page by \`assets/js/affiliate.js\`; the rotation is built from cards with an Amazon link; if a card loses its link, the Function shows the next linked slot with that slot's label`,
     `- **Fallback:** If no eligible Amazon product is available, displays clearly labeled S1GK Originals forthcoming concept (\`${output.fallbackEditorial.name}\`)`,
     '',
     '| Day | Slot Weight | Brand | Product | Amazon link |',
     '|---:|---|---|---|---|',
-    ...output.schedule.map(s => `| ${s.dayIndex} | ${s.slotWeight} | ${s.brand} | ${s.name} | ${linked.has(s.productId) ? 'yes' : 'no (slot skipped)'} |`)
+    ...output.schedule.map(s => `| ${s.dayIndex} | ${s.slotWeight} | ${s.brand} | ${s.name} | ${linked.has(s.productId) ? 'yes' : 'no (next linked slot shown)'} |`)
   ].join('\n') + '\n';
 }
 
