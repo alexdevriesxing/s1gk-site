@@ -49,6 +49,7 @@ function checkLinkSet(html, label) {
   }
   const text = visibleText(html);
   assert.ok(text.includes(affiliate.DISCLOSURE), `${label} carries the disclosure`);
+  assert.ok(html.indexOf(affiliate.DISCLOSURE) < html.indexOf(anchors[0]), `${label}: disclosure comes before the links`);
   assert.doesNotMatch(text, /Sold by Amazon|Verified|Check Price on Amazon|null|undefined/, label);
 }
 
@@ -68,15 +69,15 @@ test('glove and boot finder results: builder links, disclosure, unlinked cards w
   assert.ok(visibleText(boots).includes(affiliate.NO_LINK_NOTE));
 });
 
-function runApp(elements, { saved = [], compare = [], gearPick } = {}) {
+function runApp(elements, { preset, compare = [], gearPick } = {}) {
   const responses = {
     '/data/catalog.json': catalog, '/data/brands.json': [], '/data/guides.json': [], '/data/originals.json': [],
     '/api/gear-pick': gearPick || { ok: false },
   };
-  const ctx = context(elements, {
-    fetch: (url) => Promise.resolve({ ok: true, json: () => Promise.resolve(responses[url]) }),
-    S1GK_MYKIT: { getSaved: () => saved.map((id) => ({ id })), getCompare: () => compare, updateBadge() {} },
-  });
+  const ctx = context(elements, { fetch: (url) => Promise.resolve({ ok: true, json: () => Promise.resolve(responses[url]) }) });
+  vm.runInContext(readText('assets/js/mykit.js'), ctx);
+  if (preset) ctx.S1GK_MYKIT.loadPreset(preset);
+  for (const id of compare) ctx.S1GK_MYKIT.toggleCompare(id);
   vm.runInContext(readText('assets/js/app.js'), ctx);
   return new Promise((resolve) => setImmediate(() => setImmediate(resolve)));
 }
@@ -88,13 +89,14 @@ test('catalogue grid re-rendered in the browser matches the static rules', async
   assert.ok(grid.innerHTML.includes('/products/puma-future-ultimate-fg/'), 'unlinked card keeps its place');
 });
 
-test('My Kit list and comparison: links only for linked cards, disclosure beside each set', async () => {
-  const ids = ['reusch-attrakt-regrip', 'puma-future-ultimate-fg', 'adidas-copa-mundial'];
+test('My Kit preset and comparison (real mykit.js): links only for linked cards, disclosure beside each set', async () => {
   const elements = { '#myKitContainer': el(), '#compareContainer': el() };
-  await runApp(elements, { saved: ids, compare: ids });
-  checkLinkSet(elements['#myKitContainer'].innerHTML, 'my kit');
+  await runApp(elements, { preset: 'matchday-gk', compare: ['reusch-attrakt-regrip', 'puma-future-ultimate-fg', 'adidas-copa-mundial'] });
+  const kit = elements['#myKitContainer'].innerHTML;
+  checkLinkSet(kit, 'my kit');
   checkLinkSet(elements['#compareContainer'].innerHTML, 'compare');
-  assert.equal(amazonAnchors(elements['#myKitContainer'].innerHTML).length, 1);
+  assert.equal(amazonAnchors(kit).length, 3, 'three of the four Matchday preset cards are linked');
+  assert.ok(kit.includes('/products/puma-future-ultimate-fg/') && visibleText(kit).includes(affiliate.NO_LINK_NOTE));
 });
 
 test('Gear Pick of the Day hydrates with the builder link and the plain disclosure', async () => {
@@ -112,6 +114,6 @@ test('Gear Pick of the Day hydrates with the builder link and the plain disclosu
 test('browser scripts carry no stale wording or rel values', () => {
   for (const file of ['assets/js/app.js', 'assets/js/finders.js', 'assets/js/affiliate.js', 'assets/js/consent.js', 'assets/js/mykit.js']) {
     const src = readText(file);
-    assert.doesNotMatch(src, /noreferrer|Sold by Amazon|Verified ASIN|Check Price on Amazon|CHECK PRICE|Global Earning/i, file);
+    assert.doesNotMatch(src, /noreferrer|Sold by Amazon|verified|genuine|Check Price on Amazon|CHECK PRICE|Global Earning|Specs &amp; Sizing/i, file);
   }
 });

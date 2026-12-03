@@ -17,11 +17,31 @@ test('the Creators API script stops before reading credentials while the API is 
   assert.doesNotMatch(out.stdout, /other-21|amazon\.de/);
 });
 
-test('no script or workflow requests Amazon pages or APIs', () => {
-  const files = [...fs.readdirSync(path.join(ROOT, 'scripts')).filter((f) => f.endsWith('.mjs')).map((f) => `scripts/${f}`), '.github/workflows/daily-integrity.yml'];
+test('no script, Function, browser script or workflow requests Amazon pages or APIs', () => {
+  const files = [];
+  (function walk(dir) {
+    for (const e of fs.readdirSync(path.join(ROOT, dir), { withFileTypes: true })) {
+      const rel = `${dir}/${e.name}`;
+      if (e.isDirectory()) { if (rel !== 'scripts/affiliate') walk(rel); } else if (/\.(m?js|ya?ml)$/.test(e.name)) files.push(rel);
+    }
+  })('scripts');
+  for (const dir of ['functions', 'assets/js', '.github']) (function walk(d) {
+    for (const e of fs.readdirSync(path.join(ROOT, d), { withFileTypes: true })) {
+      const rel = `${d}/${e.name}`;
+      if (e.isDirectory()) walk(rel); else files.push(rel);
+    }
+  })(dir);
+  assert.ok(files.length > 20);
   for (const rel of files) {
     const src = readText(rel);
-    assert.doesNotMatch(src, /fetch\([^)]*amazon|puppeteer|playwright|chromium|paapi|webservices\.amazon/i, rel);
+    assert.doesNotMatch(src, /puppeteer|playwright|chromium|paapi|webservices\.amazon|amzn\.to|a\.co\//i, rel);
+    // Allowed: the Creators API documentation link and the documented link format (with an <ASIN> placeholder) in comments.
+    const urls = (src.match(/https?:\/\/[a-z0-9.-]*amazon\.[a-z.]+[^\s'"`)]*/gi) || [])
+      .filter((u) => !u.startsWith('https://affiliate-program.amazon.com/creatorsapi/docs') && !u.includes('<ASIN>'));
+    assert.deepEqual(urls, [], rel);
+  }
+  for (const rel of files.filter((f) => !f.startsWith('scripts/affiliate/'))) {
+    assert.doesNotMatch(readText(rel), /affiliate-rules/, `${rel} must not use the guard's fixture builder`);
   }
   for (const cmd of Object.values(readJson('package.json').scripts)) {
     const file = (cmd.match(/node (scripts\/\S+\.mjs)/) || [])[1];

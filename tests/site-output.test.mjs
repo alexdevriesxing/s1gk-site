@@ -27,13 +27,34 @@ test('every Amazon anchor is the exact builder link for a linked card, with the 
   assert.ok(count > 500, `found ${count} Amazon anchors`);
 });
 
-test('the disclosure sentence sits in every section that carries Amazon links', () => {
+test('the disclosure sentence sits in every section that carries Amazon links, ahead of the links', () => {
   for (const { rel, html } of pages) {
     const main = html.split(/<main id="main">/)[1]?.split('</main>')[0] || '';
     for (const chunk of main.split(/<section\b/)) {
-      if (amazonAnchors(chunk).length) assert.ok(visibleText(chunk).includes(SENTENCE), `${rel}: section without disclosure`);
+      const anchors = amazonAnchors(chunk);
+      if (!anchors.length) continue;
+      assert.ok(visibleText(chunk).includes(SENTENCE), `${rel}: section without disclosure`);
+      if (!chunk.includes('gear-pick-section')) assert.ok(chunk.indexOf(SENTENCE) < chunk.indexOf(anchors[0]), `${rel}: disclosure after the links`);
     }
   }
+});
+
+test('featured picks, Editor\'s Picks and guide recommendations show linked cards only', () => {
+  const unlinked = unlinkedEntries(review).map(([id]) => id);
+  const blocks = [];
+  const home = pages.find((p) => p.rel === 'index.html').html;
+  for (const m of home.matchAll(/<span class="kicker">Featured [^<]*<\/span>[\s\S]*?<\/section>/g)) blocks.push(['home', m[0]]);
+  blocks.push(['deals', pages.find((p) => p.rel === 'deals/index.html').html]);
+  for (const { rel, html } of pages.filter((p) => p.rel.startsWith('guides/'))) {
+    const m = html.match(/<h2>Recommended Equipment<\/h2>[\s\S]*?<\/section>/);
+    if (m) blocks.push([rel, m[0]]);
+  }
+  assert.ok(blocks.length > 40);
+  for (const [where, block] of blocks) {
+    for (const id of unlinked) assert.ok(!block.includes(`/products/${id}/`), `${where} features unlinked ${id}`);
+  }
+  const trousers = pages.find((p) => p.rel === 'guides/goalkeeper-padded-trousers-explained/index.html').html;
+  assert.ok(!trousers.includes('/products/adidas-tiro-23-pants-men/'), 'unpadded training pants are not recommended as padded trousers');
 });
 
 test('pages without Amazon links promise no commission (the disclosure policy page excepted)', () => {

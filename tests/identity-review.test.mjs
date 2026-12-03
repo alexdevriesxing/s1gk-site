@@ -25,6 +25,8 @@ test('linked cards carry their reviewed identifier; unlinked cards carry none', 
       assert.equal(r.decision, 'unlinked', p.id);
       assert.equal(p.asin, null, `${p.id} has no identifier in the catalogue`);
       assert.ok(r.formerAsin && r.code && r.reason, `${p.id} records identifier, code and reason`);
+      assert.notEqual(p.commerceType, 'amazon_affiliate', `${p.id} is not marked as an affiliate product`);
+      assert.doesNotMatch(JSON.stringify(p), /Amazon listing|on Amazon\.com/, `${p.id} text does not point at Amazon`);
     }
   }
 });
