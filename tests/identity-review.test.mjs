@@ -84,6 +84,19 @@ test('glove cuts are claimed only where the recorded title names them', () => {
   }
 });
 
+test('report files live in docs/; the root README makes no affiliate claims', () => {
+  const rootMd = fs.readdirSync(ROOT).filter((f) => f.toLowerCase().endsWith('.md'));
+  assert.deepEqual(rootMd, ['README.md']);
+  for (const f of ['AMAZON_ASSOCIATES_COMPLIANCE.md', 'PRODUCT_CATALOGUE_REPORT.md', 'GEAR_PICK_SCHEDULE.md', 'README_DEPLOY.md']) {
+    assert.ok(fs.existsSync(path.join(ROOT, 'docs', f)), f);
+  }
+  const readme = readText('README.md');
+  assert.doesNotMatch(readme, /verified|Global Earning|commission|earn from|best|official|tested|\bAU\b|\bJP\b|Australia|Japan/i);
+  for (const [, target] of readme.matchAll(/\]\(([^)#]+)\)/g)) {
+    if (!/^https?:/.test(target)) assert.ok(fs.existsSync(path.join(ROOT, target)), `README link ${target} exists`);
+  }
+});
+
 test('no script can re-add an identifier outside the review', () => {
   assert.equal(fs.existsSync(path.join(ROOT, 'scripts/merge-csv-catalog.mjs')), false);
 });

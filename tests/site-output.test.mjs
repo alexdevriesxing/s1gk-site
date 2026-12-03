@@ -115,6 +115,14 @@ test('every page loads scripts and styles through content-hashed ?v= URLs', () =
   }
 });
 
+test('every generated page carries the static region note and no region selector', () => {
+  for (const { rel, html } of generated) {
+    assert.ok(visibleText(html).includes(affiliate.REGION_NOTE), rel);
+    assert.doesNotMatch(html, /marketplaceSelect|<select[^>]*aria-label="(?:Amazon Marketplace|Shopping region)"/, rel);
+  }
+  for (const rel of ['privacy/index.html', 'cookies/index.html']) assert.doesNotMatch(readText(rel), /s1gk-marketplace|shopping region|Amazon marketplace/i, rel);
+});
+
 test('the marketplace disclaimer lists exactly the ten active marketplaces', () => {
   const text = visibleText(readText('marketplace-disclaimer/index.html'));
   for (const m of affiliate.ACTIVE_MARKETPLACES) assert.ok(text.includes(m.storefront), m.storefront);

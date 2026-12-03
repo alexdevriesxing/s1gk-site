@@ -60,8 +60,8 @@ test('every day of the committed rotation shows a linked product with its own te
     assert.equal('affiliateUrl' in body, false);
     assert.equal('authorizedImageUrl' in body.product, false);
     assert.equal(body.disclosure, affiliate.DISCLOSURE);
-    const slot = schedule.schedule.find((s) => s.productId === body.product.id);
-    assert.equal(body.dayIndex, slot.dayIndex, 'day label belongs to the product shown');
+    assert.equal(body.dayIndex, day + 1, 'each day shows its own slot');
+    assert.equal(body.product.id, schedule.schedule[day].productId);
     for (const [, r] of unlinkedEntries(review)) assert.ok(!text.includes(r.formerAsin));
   }
 });

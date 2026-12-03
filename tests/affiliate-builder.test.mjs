@@ -43,7 +43,6 @@ test('linkHtml renders one normal anchor with the builder URL, or nothing', () =
 
 test('exactly the ten active marketplaces are described, none of them as a link target', () => {
   assert.deepEqual(affiliate.ACTIVE_MARKETPLACES.map((m) => m.storefront).sort(), [...TEN].sort());
-  assert.deepEqual(Object.keys(affiliate.MARKETPLACES).sort(), ['CA', 'DE', 'ES', 'FR', 'IT', 'NL', 'PL', 'SE', 'UK', 'US']);
   const data = readJson('data/marketplaces.json');
   assert.deepEqual(data.activeMarketplaces.map((m) => m.storefront).sort(), [...TEN].sort());
   const raw = JSON.stringify(data);
@@ -51,15 +50,22 @@ test('exactly the ten active marketplaces are described, none of them as a link 
   assert.doesNotMatch(readText('assets/js/affiliate.js'), /Australia|Japan|com\.au|co\.jp/);
 });
 
-test('in the browser the builder is window.S1GK_AFFILIATE and ignores a stored region for links', () => {
-  const store = { 's1gk-marketplace': 'JP' };
-  const ctx = { localStorage: { getItem: (k) => store[k] ?? null, setItem: (k, v) => { store[k] = v; } } };
+test('in the browser the builder is window.S1GK_AFFILIATE, keeps no region preference and reads no storage', () => {
+  let reads = 0;
+  const ctx = { localStorage: { getItem: () => { reads += 1; return 'JP'; }, setItem: () => { reads += 1; } } };
   ctx.window = ctx;
   vm.runInNewContext(readText('assets/js/affiliate.js'), ctx);
   const api = ctx.S1GK_AFFILIATE;
-  assert.equal(api.getSelectedMarketplaceCode(), 'US');
-  assert.equal(api.setSelectedMarketplaceCode('AU'), false);
+  for (const key of ['MARKETPLACES', 'DEFAULT_MARKETPLACE', 'getSelectedMarketplaceCode', 'setSelectedMarketplaceCode', 'getActiveMarketplace']) assert.equal(key in api, false, key);
   assert.equal(api.buildAmazonProductUrl('B0CP5QL3KR'), 'https://www.amazon.com/dp/B0CP5QL3KR?tag=xelarindo-20');
+  assert.equal(api.REGION_NOTE, 'Product links open Amazon.com. Amazon may show a matching product in your local Amazon store.');
+  assert.equal(reads, 0);
+});
+
+test('no page or browser script offers a region selector or stores a region preference', () => {
+  for (const file of ['assets/js/affiliate.js', 'assets/js/app.js', 'assets/js/consent.js', 'assets/js/i18n.js', 'scripts/build-site.mjs']) {
+    assert.doesNotMatch(readText(file), /marketplaceSelect|s1gk-marketplace|getSelectedMarketplaceCode|shopping region/i, file);
+  }
 });
 
 test('no other source file builds Amazon product links or reads a tag or storefront setting', () => {

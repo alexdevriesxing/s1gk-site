@@ -79,14 +79,24 @@ test('catalogue exports list linked products only, with builder links and no evi
   assert.equal(readText('data/products/rejected-products.csv').trim().split('\n').length, 1, 'no rejected rows are published');
 });
 
-test('the Gear Pick schedule references catalogue cards only and stores no links', () => {
+test('the Gear Pick rotation uses linked adult cards only, stores no links and never repeats on consecutive days', () => {
   const schedule = readJson('data/gear-pick-schedule.json');
-  const ids = new Set(readJson('data/catalog.json').map((p) => p.id));
-  assert.equal(schedule.schedule.length, 30);
-  for (const slot of schedule.schedule) {
-    assert.ok(ids.has(slot.productId), slot.productId);
+  const byId = new Map(readJson('data/catalog.json').map((p) => [p.id, p]));
+  const review = loadReview();
+  const slots = schedule.schedule;
+  assert.equal(slots.length, 30);
+  slots.forEach((slot, i) => {
+    const card = byId.get(slot.productId);
+    assert.ok(card, slot.productId);
+    assert.equal(slot.dayIndex, i + 1);
+    assert.equal(review.products[slot.productId].decision, 'linked', `day ${slot.dayIndex} is linked`);
+    assert.notEqual(card.ageGroup, 'Junior');
     assert.equal('affiliateUrl' in slot, false);
     assert.equal('asin' in slot, false);
-  }
-  assert.doesNotMatch(readText('GEAR_PICK_SCHEDULE.md'), /amazon\.com\/dp|verified/i);
+    assert.notEqual(slot.productId, slots[(i + 1) % slots.length].productId, `day ${slot.dayIndex} and the next day differ`);
+  });
+  const md = readText('docs/GEAR_PICK_SCHEDULE.md');
+  assert.doesNotMatch(md, /amazon\.com\/dp|verified|skipped/i);
+  const integrity = JSON.parse(run('scripts/daily-integrity-check.mjs').stdout);
+  assert.deepEqual(integrity.gearPickSlotsSkippedNoLink, []);
 });
