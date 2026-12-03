@@ -1,0 +1,1312 @@
+{
+  "schema": 1,
+  "reviewedOn": "2026-12-03",
+  "method": "Each card (name, model, brand, edition, soleplate, age group, gender, colour, sizes) was compared with the title recorded when its identifier was attached: the catalogue title for the 32 cards of commit 94ec094, the import CSV row for the 44 cards of commit 83a818a. No Amazon page, image or API was accessed. Identifiers were checked with assets/js/affiliate.js (B0 plus 8 characters, or a valid ISBN-10). Conflicts and cards whose recorded title does not establish the soleplate of a boot are unlinked; claims the title does not establish were removed from linked cards. Unlinked cards keep their page and place without a link; never attach another identifier without new evidence.",
+  "products": {
+    "reusch-attrakt-regrip": {
+      "decision": "linked",
+      "asin": "B0CP5QL3KR",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Reusch",
+        "title": "Reusch Attrakt RE:GRIP Goalkeeper Gloves",
+        "model": "Attrakt RE:GRIP",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): White / Blue / Black",
+        "size list removed (not in the recorded title): 7, 8, 9, 10, 11"
+      ]
+    },
+    "reusch-attrakt-infinity": {
+      "decision": "linked",
+      "asin": "B0BRYGH1MP",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Reusch",
+        "title": "Reusch Attrakt Infinity Goalkeeper Gloves",
+        "model": "Attrakt Infinity",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Black / Gold",
+        "size list removed (not in the recorded title): 7, 8, 9, 10, 11"
+      ]
+    },
+    "reusch-pure-contact-gold-x": {
+      "decision": "linked",
+      "asin": "B0BHHRPZNG",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Reusch",
+        "title": "Reusch Pure Contact Gold X AdaptiveFlex Goalkeeper Gloves",
+        "model": "Pure Contact Gold X",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): White / Gold",
+        "size list removed (not in the recorded title): 7, 8, 9, 10, 11"
+      ]
+    },
+    "reusch-pure-contact-fusion": {
+      "decision": "linked",
+      "asin": "B09YMT9HX8",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Reusch",
+        "title": "Reusch Pure Contact Fusion Goalkeeper Gloves",
+        "model": "Pure Contact Fusion",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Blue / Black",
+        "size list removed (not in the recorded title): 7, 8, 9, 10, 11"
+      ]
+    },
+    "reusch-attrakt-freegel-orthotec": {
+      "decision": "linked",
+      "asin": "B0CP5Q57T7",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Reusch",
+        "title": "Reusch Attrakt Freegel Fusion Ortho-Tec Goalkeeper Gloves",
+        "model": "Attrakt Freegel Fusion Ortho-Tec",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): White / Black / Red",
+        "size list removed (not in the recorded title): 7, 8, 9, 10, 11"
+      ]
+    },
+    "uhlsport-comfort-absolutgrip": {
+      "decision": "linked",
+      "asin": "B0CSFWKPD1",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Uhlsport",
+        "title": "Uhlsport Comfort Absolutgrip Goalkeeper Gloves",
+        "model": "Comfort Absolutgrip",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Black / White / Fluo",
+        "size list removed (not in the recorded title): 7, 8, 9, 10, 11"
+      ]
+    },
+    "uhlsport-comfort-absolutgrip-hn": {
+      "decision": "linked",
+      "asin": "B0CSFTWFFZ",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Uhlsport",
+        "title": "Uhlsport Comfort Absolutgrip HN Goalkeeper Gloves",
+        "model": "Comfort Absolutgrip HN",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Black / White",
+        "size list removed (not in the recorded title): 7, 8, 9, 10, 11"
+      ]
+    },
+    "uhlsport-speed-contact-soft": {
+      "decision": "linked",
+      "asin": "B0B7BWWHBC",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Uhlsport",
+        "title": "Uhlsport Speed Contact Soft Goalkeeper Gloves",
+        "model": "Speed Contact Soft",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): White / Black / Fluo",
+        "size list removed (not in the recorded title): 5, 6, 7, 8, 9, 10"
+      ]
+    },
+    "adidas-predator-pro": {
+      "decision": "linked",
+      "asin": "B0C5J8YQCQ",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Adidas",
+        "title": "Adidas Predator Pro Goalkeeper Gloves",
+        "model": "Predator Pro",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Solar Orange / Black",
+        "size list removed (not in the recorded title): 7, 8, 9, 10, 11"
+      ]
+    },
+    "adidas-predator-competition": {
+      "decision": "linked",
+      "asin": "B0CKWQ3QTD",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Adidas",
+        "title": "Adidas Predator Competition Goalkeeper Gloves",
+        "model": "Predator Competition",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Team Navy / White / Volt",
+        "size list removed (not in the recorded title): 7, 8, 9, 10, 11"
+      ]
+    },
+    "adidas-predator-training-adult": {
+      "decision": "linked",
+      "asin": "B0CCQWFBSK",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Adidas",
+        "title": "Adidas Predator Training Goalkeeper Gloves (Adult)",
+        "model": "Predator Training",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Black / Solar Red",
+        "size list removed (not in the recorded title): 7, 8, 9, 10, 11"
+      ]
+    },
+    "adidas-predator-training-junior": {
+      "decision": "linked",
+      "asin": "B0D26FWFR5",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Adidas",
+        "title": "Adidas Predator Training Goalkeeper Gloves (Junior)",
+        "model": "Predator Training Junior",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Solar Red / Black",
+        "size list removed (not in the recorded title): 4, 5, 6, 7"
+      ]
+    },
+    "storelli-bodyshield-ls-undershirt": {
+      "decision": "linked",
+      "asin": "B09F9M5ND6",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Storelli",
+        "title": "Storelli BodyShield Long Sleeve Goalkeeper Undershirt",
+        "model": "BodyShield GK Undershirt",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Black",
+        "size list removed (not in the recorded title): S, M, L, XL"
+      ]
+    },
+    "storelli-bodyshield-34-leggings": {
+      "decision": "linked",
+      "asin": "B09FY9SKBK",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Storelli",
+        "title": "Storelli BodyShield 3/4 Goalkeeper Leggings",
+        "model": "BodyShield 3/4 Leggings",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Black",
+        "size list removed (not in the recorded title): S, M, L, XL"
+      ]
+    },
+    "storelli-bodyshield-leg-guards": {
+      "decision": "linked",
+      "asin": "B01J1ZCUBQ",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Storelli",
+        "title": "Storelli BodyShield Leg Guards",
+        "model": "BodyShield Leg Guards",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Black",
+        "size list removed (not in the recorded title): S, M, L, XL"
+      ]
+    },
+    "puma-future-ultimate-fg": {
+      "decision": "unlinked",
+      "formerAsin": "B0CBYHNPH6",
+      "code": "edition-conflict",
+      "reason": "Recorded title names the Firm Ground edition only; the card names Future Ultimate FG/AG, claims an FG/AG soleplate and lists it under artificial-ground boots.",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Puma",
+        "title": "PUMA Men's Future Ultimate Firm Ground Football Boots",
+        "model": "Future Ultimate FG/AG",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Multi / Black",
+        "size list removed (not in the recorded title): 8, 8.5, 9, 9.5, 10, 10.5, 11, 12"
+      ]
+    },
+    "puma-ultra-match-women": {
+      "decision": "linked",
+      "asin": "B0CN35B7LB",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Puma",
+        "title": "PUMA Women's Ultra Match FG/AG Football Boots",
+        "model": "Ultra Match Women FG/AG",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Team Violet / Black",
+        "size list removed (not in the recorded title): 6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5"
+      ]
+    },
+    "puma-future-pro-junior": {
+      "decision": "linked",
+      "asin": "B0FKJ4YLLJ",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Puma",
+        "title": "PUMA Junior Future Pro FG/AG Football Boots",
+        "model": "Future Pro Junior FG/AG",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Black / White",
+        "size list removed (not in the recorded title): 1Y, 2Y, 3Y, 4Y, 5Y, 6Y"
+      ]
+    },
+    "puma-future-play-junior": {
+      "decision": "linked",
+      "asin": "B0DVMHPMP9",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Puma",
+        "title": "PUMA Junior Future Play FG/AG Football Boots",
+        "model": "Future Play Junior FG/AG",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Multi / Black",
+        "size list removed (not in the recorded title): 11C, 12C, 13C, 1Y, 2Y, 3Y, 4Y, 5Y"
+      ]
+    },
+    "adidas-samba-indoor": {
+      "decision": "linked",
+      "asin": "B0CKMKQ768",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Adidas",
+        "title": "Adidas Samba Classic Indoor Football & Lifestyle Sneakers",
+        "model": "Samba Indoor",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Black / White / Gum",
+        "size list removed (not in the recorded title): 7, 8, 9, 10, 11, 12"
+      ]
+    },
+    "adidas-predator-club-sala-junior": {
+      "decision": "linked",
+      "asin": "B0DHW513RG",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Adidas",
+        "title": "Adidas Junior Predator Club Sala Indoor Futsal Shoes",
+        "model": "Predator Club Sala Junior",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Black / White / Red",
+        "size list removed (not in the recorded title): 1Y, 2Y, 3Y, 4Y, 5Y, 6Y"
+      ]
+    },
+    "asics-gel-excite-10-men": {
+      "decision": "linked",
+      "asin": "B0CFNDXGD7",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "ASICS",
+        "title": "ASICS Men's Gel-Excite 10 Running Shoes",
+        "model": "Gel-Excite 10",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Black / White",
+        "size list removed (not in the recorded title): 8, 8.5, 9, 9.5, 10, 10.5, 11, 12"
+      ]
+    },
+    "asics-gel-excite-10-women": {
+      "decision": "linked",
+      "asin": "B0CFNT9B3P",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "ASICS",
+        "title": "ASICS Women's Gel-Excite 10 Running Shoes",
+        "model": "Gel-Excite 10 Women",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Black / White",
+        "size list removed (not in the recorded title): 6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5"
+      ]
+    },
+    "asics-gel-venture-8-men": {
+      "decision": "linked",
+      "asin": "B09WC88TGM",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "ASICS",
+        "title": "ASICS Men's Gel-Venture 8 Trail & Conditioning Shoes",
+        "model": "Gel-Venture 8",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Black / Carrier Grey",
+        "size list removed (not in the recorded title): 8, 9, 10, 11, 12"
+      ]
+    },
+    "ua-tech-2-tshirt-men": {
+      "decision": "linked",
+      "asin": "B0785VXRX2",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Under Armour",
+        "title": "Under Armour Men's Tech 2.0 Short-Sleeve Training Shirt",
+        "model": "UA Tech 2.0 SS",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Black",
+        "size list removed (not in the recorded title): S, M, L, XL, XXL"
+      ]
+    },
+    "nike-academy-jersey-men": {
+      "decision": "linked",
+      "asin": "B09XMTW5F2",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Nike",
+        "title": "Nike Men's Dri-FIT Academy Short-Sleeve Training Jersey",
+        "model": "Dri-FIT Academy JSY SS",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Black / White",
+        "size list removed (not in the recorded title): S, M, L, XL, XXL"
+      ]
+    },
+    "adidas-tiro-23-pants-men": {
+      "decision": "linked",
+      "asin": "B09XLK4GK7",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Adidas",
+        "title": "Adidas Men's Tiro 23 League Training Pants",
+        "model": "Tiro 23 League Pants",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Black / White",
+        "size list removed (not in the recorded title): S, M, L, XL, XXL"
+      ]
+    },
+    "adidas-tiro-24-pants-junior": {
+      "decision": "linked",
+      "asin": "B0D2JCDK9R",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Adidas",
+        "title": "Adidas Junior Tiro 24 Training Pants",
+        "model": "Tiro 24 Junior Pants",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Black / White",
+        "size list removed (not in the recorded title): YS, YM, YL, YXL"
+      ]
+    },
+    "adidas-defender-duffel-small": {
+      "decision": "linked",
+      "asin": "B0CYTKDVBY",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Adidas",
+        "title": "Adidas Defender Duffel Bag (Small 42L)",
+        "model": "Defender Small 42L",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Black",
+        "size list removed (not in the recorded title): 42L (Small)"
+      ]
+    },
+    "adidas-stadium-ii-backpack": {
+      "decision": "linked",
+      "asin": "B073JTVVVQ",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Adidas",
+        "title": "Adidas Stadium II Team Backpack",
+        "model": "Stadium II",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Black",
+        "size list removed (not in the recorded title): One Size"
+      ]
+    },
+    "adidas-stadium-shoe-bag": {
+      "decision": "linked",
+      "asin": "B0CYTHP5JD",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "Adidas",
+        "title": "Adidas Stadium 2 Team Shoe & Glove Carry Bag",
+        "model": "Stadium 2 Shoe Bag",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Black",
+        "size list removed (not in the recorded title): One Size"
+      ]
+    },
+    "sklz-agility-ladder": {
+      "decision": "linked",
+      "asin": "B002CLM300",
+      "status": "unverified: title written with the card on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "catalog-title",
+        "brand": "SKLZ",
+        "title": "SKLZ Quick Ladder 15-Foot Speed & Agility Ladder",
+        "model": "Quick Ladder 15ft",
+        "recorded": "2026-11-27",
+        "commit": "94ec094"
+      },
+      "notes": [
+        "colour claim removed (not in the recorded title): Yellow / Black",
+        "size list removed (not in the recorded title): 15ft (11 Rungs)"
+      ]
+    },
+    "reusch-attrakt-infinity-finger-support": {
+      "decision": "linked",
+      "asin": "B0CTDMGQ5Y",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Reusch",
+        "title": "Attrakt Infinity Finger Support",
+        "category": "Goalkeeping",
+        "subcategory": "Gloves",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): 7, 8, 9, 10, 11",
+        "glove cut \"Negative / Hybrid\" removed (generated by the import script, not in the recorded title)"
+      ]
+    },
+    "uhlsport-aquagrip-hn": {
+      "decision": "linked",
+      "asin": "B0C74PQFTN",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Uhlsport",
+        "title": "Aquagrip HN",
+        "category": "Goalkeeping",
+        "subcategory": "Gloves",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): 7, 8, 9, 10, 11"
+      ]
+    },
+    "adidas-predator-league-goalkeeper-gloves": {
+      "decision": "linked",
+      "asin": "B0CKWR1MRB",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Adidas",
+        "title": "Predator League Goalkeeper Gloves",
+        "category": "Goalkeeping",
+        "subcategory": "Gloves",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): 7, 8, 9, 10, 11",
+        "glove cut \"Negative / Hybrid\" removed (generated by the import script, not in the recorded title)"
+      ]
+    },
+    "adidas-predator-match-fingersave": {
+      "decision": "linked",
+      "asin": "B0D6Z7YS6R",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Adidas",
+        "title": "Predator Match Fingersave",
+        "category": "Goalkeeping",
+        "subcategory": "Gloves",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): 7, 8, 9, 10, 11",
+        "glove cut \"Negative / Hybrid\" removed (generated by the import script, not in the recorded title)"
+      ]
+    },
+    "t1tan-legend-professional-goalkeeper-gloves": {
+      "decision": "linked",
+      "asin": "B0FH5HCMHQ",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "T1TAN",
+        "title": "Legend Professional Goalkeeper Gloves",
+        "category": "Goalkeeping",
+        "subcategory": "Gloves",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): 7, 8, 9, 10, 11",
+        "glove cut \"Negative / Hybrid\" removed (generated by the import script, not in the recorded title)"
+      ]
+    },
+    "t1tan-classic-1-0-black-out-finger-protection": {
+      "decision": "linked",
+      "asin": "B0CSBSNH8P",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "T1TAN",
+        "title": "Classic 1.0 Black-Out Finger Protection",
+        "category": "Goalkeeping",
+        "subcategory": "Gloves",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): 7, 8, 9, 10, 11",
+        "glove cut \"Negative / Hybrid\" removed (generated by the import script, not in the recorded title)"
+      ]
+    },
+    "t1tan-rebel-2-0-finger-protection": {
+      "decision": "linked",
+      "asin": "B0DBRGRZ3K",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "T1TAN",
+        "title": "Rebel 2.0 Finger Protection",
+        "category": "Goalkeeping",
+        "subcategory": "Gloves",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): 7, 8, 9, 10, 11",
+        "glove cut \"Negative / Hybrid\" removed (generated by the import script, not in the recorded title)"
+      ]
+    },
+    "gk-saver-professional-3d-blackout": {
+      "decision": "linked",
+      "asin": "B07CWC34Z3",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "GK Saver",
+        "title": "Professional 3D Blackout",
+        "category": "Goalkeeping",
+        "subcategory": "Gloves",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): 7, 8, 9, 10, 11",
+        "glove cut \"Negative / Hybrid\" removed (generated by the import script, not in the recorded title)"
+      ]
+    },
+    "wvvou-performance-goalkeeper-gloves": {
+      "decision": "linked",
+      "asin": "B0DYJD1J9C",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "WVVOU",
+        "title": "Performance Goalkeeper Gloves",
+        "category": "Goalkeeping",
+        "subcategory": "Gloves",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): 7, 8, 9, 10, 11",
+        "glove cut \"Negative / Hybrid\" removed (generated by the import script, not in the recorded title)"
+      ]
+    },
+    "storelli-electric-goalkeeper-gloves": {
+      "decision": "linked",
+      "asin": "B0CQ3S5KSG",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Storelli",
+        "title": "Electric Goalkeeper Gloves",
+        "category": "Goalkeeping",
+        "subcategory": "Gloves",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): 7, 8, 9, 10, 11",
+        "glove cut \"Negative / Hybrid\" removed (generated by the import script, not in the recorded title)"
+      ]
+    },
+    "storelli-silencer-menace-goalkeeper-gloves": {
+      "decision": "linked",
+      "asin": "B08CL67953",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Storelli",
+        "title": "Silencer Menace Goalkeeper Gloves",
+        "category": "Goalkeeping",
+        "subcategory": "Gloves",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): 7, 8, 9, 10, 11",
+        "glove cut \"Negative / Hybrid\" removed (generated by the import script, not in the recorded title)"
+      ]
+    },
+    "storelli-lightning-goalkeeper-gloves": {
+      "decision": "linked",
+      "asin": "B0BXBJ1YV8",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Storelli",
+        "title": "Lightning Goalkeeper Gloves",
+        "category": "Goalkeeping",
+        "subcategory": "Gloves",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): 7, 8, 9, 10, 11",
+        "glove cut \"Negative / Hybrid\" removed (generated by the import script, not in the recorded title)"
+      ]
+    },
+    "kelme-goalkeeper-pro-padded-jersey-set": {
+      "decision": "linked",
+      "asin": "B09KMC87YL",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Kelme",
+        "title": "Goalkeeper Pro Padded Jersey Set",
+        "category": "Goalkeeping",
+        "subcategory": "Matchwear",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): S, M, L, XL"
+      ]
+    },
+    "kelme-padded-goalkeeper-jersey-and-shorts": {
+      "decision": "linked",
+      "asin": "B01E87EK2E",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Kelme",
+        "title": "Padded Goalkeeper Jersey and Shorts",
+        "category": "Goalkeeping",
+        "subcategory": "Matchwear",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): S, M, L, XL"
+      ]
+    },
+    "shinestone-goalkeeper-padded-compression-jersey": {
+      "decision": "linked",
+      "asin": "B07MQ3DQBR",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Shinestone",
+        "title": "Goalkeeper Padded Compression Jersey",
+        "category": "Goalkeeping",
+        "subcategory": "Protection",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): S, M, L, XL"
+      ]
+    },
+    "catch-and-keep-protection-goalkeeper-jersey": {
+      "decision": "linked",
+      "asin": "B09X1G614Y",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Catch and Keep",
+        "title": "Protection Goalkeeper Jersey",
+        "category": "Goalkeeping",
+        "subcategory": "Protection",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): S, M, L, XL"
+      ]
+    },
+    "new-balance-tekela-magia-low-laced-fg-v4": {
+      "decision": "linked",
+      "asin": "B0D35H3Q9R",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "New Balance",
+        "title": "Tekela Magia Low Laced FG V4+",
+        "category": "Footwear",
+        "subcategory": "Football Boots",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): 8, 9, 10, 11, 12"
+      ]
+    },
+    "new-balance-furon-dispatch-fg-v7": {
+      "decision": "linked",
+      "asin": "B0CGL1CNHD",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "New Balance",
+        "title": "Furon Dispatch FG V7+",
+        "category": "Footwear",
+        "subcategory": "Football Boots",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): 8, 9, 10, 11, 12"
+      ]
+    },
+    "adidas-predator-club-firm-multi-ground": {
+      "decision": "linked",
+      "asin": "B0F34KC2V6",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Adidas",
+        "title": "Predator Club Firm Multi Ground",
+        "category": "Footwear",
+        "subcategory": "Football Boots",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): 8, 9, 10, 11, 12"
+      ]
+    },
+    "puma-king-firm-artificial-ground": {
+      "decision": "linked",
+      "asin": "B0FR6721BY",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Puma",
+        "title": "King Firm Artificial Ground",
+        "category": "Footwear",
+        "subcategory": "Football Boots",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): 8, 9, 10, 11, 12"
+      ]
+    },
+    "adidas-copa-pure-2-elite-kt-sg": {
+      "decision": "linked",
+      "asin": "B0FCVHW32V",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Adidas",
+        "title": "Copa Pure 2 Elite KT SG",
+        "category": "Footwear",
+        "subcategory": "Football Boots",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): 8, 9, 10, 11, 12"
+      ]
+    },
+    "adidas-f50-league-firm-multi-ground": {
+      "decision": "linked",
+      "asin": "B0CM821489",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Adidas",
+        "title": "F50 League Firm Multi Ground",
+        "category": "Footwear",
+        "subcategory": "Football Boots",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): 8, 9, 10, 11, 12"
+      ]
+    },
+    "new-balance-tekela-magique-fg-v4": {
+      "decision": "linked",
+      "asin": "B0C34FG55Z",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "New Balance",
+        "title": "Tekela Magique FG V4+",
+        "category": "Footwear",
+        "subcategory": "Junior Football Boots",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): 1Y, 2Y, 3Y, 4Y, 5Y"
+      ]
+    },
+    "puma-ultra-5-pro-fg-ag": {
+      "decision": "linked",
+      "asin": "B0CZ9LMR6J",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Puma",
+        "title": "Ultra 5 Pro FG AG",
+        "category": "Footwear",
+        "subcategory": "Football Boots",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): 8, 9, 10, 11, 12"
+      ]
+    },
+    "puma-future-8-match-fg-ag": {
+      "decision": "linked",
+      "asin": "B0FR2GX1XS",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Puma",
+        "title": "Future 8 Match FG AG",
+        "category": "Footwear",
+        "subcategory": "Football Boots",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): 8, 9, 10, 11, 12"
+      ]
+    },
+    "adidas-x-crazyfast-pro-firm-ground": {
+      "decision": "linked",
+      "asin": "B0C2K4Q9SX",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Adidas",
+        "title": "X Crazyfast Pro Firm Ground",
+        "category": "Footwear",
+        "subcategory": "Football Boots",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): 8, 9, 10, 11, 12"
+      ]
+    },
+    "adidas-f50-club-messi-turf": {
+      "decision": "linked",
+      "asin": "B0CM83R1NF",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Adidas",
+        "title": "F50 Club Messi Turf",
+        "category": "Footwear",
+        "subcategory": "Turf Shoes",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): 8, 9, 10, 11, 12"
+      ]
+    },
+    "adidas-goletto-ix-firm-multi-ground": {
+      "decision": "linked",
+      "asin": "B0D2JL8HST",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Adidas",
+        "title": "Goletto IX Firm Multi Ground",
+        "category": "Footwear",
+        "subcategory": "Junior Football Boots",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): 1Y, 2Y, 3Y, 4Y, 5Y"
+      ]
+    },
+    "adidas-copa-mundial": {
+      "decision": "unlinked",
+      "formerAsin": "B000G4MKT4",
+      "code": "soleplate-not-established",
+      "reason": "Recorded title \"Copa Mundial\" names no soleplate; the card claims FG (Firm Ground) and lists it under firm-ground boots.",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Adidas",
+        "title": "Copa Mundial",
+        "category": "Footwear",
+        "subcategory": "Football Boots",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): 8, 9, 10, 11, 12"
+      ]
+    },
+    "adidas-lite-racer-adapt-7-0": {
+      "decision": "linked",
+      "asin": "B0CKM8M2WT",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Adidas",
+        "title": "Lite Racer Adapt 7.0",
+        "category": "Footwear",
+        "subcategory": "Lifestyle Shoes",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): 8, 9, 10, 11, 12"
+      ]
+    },
+    "adidas-entrada-26-shorts": {
+      "decision": "linked",
+      "asin": "B0F3NPTNXT",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Adidas",
+        "title": "Entrada 26 Shorts",
+        "category": "Sportswear",
+        "subcategory": "Football Shorts",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): S, M, L, XL"
+      ]
+    },
+    "adidas-train-essentials-pique-3-stripes-shorts": {
+      "decision": "linked",
+      "asin": "B09Y2VGF2K",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Adidas",
+        "title": "Train Essentials Pique 3-Stripes Shorts",
+        "category": "Sportswear",
+        "subcategory": "Training Shorts",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): S, M, L, XL"
+      ]
+    },
+    "under-armour-base-2-0-crew-neck-shirt": {
+      "decision": "linked",
+      "asin": "B07K3H6MX8",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Under Armour",
+        "title": "Base 2.0 Crew Neck Shirt",
+        "category": "Sportswear",
+        "subcategory": "Base Layers",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): S, M, L, XL"
+      ]
+    },
+    "under-armour-tech-2-0-long-sleeve-shirt": {
+      "decision": "linked",
+      "asin": "B0785FR36Q",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Under Armour",
+        "title": "Tech 2.0 Long Sleeve Shirt",
+        "category": "Sportswear",
+        "subcategory": "Training Shirts",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): S, M, L, XL"
+      ]
+    },
+    "under-armour-coldgear-leggings": {
+      "decision": "linked",
+      "asin": "B08LNYYQSK",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Under Armour",
+        "title": "ColdGear Leggings",
+        "category": "Sportswear",
+        "subcategory": "Compression Clothing",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): S, M, L, XL"
+      ]
+    },
+    "under-armour-armour-fleece-joggers": {
+      "decision": "linked",
+      "asin": "B09JKZH8VQ",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Under Armour",
+        "title": "Armour Fleece Joggers",
+        "category": "Apparel",
+        "subcategory": "Joggers",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): S, M, L, XL"
+      ]
+    },
+    "adidas-all-szn-soft-lux-full-zip-track-top": {
+      "decision": "linked",
+      "asin": "B0DQFFFRQS",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Adidas",
+        "title": "All SZN Soft Lux Full-Zip Track Top",
+        "category": "Apparel",
+        "subcategory": "Women's Track Tops",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): S, M, L, XL"
+      ]
+    },
+    "maestro-soccer-grip-socks": {
+      "decision": "linked",
+      "asin": "B0BHM92JN9",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Maestro",
+        "title": "Soccer Grip Socks",
+        "category": "Accessories",
+        "subcategory": "Grip Socks",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): S, M, L, XL"
+      ]
+    },
+    "nike-mercurial-lite-shin-guards": {
+      "decision": "linked",
+      "asin": "B0B5HDKBVL",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Nike",
+        "title": "Mercurial Lite Shin Guards",
+        "category": "Accessories",
+        "subcategory": "Shin Guards",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): S, M, L, XL"
+      ]
+    },
+    "g-form-pro-s-blade-soccer-shin-guards": {
+      "decision": "linked",
+      "asin": "B08D2P8877",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "G-Form",
+        "title": "Pro S Blade Soccer Shin Guards",
+        "category": "Accessories",
+        "subcategory": "Shin Guards",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): S, M, L, XL"
+      ]
+    },
+    "under-armour-undeniable-sackpack": {
+      "decision": "linked",
+      "asin": "B093LQPSV9",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Under Armour",
+        "title": "Undeniable Sackpack",
+        "category": "Accessories",
+        "subcategory": "Sports Bags",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): S, M, L, XL"
+      ]
+    },
+    "under-armour-blitzing-cap": {
+      "decision": "linked",
+      "asin": "B0C131VR9M",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Under Armour",
+        "title": "Blitzing Cap",
+        "category": "Accessories",
+        "subcategory": "Caps",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): S, M, L, XL"
+      ]
+    },
+    "under-armour-launch-run-visor": {
+      "decision": "linked",
+      "asin": "B089KHHRRR",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Under Armour",
+        "title": "Launch Run Visor",
+        "category": "Accessories",
+        "subcategory": "Visors",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): S, M, L, XL"
+      ]
+    },
+    "adidas-women-s-cushioned-3-stripe-socks": {
+      "decision": "linked",
+      "asin": "B0F3L5W7HB",
+      "status": "unverified: listing title imported from a CSV on 2026-11-27, method not recorded",
+      "evidence": {
+        "source": "import-csv",
+        "brand": "Adidas",
+        "title": "Women's Cushioned 3-Stripe Socks",
+        "category": "Accessories",
+        "subcategory": "Sports Socks",
+        "recorded": "2026-11-27",
+        "commit": "83a818a"
+      },
+      "notes": [
+        "size list removed (not in the recorded title): S, M, L, XL"
+      ]
+    }
+  }
+}
