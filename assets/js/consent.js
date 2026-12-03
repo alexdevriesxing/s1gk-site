@@ -40,8 +40,7 @@
     try {
       var payload = Object.assign({
         event: eventName,
-        locale: (global.S1GK_I18N && global.S1GK_I18N.getLang) ? global.S1GK_I18N.getLang() : 'en',
-        marketplace: (global.S1GK_AFFILIATE && global.S1GK_AFFILIATE.getSelectedMarketplaceCode) ? global.S1GK_AFFILIATE.getSelectedMarketplaceCode() : 'US'
+        locale: (global.S1GK_I18N && global.S1GK_I18N.getLang) ? global.S1GK_I18N.getLang() : 'en'
       }, data || {});
 
       if (navigator.sendBeacon) {
@@ -75,7 +74,7 @@
       '<div class="consent-inner">' +
         '<div class="consent-copy">' +
           '<strong>Privacy &amp; Cookie Preferences</strong>' +
-          '<p>S1GK uses essential storage for your language, marketplace, and My Kit list. Optional analytics help us improve equipment guides. Amazon affiliate links work regardless of your choice. <a href="/cookies/">Cookie Policy</a> · <a href="/privacy/">Privacy Policy</a></p>' +
+          '<p>S1GK uses essential storage for your language and My Kit list. Optional analytics help us improve equipment guides. Amazon affiliate links work regardless of your choice. <a href="/cookies/">Cookie Policy</a> · <a href="/privacy/">Privacy Policy</a></p>' +
         '</div>' +
         '<div class="consent-actions">' +
           '<button type="button" class="btn btn-secondary btn-sm" id="consentRejectBtn">Reject Optional</button>' +

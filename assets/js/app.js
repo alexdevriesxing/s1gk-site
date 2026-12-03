@@ -126,22 +126,6 @@
     });
   }
 
-  function wireUtilitySelectors() {
-    var mpSelect = $('#marketplaceSelect');
-    if (mpSelect && window.S1GK_AFFILIATE) {
-      mpSelect.innerHTML = window.S1GK_AFFILIATE.ACTIVE_MARKETPLACES.map(function (m) {
-        return '<option value="' + m.code + '">' + m.name + '</option>';
-      }).join('');
-      mpSelect.value = window.S1GK_AFFILIATE.getSelectedMarketplaceCode();
-      mpSelect.addEventListener('change', function () {
-        window.S1GK_AFFILIATE.setSelectedMarketplaceCode(mpSelect.value);
-        window.S1GK_AFFILIATE.hydrateAffiliateLinks();
-        var active = window.S1GK_AFFILIATE.getActiveMarketplace();
-        toast('Region saved: ' + active.name + '. Product links open Amazon.com.');
-      });
-    }
-  }
-
   function wireSearch() {
     var input = $('#siteSearch');
     var results = $('#searchResults');
@@ -195,8 +179,7 @@
             name: nameInp ? nameInp.value.trim() : null,
             role: roleInp ? roleInp.value : 'player',
             consent: true,
-            locale: window.S1GK_I18N ? window.S1GK_I18N.getLang() : 'en',
-            marketplace: window.S1GK_AFFILIATE ? window.S1GK_AFFILIATE.getSelectedMarketplaceCode() : 'US'
+            locale: window.S1GK_I18N ? window.S1GK_I18N.getLang() : 'en'
           })
         }).then(function (r) { return r.json(); }).then(function (res) {
           if (res && res.ok) {
@@ -509,7 +492,6 @@
   function init() {
     wireMegaMenu();
     wireDrawers();
-    wireUtilitySelectors();
     wireForms();
     wireKitActions();
     hydrateGearPick();

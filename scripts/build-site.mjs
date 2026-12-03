@@ -425,8 +425,7 @@ ${allJsonLd.map(j => `<script type="application/ld+json">${JSON.stringify(j)}</s
   <div class="wrap announcement-inner">
     <div class="announcement-msg"><span class="announcement-dot" aria-hidden="true"></span><span>Own the Box. · Goalkeeper DNA. Athlete Mentality.</span></div>
     <div class="utility-controls">
-      <label for="marketplaceSelect" class="sr-only">Shopping region</label>
-      <select id="marketplaceSelect" class="utility-select" aria-label="Shopping region"></select>
+      <span class="utility-note">${affiliate.REGION_NOTE}</span>
       <div id="langMount"></div>
     </div>
   </div>
@@ -1325,7 +1324,7 @@ writePage('contact/index.html', renderShell({
 
 writePage('account/index.html', renderShell({
   title: 'My Kit & Preferences | S1GK',
-  description: 'Manage your saved My Kit items and marketplace preferences.',
+  description: 'Manage your saved My Kit items.',
   canonicalPath: '/account/',
   robots: 'noindex,follow',
   bodyHtml: `<section class="page-hero"><div class="wrap"><h1>My Kit &amp; Preferences</h1><p class="lead">Your saved gear and comparison list live in My Kit.</p><a class="btn btn-primary" href="/my-kit/">Open My Kit</a></div></section>`
@@ -1343,13 +1342,13 @@ const LEGAL_PAGES = [
     path: '/privacy/',
     title: 'Privacy Policy | S1GK',
     h1: 'Privacy Policy',
-    body: `<p>S1GK respects your privacy and complies with applicable European GDPR and consumer transparency obligations.</p><h3>Data We Collect</h3><p>When you voluntarily submit your email via Keepers Club, the S1GK Originals waitlist, or a partnership/contact form, we store your submission and consent timestamp in our secure Cloudflare D1 database solely to fulfill your request. We do not collect personal data directly from children.</p><h3>Essential Storage &amp; Optional Analytics</h3><p>Essential local storage remembers your language, shopping region, and My Kit list. Optional first-party analytics only run if you click <strong>Accept All</strong> on our cookie banner. Affiliate links work identically if you click <strong>Reject Optional</strong>.</p><h3>Your Rights</h3><p>You can unsubscribe at any time or request data access/deletion via <a href="mailto:info@s1gk.com" style="color:var(--accent);">info@s1gk.com</a>.</p>`
+    body: `<p>S1GK respects your privacy and complies with applicable European GDPR and consumer transparency obligations.</p><h3>Data We Collect</h3><p>When you voluntarily submit your email via Keepers Club, the S1GK Originals waitlist, or a partnership/contact form, we store your submission and consent timestamp in our secure Cloudflare D1 database solely to fulfill your request. We do not collect personal data directly from children.</p><h3>Essential Storage &amp; Optional Analytics</h3><p>Essential local storage remembers your language and My Kit list. Optional first-party analytics only run if you click <strong>Accept All</strong> on our cookie banner. Affiliate links work identically if you click <strong>Reject Optional</strong>.</p><h3>Your Rights</h3><p>You can unsubscribe at any time or request data access/deletion via <a href="mailto:info@s1gk.com" style="color:var(--accent);">info@s1gk.com</a>.</p>`
   },
   {
     path: '/cookies/',
     title: 'Cookie Policy | S1GK',
     h1: 'Cookie & Local Storage Policy',
-    body: `<p>S1GK uses minimal browser storage:</p><ul><li><strong>Essential Storage:</strong> <code>s1gk-lang</code> (language), <code>s1gk-marketplace</code> (shopping region; product links always open Amazon.com), <code>s1gk-mykit-v1</code> (saved My Kit items), and <code>s1gk-consent-v1</code> (your cookie choice).</li><li><strong>Optional Analytics:</strong> First-party event tracking is disabled by default and only enabled after explicit consent.</li></ul><p><button class="btn btn-secondary btn-sm" type="button" onclick="window.S1GK_CONSENT && window.S1GK_CONSENT.openPreferences();">Update Cookie Preferences</button></p>`
+    body: `<p>S1GK uses minimal browser storage:</p><ul><li><strong>Essential Storage:</strong> <code>s1gk-lang</code> (language), <code>s1gk-mykit-v1</code> (saved My Kit items), and <code>s1gk-consent-v1</code> (your cookie choice).</li><li><strong>Optional Analytics:</strong> First-party event tracking is disabled by default and only enabled after explicit consent.</li></ul><p><button class="btn btn-secondary btn-sm" type="button" onclick="window.S1GK_CONSENT && window.S1GK_CONSENT.openPreferences();">Update Cookie Preferences</button></p>`
   },
   {
     path: '/terms/',
@@ -1373,7 +1372,7 @@ const LEGAL_PAGES = [
     path: '/marketplace-disclaimer/',
     title: 'Marketplace Disclaimer | S1GK',
     h1: 'Marketplace Disclaimer',
-    body: `<p>Every S1GK product link opens Amazon.com (tracking ID <code>xelarindo-20</code>). Shoppers in other countries use the same Amazon.com links; S1GK does not link to regional Amazon storefronts.</p><p>Active Amazon marketplaces for S1GK: ${affiliate.ACTIVE_MARKETPLACES.map(m => `${esc(m.name)} (${esc(m.storefront)})`).join(', ')}.</p>`
+    body: `<p>Every S1GK product link opens Amazon.com (tracking ID <code>xelarindo-20</code>). Shoppers in other countries use the same Amazon.com links; Amazon may show a matching product in their local Amazon store. S1GK does not link to regional Amazon storefronts.</p><p>Active Amazon marketplaces for S1GK: ${affiliate.ACTIVE_MARKETPLACES.map(m => `${esc(m.name)} (${esc(m.storefront)})`).join(', ')}.</p>`
   }
 ];
 

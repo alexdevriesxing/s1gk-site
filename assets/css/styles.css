@@ -73,6 +73,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 .announcement-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); flex-shrink: 0; }
 .utility-controls { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+.utility-note { font-size: 0.72rem; color: var(--muted); }
 .utility-select {
   background: var(--bg-elevated);
   border: 1px solid var(--border);

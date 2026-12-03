@@ -3,6 +3,7 @@
  * - ASINs must be B0 plus 8 capitals/digits, or a valid ISBN-10. Anything else gets no link.
  * - Links are normal anchors with rel="sponsored nofollow noopener"; they work without consent or scripts.
  * - The ten active marketplaces are listed for description only; every link goes to amazon.com.
+ * - No region selector and no stored preference: shoppers everywhere get the same amazon.com link.
  */
 (function (root, factory) {
   var api = factory(root);
@@ -17,8 +18,7 @@
   var DISCLOSURE = 'As an Amazon Associate I earn from qualifying purchases.';
   var CTA_LABEL = 'Check current price on Amazon';
   var NO_LINK_NOTE = 'No Amazon link for this exact product.';
-  var DEFAULT_MARKETPLACE = 'US';
-  var STORAGE_KEY = 's1gk-marketplace';
+  var REGION_NOTE = 'Product links open Amazon.com. Amazon may show a matching product in your local Amazon store.';
 
   // Descriptive only: shoppers in these countries use the same amazon.com links.
   var ACTIVE_MARKETPLACES = Object.freeze([
@@ -33,10 +33,6 @@
     Object.freeze({ code: 'PL', name: 'Poland', storefront: 'amazon.pl' }),
     Object.freeze({ code: 'SE', name: 'Sweden', storefront: 'amazon.se' })
   ]);
-
-  var MARKETPLACES = {};
-  ACTIVE_MARKETPLACES.forEach(function (m) { MARKETPLACES[m.code] = m; });
-  Object.freeze(MARKETPLACES);
 
   function isValidIsbn10(value) {
     if (!/^\d{9}[\dX]$/.test(value)) return false;
@@ -83,35 +79,6 @@
     return '<p class="' + escapeHtml(className || 'affiliate-set-disclosure') + '">' + DISCLOSURE + '</p>';
   }
 
-  function storage() {
-    try { return root && root.localStorage ? root.localStorage : null; } catch (e) { return null; }
-  }
-
-  function getSelectedMarketplaceCode() {
-    var store = storage();
-    try {
-      var saved = store && store.getItem(STORAGE_KEY);
-      if (saved && MARKETPLACES[saved]) return saved;
-    } catch (e) { /* storage unavailable */ }
-    return DEFAULT_MARKETPLACE;
-  }
-
-  function setSelectedMarketplaceCode(code) {
-    if (!MARKETPLACES[code]) return false;
-    var store = storage();
-    try { if (store) store.setItem(STORAGE_KEY, code); } catch (e) { /* storage unavailable */ }
-    try {
-      if (root && root.document && typeof root.CustomEvent === 'function') {
-        root.document.dispatchEvent(new root.CustomEvent('s1gk:marketplace-change', { detail: { code: code } }));
-      }
-    } catch (e) { /* events unavailable */ }
-    return true;
-  }
-
-  function getActiveMarketplace() {
-    return MARKETPLACES[getSelectedMarketplaceCode()];
-  }
-
   /* Re-applies the builder to anchors carrying data-asin; anchors with an invalid identifier lose their link. */
   function hydrateAffiliateLinks(scope) {
     var base = scope || (root && root.document);
@@ -135,17 +102,13 @@
     DISCLOSURE: DISCLOSURE,
     CTA_LABEL: CTA_LABEL,
     NO_LINK_NOTE: NO_LINK_NOTE,
-    DEFAULT_MARKETPLACE: DEFAULT_MARKETPLACE,
+    REGION_NOTE: REGION_NOTE,
     ACTIVE_MARKETPLACES: ACTIVE_MARKETPLACES,
-    MARKETPLACES: MARKETPLACES,
     isValidAsin: isValidAsin,
     buildAmazonProductUrl: buildAmazonProductUrl,
     escapeHtml: escapeHtml,
     linkHtml: linkHtml,
     disclosureHtml: disclosureHtml,
-    getSelectedMarketplaceCode: getSelectedMarketplaceCode,
-    setSelectedMarketplaceCode: setSelectedMarketplaceCode,
-    getActiveMarketplace: getActiveMarketplace,
     hydrateAffiliateLinks: hydrateAffiliateLinks
   });
 });
