@@ -56,9 +56,9 @@ AggregateRating data, Amazon-hosted images, search links, shortlinks, regional l
   tests: `buildAmazonProductUrl(asin)` returns exactly `https://www.amazon.com/dp/ASIN?tag=xelarindo-20` or
   null; extra arguments are ignored; ASINs must be `B0` plus 8 characters or a valid ISBN-10. It also holds
   the rel, the disclosure, the CTA label "Check current price on Amazon", `linkHtml()` (the only anchor
-  renderer) and the ten active marketplaces (US, CA, UK, DE, FR, IT, ES, NL, PL, SE; descriptive only). The
-  region selector lists those ten and says links open Amazon.com; a stored `AU` or `JP` falls back to `US`.
-  `data/marketplaces.json` has no tag, domain or "configured" fields.
+  renderer) and the ten active marketplaces (US, CA, UK, DE, FR, IT, ES, NL, PL, SE; descriptive only).
+  `data/marketplaces.json` has no tag, domain or "configured" fields. The region selector was replaced by a
+  static note (see lead decisions).
 - `AMAZON_API_AUTHORIZED = false` in `scripts/creators-api-sync.mjs` returns before any credential, file or
   network use; the script never requested Amazon. No page or Function calls an Amazon API.
 - `functions/api/gear-pick.js`: overrides must name a card with an identifier; the response drops
@@ -75,8 +75,8 @@ AggregateRating data, Amazon-hosted images, search links, shortlinks, regional l
   16 Jun 2026 `_headers` serves `/assets/js/*` and `/assets/css/*` with `max-age=0, must-revalidate`; the
   `?v=` value was a hand-bumped date (`20261127`) and is now content-derived.
 - Exports (`data/products/`) list linked cards only, with builder links; no `SourceURL`, verification
-  columns or rejected rows. `data/gear-pick-schedule.json` stores card ids only (dates unchanged);
-  `GEAR_PICK_SCHEDULE.md` is regenerated from it.
+  columns or rejected rows. `data/gear-pick-schedule.json` stores card ids only;
+  `docs/GEAR_PICK_SCHEDULE.md` is generated from it.
 - `scripts/merge-csv-catalog.mjs` removed; its rows are the evidence in the review file.
 - Served root reports corrected: compliance report (ten marketplaces, rel, disclosure placement), catalogue,
   QA, test, SEO and plan reports (historical note, no "verified" product claims, no live-pricing promise).
@@ -102,8 +102,8 @@ Removed from cards because no title records them: colour lists (32 cards), size 
 glove cuts (11). Kept as editorial and unverified: cuts, materials, technology and spec tables written with
 the 32 original cards. Three "Firm Multi Ground" boots show FG; noted. No card was re-pinned.
 
-Gear Pick: day 2 (the unlinked Puma card) is skipped by the existing rule, so day 3's card shows on days 2
-and 3; all other days show their own linked card with its own label. Homepage fallback: day 1.
+Gear Pick: after the lead decisions every one of the 30 days shows its own linked card (see below).
+Homepage fallback: day 1.
 
 ## Per-view and scheduled server calls (unchanged; none added)
 
@@ -127,8 +127,8 @@ between 16 Jun and 27 Nov 2026 and no run logs, so it holds no evidence of runs 
 | Check | Result |
 |---|---|
 | `npm run build` (includes guard) | exit 0; 269 URLs; guard 345 files, 1509 product-link occurrences, 0 errors, 0 warnings |
-| `npm test` | 52 of 52 (40 in `tests/`, 12 guard tests) |
-| `npm run validate` / `npm run audit` / integrity check (local) | pass (74 linked, 2 unlinked) / 275 pages, 1274 links, 0 issues / pass, day 2 reported as skipped |
+| `npm test` | 55 of 55 (43 in `tests/`, 12 guard tests) |
+| `npm run validate` / `npm run audit` / integrity check (local) | pass (74 linked, 2 unlinked) / 275 pages, 1274 links, 0 issues / pass, no skipped Gear Pick day |
 | Amazon anchors | 1274 on 236 pages, all `sponsored nofollow noopener`, 74 distinct ASINs |
 | Commission sentence on pages without links | 1 (`/affiliate-disclosure/`) |
 | "Verified", "Sold by Amazon", "Check Price on Amazon" in page text | 0 |
@@ -156,14 +156,12 @@ may create a Pages preview deployment.
 - The guard copy blocks structural errors only; the exact link and rel are enforced by tests, the SEO audit
   and the integrity check. Its rules file keeps a fixture builder that no site code imports (tested).
 - `_redirects` line `/* /404.html 404` is a rewrite Pages does not support; Pages serves `404.html` itself.
-- Root report files remain served as before.
+- Visitors' browsers may still hold an old `s1gk-marketplace` value; nothing reads it.
 
 ## Owner actions
 
-1. Decide whether to refill Gear Pick day 2 with a linked boot (re-running the generator picks a new rotation).
-2. Supply evidence before re-linking either unlinked card; fix the Puma card's title or model.
-3. Keep or remove the region selector (it never changed links).
-4. After deployment, check a few linked products by eye in a normal browser session.
+1. Supply evidence before re-linking either unlinked card; fix the Puma card's title or model.
+2. After deployment, check a few linked products by eye in a normal browser session.
 
 ## Commits
 
@@ -191,4 +189,30 @@ An independent read-only review of the diff found no critical issue. Its finding
 the unlinked card, guide mismatches, disclosure position, test strength (real My Kit presets, wider code
 scan), leftover wording and served reports were fixed in `1e8421d` to `9b1b17a`. Not changed: the guard
 copies (portfolio files), and the "Firm Multi Ground" boots shown as FG (firm ground is established).
-This document is committed after these.
+This document was first committed in `43d92a8`.
+
+## Lead decisions, 3 December 2026
+
+1. **Gear Pick rotation.** Regenerated with `scripts/generate-gear-pick-schedule.mjs` from linked, non-junior
+   cards. Day 2 now shows `puma-ultra-match-women`; the other footwear days (6 to 30) move one card along the
+   same pool; goalkeeping and gear days are unchanged. 30 distinct cards, so no card repeats on consecutive
+   days (day 30 to day 1 included) and no day is skipped. Tested against the real handler for all 30 days.
+2. **Region selector.** Replaced by a static header note: "Product links open Amazon.com. Amazon may show a
+   matching product in your local Amazon store." `affiliate.js` keeps no region preference and reads no
+   storage; newsletter and analytics payloads no longer send a region (both Functions default to US).
+3. **Reports.** Fifteen root report and plan files, including `README_DEPLOY.md` and
+   `GEAR_PICK_SCHEDULE.md`, moved to `docs/` (not served). `README.md` stays at the root, makes no affiliate
+   claims and links to the moved files.
+4. **Guard.** The shared guard copies stay as they are; the exact link, rel and parameters are enforced by
+   the tests, the SEO audit and the integrity check.
+
+| Hash | Subject |
+|---|---|
+| `6af4769` | test: specify a refilled Gear Pick rotation, a static region note and reports under docs/ |
+| `bb60a80` | docs: move report files from the site root into docs/ |
+| `b6cf380` | fix: regenerate the Gear Pick rotation from linked cards so day 2 is filled and no card repeats |
+| `d89f2ad` | fix: replace the region selector with a static note that links open Amazon.com |
+| `9092d76` | chore: rebuild public pages |
+
+After these: `npm run build` exit 0, guard 345 files, 1509 product-link occurrences, 0 errors; `npm test`
+55 of 55; 1274 Amazon anchors on 236 pages, all `sponsored nofollow noopener`.
