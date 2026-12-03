@@ -10,10 +10,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0CP5QL3KR?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "Built with Reusch's dual-layer RE:GRIP latex system, pairing an outer match-grip layer with an abrasion-resistant infinity base layer as the palm wears.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Palm": "Reusch Grip RE:GRIP",
       "Cut": "Evolution Negative Cut",
       "Finger Spines": "No",
@@ -22,9 +20,7 @@
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Goalkeeper Gloves",
-    "SourceURL": "https://www.amazon.com/dp/B0CP5QL3KR",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -38,10 +34,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0BRYGH1MP?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "Engineered specifically for artificial turf and abrasive pitches, the Reusch Attrakt Infinity uses high-density Grip Infinity latex for maximum longevity.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Palm": "Reusch Grip Infinity",
       "Cut": "Expanse (Flat)",
       "Finger Spines": "No",
@@ -50,9 +44,7 @@
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Goalkeeper Gloves",
-    "SourceURL": "https://www.amazon.com/dp/B0BRYGH1MP",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -66,10 +58,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0BHHRPZNG?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "A lightweight, second-skin match glove pairing Reusch's stickiest Grip Gold X latex with an AdaptiveFlex neoprene wrist system.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Palm": "Reusch Grip Gold X",
       "Cut": "Evolution Negative Cut",
       "Backhand": "FreeFlex Neoprene",
@@ -78,9 +68,7 @@
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Goalkeeper Gloves",
-    "SourceURL": "https://www.amazon.com/dp/B0BHHRPZNG",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -94,10 +82,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B09YMT9HX8?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "Combines a tight-fitting FreeFlex neoprene chassis with Reusch Grip Fusion latex engineered for reliable handling in rain and dry conditions alike.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Palm": "Reusch Grip Fusion",
       "Cut": "Evolution Negative Cut",
       "Finger Spines": "No",
@@ -106,9 +92,7 @@
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Goalkeeper Gloves",
-    "SourceURL": "https://www.amazon.com/dp/B09YMT9HX8",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -122,10 +106,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0CP5Q57T7?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "Features five individually removable Ortho-Tec finger protection spines, a flexible Freegel silicone punching zone, and all-weather Fusion latex.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Palm": "Reusch Grip Fusion",
       "Cut": "Evolution Negative Cut",
       "Finger Spines": "Yes (5 removable Ortho-Tec)",
@@ -134,9 +116,7 @@
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Goalkeeper Gloves",
-    "SourceURL": "https://www.amazon.com/dp/B0CP5Q57T7",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -150,10 +130,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0CSFWKPD1?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "Built with Uhlsport's renowned Absolutgrip latex in a classic flat-palm cut that maximizes catching surface area and comfort.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Palm": "Uhlsport Absolutgrip",
       "Cut": "Classic Flat Palm",
       "Finger Spines": "No",
@@ -162,9 +140,7 @@
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Goalkeeper Gloves",
-    "SourceURL": "https://www.amazon.com/dp/B0CSFWKPD1",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -178,10 +154,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0CSFTWFFZ?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "Pairs Uhlsport's balanced Absolutgrip latex with a snug Half-Negative cut and the Dual Fix two-wing wrist closure system.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Palm": "Uhlsport Absolutgrip",
       "Cut": "Half-Negative (HN)",
       "Wrist": "Dual Fix System",
@@ -190,9 +164,7 @@
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Goalkeeper Gloves",
-    "SourceURL": "https://www.amazon.com/dp/B0CSFTWFFZ",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -206,10 +178,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0B7BWWHBC?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "An accessible, cushioned training glove designed for developing keepers and high-volume practice sessions.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Palm": "Uhlsport Soft Latex",
       "Cut": "Classic",
       "Finger Spines": "No",
@@ -218,9 +188,7 @@
     "AgeGroup": "Youth / Adult",
     "Gender": "Unisex",
     "ProductType": "Goalkeeper Gloves",
-    "SourceURL": "https://www.amazon.com/dp/B0B7BWWHBC",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -234,10 +202,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0C5J8YQCQ?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "Adidas's flagship matchday silhouette featuring URG 2.0 latex, a close-fitting negative cut, and textured silicone backhand elements for confident punching.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Palm": "URG 2.0 Latex",
       "Cut": "Negative Cut",
       "Finger Spines": "No",
@@ -246,9 +212,7 @@
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Goalkeeper Gloves",
-    "SourceURL": "https://www.amazon.com/dp/B0C5J8YQCQ",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -262,10 +226,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0CKWQ3QTD?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "Delivers Predator Pro's URG 2.0 match latex paired with an adjustable half-wrap wrist strap for keepers who prefer locked-in wrist security.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Palm": "URG 2.0 Latex",
       "Cut": "Negative Cut",
       "Wrist": "Half-wrap elastic strap",
@@ -274,9 +236,7 @@
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Goalkeeper Gloves",
-    "SourceURL": "https://www.amazon.com/dp/B0CKWQ3QTD",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -290,10 +250,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0CCQWFBSK?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "Built for daily training repetition with durable Soft Grip latex and a comfortable positive cut for relaxed finger movement.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Palm": "Soft Grip Latex",
       "Cut": "Positive Cut",
       "Wrist": "Half-wrap strap",
@@ -302,9 +260,7 @@
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Goalkeeper Gloves",
-    "SourceURL": "https://www.amazon.com/dp/B0CCQWFBSK",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -318,10 +274,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0D26FWFR5?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "Youth-proportioned Predator training gloves offering cushioned ball impact and durable grip for young academy and grassroots goalkeepers.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Palm": "Soft Grip Latex",
       "Cut": "Positive Cut",
       "Age Group": "Junior / Youth",
@@ -330,9 +284,7 @@
     "AgeGroup": "Junior",
     "Gender": "Unisex",
     "ProductType": "Goalkeeper Gloves",
-    "SourceURL": "https://www.amazon.com/dp/B0D26FWFR5",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -346,10 +298,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B09F9M5ND6?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "Heavy-duty padded compression undershirt engineered to absorb up to 90% of impact on ribs, shoulders, and elbows during aggressive dives.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Protection Zones": "Ribs, Shoulders, Elbows",
       "Foam": "Poron XRD",
       "Fit": "Compression Base Layer",
@@ -358,9 +308,7 @@
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Padded Protection",
-    "SourceURL": "https://www.amazon.com/dp/B09F9M5ND6",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -374,10 +322,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B09FY9SKBK?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "Three-quarter padded goalkeeper leggings designed to wear under match shorts, shielding hips, thighs, and knees from turf burn and hard landings.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Protection Zones": "Hips, Thighs, Knees",
       "Length": "3/4 Capri",
       "Foam": "Poron XRD"
@@ -385,9 +331,7 @@
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Padded Protection",
-    "SourceURL": "https://www.amazon.com/dp/B09FY9SKBK",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -401,10 +345,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B01J1ZCUBQ?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "Compression leg sleeves with built-in shin guard pockets and impact-absorbing side panels to protect ankles and lower legs in 1v1 challenges.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Type": "Compression Leg Guard Sleeve",
       "Technology": "Poron XRD",
       "Use": "Match & Training"
@@ -412,36 +354,7 @@
     "AgeGroup": "Youth / Adult",
     "Gender": "Unisex",
     "ProductType": "Protective Equipment",
-    "SourceURL": "https://www.amazon.com/dp/B01J1ZCUBQ",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
-    "PublicationStatus": "published"
-  },
-  {
-    "InternalProductID": "puma-future-ultimate-fg",
-    "Category": "footwear",
-    "Subcategory": "football",
-    "Brand": "Puma",
-    "ProductName": "PUMA Men's Future Ultimate Firm Ground Football Boots",
-    "ModelNumber": "Future Ultimate FG/AG",
-    "ASIN": "B0CBYHNPH6",
-    "ParentASIN": "",
-    "Marketplace": "Amazon.com",
-    "AffiliateURL": "https://www.amazon.com/dp/B0CBYHNPH6?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Adaptive, wide-foot-friendly match boots with FUZIONFIT360 compression and PWRTAPE support for explosive lateral push-offs and crisp ball distribution.",
-    "VerifiedSpecifications": {
-      "Soleplate": "FG/AG Dynamic Motion System",
-      "Upper": "FUZIONFIT360 + PWRTAPE",
-      "Fit": "Adaptive / Medium-Wide"
-    },
-    "AgeGroup": "Adult",
-    "Gender": "Men",
-    "ProductType": "Football Boots",
-    "SourceURL": "https://www.amazon.com/dp/B0CBYHNPH6",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -455,10 +368,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0CN35B7LB?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "Engineered on a women's-specific last with a dual-density TPU SPEEDPLATE outsole for rapid acceleration on both firm grass and artificial turf.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Soleplate": "FG/AG TPU SPEEDPLATE",
       "Fit": "Women's Specific",
       "Upper": "Mesh + GripControl Skin"
@@ -466,9 +377,7 @@
     "AgeGroup": "Adult",
     "Gender": "Women",
     "ProductType": "Football Boots",
-    "SourceURL": "https://www.amazon.com/dp/B0CN35B7LB",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -482,10 +391,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0FKJ4YLLJ?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "Youth match-level football boots combining adaptive upper support with a hybrid FG/AG stud configuration for grass and modern 3G/4G turf.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Soleplate": "FG/AG",
       "Age Group": "Junior",
       "Sockliner": "NanoGrip"
@@ -493,9 +400,7 @@
     "AgeGroup": "Junior",
     "Gender": "Unisex",
     "ProductType": "Football Boots",
-    "SourceURL": "https://www.amazon.com/dp/B0FKJ4YLLJ",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -509,10 +414,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0DVMHPMP9?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "An approachable youth football boot with a soft synthetic upper and easy-entry collar for young players learning ball control and footwork.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Soleplate": "FG/AG",
       "Age Group": "Junior",
       "Skill Level": "Beginner / Academy"
@@ -520,9 +423,7 @@
     "AgeGroup": "Junior",
     "Gender": "Unisex",
     "ProductType": "Football Boots",
-    "SourceURL": "https://www.amazon.com/dp/B0DVMHPMP9",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -536,10 +437,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0CKMKQ768?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "An icon of indoor football and off-pitch culture featuring a supple leather upper, suede toe reinforcement, and grippy non-marking gum sole.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Sole": "Non-marking gum rubber (IC)",
       "Upper": "Leather with suede T-toe",
       "Use": "Indoor / Futsal / Lifestyle"
@@ -547,9 +446,7 @@
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Indoor & Lifestyle Footwear",
-    "SourceURL": "https://www.amazon.com/dp/B0CKMKQ768",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -563,10 +460,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0DHW513RG?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "Lightweight indoor futsal shoes built for junior keepers and outfield players needing breathable comfort and instant court traction.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Sole": "Non-marking indoor rubber",
       "Age Group": "Junior",
       "Upper": "Breathable Mesh"
@@ -574,9 +469,7 @@
     "AgeGroup": "Junior",
     "Gender": "Unisex",
     "ProductType": "Futsal Shoes",
-    "SourceURL": "https://www.amazon.com/dp/B0DHW513RG",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -590,10 +483,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0CFNDXGD7?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "Neutral road-running and conditioning shoes with AMPLIFOAM+ stack cushioning and Rearfoot GEL absorption for pre-season fitness blocks.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Cushioning": "AMPLIFOAM+ & Rearfoot GEL",
       "Upper": "Jacquard Mesh",
       "Support": "Neutral"
@@ -601,9 +492,7 @@
     "AgeGroup": "Adult",
     "Gender": "Men",
     "ProductType": "Running Shoes",
-    "SourceURL": "https://www.amazon.com/dp/B0CFNDXGD7",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -617,10 +506,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0CFNT9B3P?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "Lightweight women's conditioning and running shoe built for comfortable impact absorption during aerobic base work and gym sessions.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Cushioning": "AMPLIFOAM+ & Rearfoot GEL",
       "Fit": "Women's",
       "Support": "Neutral"
@@ -628,9 +515,7 @@
     "AgeGroup": "Adult",
     "Gender": "Women",
     "ProductType": "Running Shoes",
-    "SourceURL": "https://www.amazon.com/dp/B0CFNT9B3P",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -644,10 +529,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B09WC88TGM?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "Rugged conditioning footwear with multi-directional lugs for hill sprints, park grass runs, and pre-season off-road fitness.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Outsole": "Trail Lug Rubber",
       "Cushioning": "Rearfoot GEL",
       "Use": "Trail & Park Conditioning"
@@ -655,9 +538,7 @@
     "AgeGroup": "Adult",
     "Gender": "Men",
     "ProductType": "Running Shoes",
-    "SourceURL": "https://www.amazon.com/dp/B09WC88TGM",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -671,10 +552,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0785VXRX2?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "Ultra-lightweight, fast-drying training shirt with a natural-feeling fabric hand and full shoulder mobility for goalkeeper throws and gym work.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Fabric": "100% Polyester UA Tech",
       "Fit": "Loose Athletic",
       "Use": "Pitch Training & Gym"
@@ -682,9 +561,7 @@
     "AgeGroup": "Adult",
     "Gender": "Men",
     "ProductType": "Training Shirts",
-    "SourceURL": "https://www.amazon.com/dp/B0785VXRX2",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -698,10 +575,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B09XMTW5F2?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "Football-specific training jersey with breathable mesh side and back panels and Dri-FIT sweat-wicking fabric.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Fabric": "100% Polyester Dri-FIT",
       "Fit": "Slim Athletic",
       "Ventilation": "Mesh side/back panels"
@@ -709,9 +584,7 @@
     "AgeGroup": "Adult",
     "Gender": "Men",
     "ProductType": "Performance Shirts",
-    "SourceURL": "https://www.amazon.com/dp/B09XMTW5F2",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -725,10 +598,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B09XLK4GK7?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "Tapered football training pants with AEROREADY moisture management and ankle zips for pulling on or off over football boots.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Fabric": "100% Recycled Polyester",
       "Fit": "Regular Tapered",
       "Features": "Ankle zips, zip pockets"
@@ -736,9 +607,7 @@
     "AgeGroup": "Adult",
     "Gender": "Men",
     "ProductType": "Tracksuits & Training Pants",
-    "SourceURL": "https://www.amazon.com/dp/B09XLK4GK7",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -752,10 +621,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0D2JCDK9R?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "Youth training pants with lightweight moisture-wicking fabric, zip pockets, and ankle zips built for academy and grassroots sessions.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Age Group": "Junior",
       "Fabric": "100% Recycled Polyester",
       "Features": "Ankle zips, drawcord waist"
@@ -763,9 +630,7 @@
     "AgeGroup": "Junior",
     "Gender": "Unisex",
     "ProductType": "Junior Sportswear",
-    "SourceURL": "https://www.amazon.com/dp/B0D2JCDK9R",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -779,10 +644,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0CYTKDVBY?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "Compact 42L sports duffel with a ventilated shoe compartment and durable water-resistant bottom for wet touchlines and locker rooms.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Capacity": "42 Liters",
       "Base": "Water-resistant",
       "Compartments": "Main + Ventilated Shoe/Gear Pocket"
@@ -790,9 +653,7 @@
     "AgeGroup": "Youth / Adult",
     "Gender": "Unisex",
     "ProductType": "Sports Bags",
-    "SourceURL": "https://www.amazon.com/dp/B0CYTKDVBY",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -806,19 +667,15 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B073JTVVVQ?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "Purpose-built football backpack featuring a bottom zippered compartment for a size 5 football or muddy boots, keeping gloves and dry kit separate.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Type": "Football Backpack",
       "Storage": "Bottom ball/boot compartment + dual bottle sleeves"
     },
     "AgeGroup": "Youth / Adult",
     "Gender": "Unisex",
     "ProductType": "Backpacks",
-    "SourceURL": "https://www.amazon.com/dp/B073JTVVVQ",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -832,19 +689,15 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0CYTHP5JD?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "Compact zippered carry bag with mesh ventilation to keep muddy boots or damp goalkeeper gloves isolated from clean clothing.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Type": "Shoe / Glove Carry Bag",
       "Ventilation": "Mesh panel"
     },
     "AgeGroup": "Youth / Adult",
     "Gender": "Unisex",
     "ProductType": "Goalkeeper Glove Bags",
-    "SourceURL": "https://www.amazon.com/dp/B0CYTHP5JD",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -858,10 +711,8 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B002CLM300?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
     "OriginalDescription": "A 15-foot, 11-rung agility ladder used by goalkeeper coaches and football academies to train fast feet, lateral shuffles, and set-position balance.",
-    "VerifiedSpecifications": {
+    "Specifications": {
       "Length": "15 ft (4.5 m)",
       "Rungs": "11 fixed flat rungs",
       "Includes": "Carry bag"
@@ -869,9 +720,7 @@
     "AgeGroup": "Youth / Adult",
     "Gender": "Unisex",
     "ProductType": "Agility Ladders",
-    "SourceURL": "https://www.amazon.com/dp/B002CLM300",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -885,21 +734,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0CTDMGQ5Y?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Reusch Attrakt Infinity Finger Support — verified Reusch gloves listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Reusch Attrakt Infinity Finger Support: Reusch gloves on Amazon.com.",
+    "Specifications": {
       "Brand": "Reusch",
       "Model": "Attrakt Infinity Finger Support",
-      "Category": "Goalkeeping · Gloves",
-      "ASIN": "B0CTDMGQ5Y"
+      "Category": "Goalkeeping · Gloves"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Gloves",
-    "SourceURL": "https://www.amazon.com/dp/B0CTDMGQ5Y",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -913,21 +757,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0C74PQFTN?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Uhlsport Aquagrip HN — verified Uhlsport gloves listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Uhlsport Aquagrip HN: Uhlsport gloves on Amazon.com.",
+    "Specifications": {
       "Brand": "Uhlsport",
       "Model": "Aquagrip HN",
-      "Category": "Goalkeeping · Gloves",
-      "ASIN": "B0C74PQFTN"
+      "Category": "Goalkeeping · Gloves"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Gloves",
-    "SourceURL": "https://www.amazon.com/dp/B0C74PQFTN",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -941,21 +780,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0CKWR1MRB?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Adidas Predator League Goalkeeper Gloves — verified Adidas gloves listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Adidas Predator League Goalkeeper Gloves: Adidas gloves on Amazon.com.",
+    "Specifications": {
       "Brand": "Adidas",
       "Model": "Predator League Goalkeeper Gloves",
-      "Category": "Goalkeeping · Gloves",
-      "ASIN": "B0CKWR1MRB"
+      "Category": "Goalkeeping · Gloves"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Gloves",
-    "SourceURL": "https://www.amazon.com/dp/B0CKWR1MRB",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -969,21 +803,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0D6Z7YS6R?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Adidas Predator Match Fingersave — verified Adidas gloves listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Adidas Predator Match Fingersave: Adidas gloves on Amazon.com.",
+    "Specifications": {
       "Brand": "Adidas",
       "Model": "Predator Match Fingersave",
-      "Category": "Goalkeeping · Gloves",
-      "ASIN": "B0D6Z7YS6R"
+      "Category": "Goalkeeping · Gloves"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Gloves",
-    "SourceURL": "https://www.amazon.com/dp/B0D6Z7YS6R",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -997,21 +826,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0FH5HCMHQ?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "T1TAN Legend Professional Goalkeeper Gloves — verified T1TAN gloves listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "T1TAN Legend Professional Goalkeeper Gloves: T1TAN gloves on Amazon.com.",
+    "Specifications": {
       "Brand": "T1TAN",
       "Model": "Legend Professional Goalkeeper Gloves",
-      "Category": "Goalkeeping · Gloves",
-      "ASIN": "B0FH5HCMHQ"
+      "Category": "Goalkeeping · Gloves"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Gloves",
-    "SourceURL": "https://www.amazon.com/dp/B0FH5HCMHQ",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1025,21 +849,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0CSBSNH8P?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "T1TAN Classic 1.0 Black-Out Finger Protection — verified T1TAN gloves listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "T1TAN Classic 1.0 Black-Out Finger Protection: T1TAN gloves on Amazon.com.",
+    "Specifications": {
       "Brand": "T1TAN",
       "Model": "Classic 1.0 Black-Out Finger Protection",
-      "Category": "Goalkeeping · Gloves",
-      "ASIN": "B0CSBSNH8P"
+      "Category": "Goalkeeping · Gloves"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Gloves",
-    "SourceURL": "https://www.amazon.com/dp/B0CSBSNH8P",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1053,21 +872,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0DBRGRZ3K?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "T1TAN Rebel 2.0 Finger Protection — verified T1TAN gloves listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "T1TAN Rebel 2.0 Finger Protection: T1TAN gloves on Amazon.com.",
+    "Specifications": {
       "Brand": "T1TAN",
       "Model": "Rebel 2.0 Finger Protection",
-      "Category": "Goalkeeping · Gloves",
-      "ASIN": "B0DBRGRZ3K"
+      "Category": "Goalkeeping · Gloves"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Gloves",
-    "SourceURL": "https://www.amazon.com/dp/B0DBRGRZ3K",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1081,21 +895,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B07CWC34Z3?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "GK Saver Professional 3D Blackout — verified GK Saver gloves listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "GK Saver Professional 3D Blackout: GK Saver gloves on Amazon.com.",
+    "Specifications": {
       "Brand": "GK Saver",
       "Model": "Professional 3D Blackout",
-      "Category": "Goalkeeping · Gloves",
-      "ASIN": "B07CWC34Z3"
+      "Category": "Goalkeeping · Gloves"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Gloves",
-    "SourceURL": "https://www.amazon.com/dp/B07CWC34Z3",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1109,21 +918,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0DYJD1J9C?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "WVVOU Performance Goalkeeper Gloves — verified WVVOU gloves listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "WVVOU Performance Goalkeeper Gloves: WVVOU gloves on Amazon.com.",
+    "Specifications": {
       "Brand": "WVVOU",
       "Model": "Performance Goalkeeper Gloves",
-      "Category": "Goalkeeping · Gloves",
-      "ASIN": "B0DYJD1J9C"
+      "Category": "Goalkeeping · Gloves"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Gloves",
-    "SourceURL": "https://www.amazon.com/dp/B0DYJD1J9C",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1137,21 +941,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0CQ3S5KSG?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Storelli Electric Goalkeeper Gloves — verified Storelli gloves listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Storelli Electric Goalkeeper Gloves: Storelli gloves on Amazon.com.",
+    "Specifications": {
       "Brand": "Storelli",
       "Model": "Electric Goalkeeper Gloves",
-      "Category": "Goalkeeping · Gloves",
-      "ASIN": "B0CQ3S5KSG"
+      "Category": "Goalkeeping · Gloves"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Gloves",
-    "SourceURL": "https://www.amazon.com/dp/B0CQ3S5KSG",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1165,21 +964,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B08CL67953?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Storelli Silencer Menace Goalkeeper Gloves — verified Storelli gloves listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Storelli Silencer Menace Goalkeeper Gloves: Storelli gloves on Amazon.com.",
+    "Specifications": {
       "Brand": "Storelli",
       "Model": "Silencer Menace Goalkeeper Gloves",
-      "Category": "Goalkeeping · Gloves",
-      "ASIN": "B08CL67953"
+      "Category": "Goalkeeping · Gloves"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Gloves",
-    "SourceURL": "https://www.amazon.com/dp/B08CL67953",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1193,21 +987,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0BXBJ1YV8?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Storelli Lightning Goalkeeper Gloves — verified Storelli gloves listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Storelli Lightning Goalkeeper Gloves: Storelli gloves on Amazon.com.",
+    "Specifications": {
       "Brand": "Storelli",
       "Model": "Lightning Goalkeeper Gloves",
-      "Category": "Goalkeeping · Gloves",
-      "ASIN": "B0BXBJ1YV8"
+      "Category": "Goalkeeping · Gloves"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Gloves",
-    "SourceURL": "https://www.amazon.com/dp/B0BXBJ1YV8",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1221,21 +1010,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B09KMC87YL?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Kelme Goalkeeper Pro Padded Jersey Set — verified Kelme matchwear listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Kelme Goalkeeper Pro Padded Jersey Set: Kelme matchwear on Amazon.com.",
+    "Specifications": {
       "Brand": "Kelme",
       "Model": "Goalkeeper Pro Padded Jersey Set",
-      "Category": "Goalkeeping · Matchwear",
-      "ASIN": "B09KMC87YL"
+      "Category": "Goalkeeping · Matchwear"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Matchwear",
-    "SourceURL": "https://www.amazon.com/dp/B09KMC87YL",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1249,21 +1033,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B01E87EK2E?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Kelme Padded Goalkeeper Jersey and Shorts — verified Kelme matchwear listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Kelme Padded Goalkeeper Jersey and Shorts: Kelme matchwear on Amazon.com.",
+    "Specifications": {
       "Brand": "Kelme",
       "Model": "Padded Goalkeeper Jersey and Shorts",
-      "Category": "Goalkeeping · Matchwear",
-      "ASIN": "B01E87EK2E"
+      "Category": "Goalkeeping · Matchwear"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Matchwear",
-    "SourceURL": "https://www.amazon.com/dp/B01E87EK2E",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1277,21 +1056,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B07MQ3DQBR?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Shinestone Goalkeeper Padded Compression Jersey — verified Shinestone protection listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Shinestone Goalkeeper Padded Compression Jersey: Shinestone protection on Amazon.com.",
+    "Specifications": {
       "Brand": "Shinestone",
       "Model": "Goalkeeper Padded Compression Jersey",
-      "Category": "Goalkeeping · Protection",
-      "ASIN": "B07MQ3DQBR"
+      "Category": "Goalkeeping · Protection"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Protection",
-    "SourceURL": "https://www.amazon.com/dp/B07MQ3DQBR",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1305,21 +1079,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B09X1G614Y?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Catch and Keep Protection Goalkeeper Jersey — verified Catch and Keep protection listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Catch and Keep Protection Goalkeeper Jersey: Catch and Keep protection on Amazon.com.",
+    "Specifications": {
       "Brand": "Catch and Keep",
       "Model": "Protection Goalkeeper Jersey",
-      "Category": "Goalkeeping · Protection",
-      "ASIN": "B09X1G614Y"
+      "Category": "Goalkeeping · Protection"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Protection",
-    "SourceURL": "https://www.amazon.com/dp/B09X1G614Y",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1333,21 +1102,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0D35H3Q9R?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "New Balance Tekela Magia Low Laced FG V4+ — verified New Balance football boots listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "New Balance Tekela Magia Low Laced FG V4+: New Balance football boots on Amazon.com.",
+    "Specifications": {
       "Brand": "New Balance",
       "Model": "Tekela Magia Low Laced FG V4+",
-      "Category": "Footwear · Football Boots",
-      "ASIN": "B0D35H3Q9R"
+      "Category": "Footwear · Football Boots"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Football Boots",
-    "SourceURL": "https://www.amazon.com/dp/B0D35H3Q9R",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1361,21 +1125,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0CGL1CNHD?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "New Balance Furon Dispatch FG V7+ — verified New Balance football boots listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "New Balance Furon Dispatch FG V7+: New Balance football boots on Amazon.com.",
+    "Specifications": {
       "Brand": "New Balance",
       "Model": "Furon Dispatch FG V7+",
-      "Category": "Footwear · Football Boots",
-      "ASIN": "B0CGL1CNHD"
+      "Category": "Footwear · Football Boots"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Football Boots",
-    "SourceURL": "https://www.amazon.com/dp/B0CGL1CNHD",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1389,21 +1148,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0F34KC2V6?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Adidas Predator Club Firm Multi Ground — verified Adidas football boots listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Adidas Predator Club Firm Multi Ground: Adidas football boots on Amazon.com.",
+    "Specifications": {
       "Brand": "Adidas",
       "Model": "Predator Club Firm Multi Ground",
-      "Category": "Footwear · Football Boots",
-      "ASIN": "B0F34KC2V6"
+      "Category": "Footwear · Football Boots"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Football Boots",
-    "SourceURL": "https://www.amazon.com/dp/B0F34KC2V6",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1417,21 +1171,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0FR6721BY?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Puma King Firm Artificial Ground — verified Puma football boots listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Puma King Firm Artificial Ground: Puma football boots on Amazon.com.",
+    "Specifications": {
       "Brand": "Puma",
       "Model": "King Firm Artificial Ground",
-      "Category": "Footwear · Football Boots",
-      "ASIN": "B0FR6721BY"
+      "Category": "Footwear · Football Boots"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Football Boots",
-    "SourceURL": "https://www.amazon.com/dp/B0FR6721BY",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1445,21 +1194,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0FCVHW32V?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Adidas Copa Pure 2 Elite KT SG — verified Adidas football boots listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Adidas Copa Pure 2 Elite KT SG: Adidas football boots on Amazon.com.",
+    "Specifications": {
       "Brand": "Adidas",
       "Model": "Copa Pure 2 Elite KT SG",
-      "Category": "Footwear · Football Boots",
-      "ASIN": "B0FCVHW32V"
+      "Category": "Footwear · Football Boots"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Football Boots",
-    "SourceURL": "https://www.amazon.com/dp/B0FCVHW32V",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1473,21 +1217,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0CM821489?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Adidas F50 League Firm Multi Ground — verified Adidas football boots listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Adidas F50 League Firm Multi Ground: Adidas football boots on Amazon.com.",
+    "Specifications": {
       "Brand": "Adidas",
       "Model": "F50 League Firm Multi Ground",
-      "Category": "Footwear · Football Boots",
-      "ASIN": "B0CM821489"
+      "Category": "Footwear · Football Boots"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Football Boots",
-    "SourceURL": "https://www.amazon.com/dp/B0CM821489",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1501,21 +1240,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0C34FG55Z?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "New Balance Tekela Magique FG V4+ — verified New Balance junior football boots listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "New Balance Tekela Magique FG V4+: New Balance junior football boots on Amazon.com.",
+    "Specifications": {
       "Brand": "New Balance",
       "Model": "Tekela Magique FG V4+",
-      "Category": "Footwear · Junior Football Boots",
-      "ASIN": "B0C34FG55Z"
+      "Category": "Footwear · Junior Football Boots"
     },
     "AgeGroup": "Junior",
     "Gender": "Unisex",
     "ProductType": "Junior Football Boots",
-    "SourceURL": "https://www.amazon.com/dp/B0C34FG55Z",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1529,21 +1263,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0CZ9LMR6J?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Puma Ultra 5 Pro FG AG — verified Puma football boots listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Puma Ultra 5 Pro FG AG: Puma football boots on Amazon.com.",
+    "Specifications": {
       "Brand": "Puma",
       "Model": "Ultra 5 Pro FG AG",
-      "Category": "Footwear · Football Boots",
-      "ASIN": "B0CZ9LMR6J"
+      "Category": "Footwear · Football Boots"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Football Boots",
-    "SourceURL": "https://www.amazon.com/dp/B0CZ9LMR6J",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1557,21 +1286,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0FR2GX1XS?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Puma Future 8 Match FG AG — verified Puma football boots listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Puma Future 8 Match FG AG: Puma football boots on Amazon.com.",
+    "Specifications": {
       "Brand": "Puma",
       "Model": "Future 8 Match FG AG",
-      "Category": "Footwear · Football Boots",
-      "ASIN": "B0FR2GX1XS"
+      "Category": "Footwear · Football Boots"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Football Boots",
-    "SourceURL": "https://www.amazon.com/dp/B0FR2GX1XS",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1585,21 +1309,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0C2K4Q9SX?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Adidas X Crazyfast Pro Firm Ground — verified Adidas football boots listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Adidas X Crazyfast Pro Firm Ground: Adidas football boots on Amazon.com.",
+    "Specifications": {
       "Brand": "Adidas",
       "Model": "X Crazyfast Pro Firm Ground",
-      "Category": "Footwear · Football Boots",
-      "ASIN": "B0C2K4Q9SX"
+      "Category": "Footwear · Football Boots"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Football Boots",
-    "SourceURL": "https://www.amazon.com/dp/B0C2K4Q9SX",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1613,21 +1332,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0CM83R1NF?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Adidas F50 Club Messi Turf — verified Adidas turf shoes listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Adidas F50 Club Messi Turf: Adidas turf shoes on Amazon.com.",
+    "Specifications": {
       "Brand": "Adidas",
       "Model": "F50 Club Messi Turf",
-      "Category": "Footwear · Turf Shoes",
-      "ASIN": "B0CM83R1NF"
+      "Category": "Footwear · Turf Shoes"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Turf Shoes",
-    "SourceURL": "https://www.amazon.com/dp/B0CM83R1NF",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1641,49 +1355,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0D2JL8HST?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Adidas Goletto IX Firm Multi Ground — verified Adidas junior football boots listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Adidas Goletto IX Firm Multi Ground: Adidas junior football boots on Amazon.com.",
+    "Specifications": {
       "Brand": "Adidas",
       "Model": "Goletto IX Firm Multi Ground",
-      "Category": "Footwear · Junior Football Boots",
-      "ASIN": "B0D2JL8HST"
+      "Category": "Footwear · Junior Football Boots"
     },
     "AgeGroup": "Junior",
     "Gender": "Unisex",
     "ProductType": "Junior Football Boots",
-    "SourceURL": "https://www.amazon.com/dp/B0D2JL8HST",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
-    "PublicationStatus": "published"
-  },
-  {
-    "InternalProductID": "adidas-copa-mundial",
-    "Category": "footwear",
-    "Subcategory": "football-boots",
-    "Brand": "Adidas",
-    "ProductName": "Adidas Copa Mundial",
-    "ModelNumber": "Copa Mundial",
-    "ASIN": "B000G4MKT4",
-    "ParentASIN": "",
-    "Marketplace": "Amazon.com",
-    "AffiliateURL": "https://www.amazon.com/dp/B000G4MKT4?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Adidas Copa Mundial — verified Adidas football boots listing on Amazon.com.",
-    "VerifiedSpecifications": {
-      "Brand": "Adidas",
-      "Model": "Copa Mundial",
-      "Category": "Footwear · Football Boots",
-      "ASIN": "B000G4MKT4"
-    },
-    "AgeGroup": "Adult",
-    "Gender": "Unisex",
-    "ProductType": "Football Boots",
-    "SourceURL": "https://www.amazon.com/dp/B000G4MKT4",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1697,21 +1378,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0CKM8M2WT?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Adidas Lite Racer Adapt 7.0 — verified Adidas lifestyle shoes listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Adidas Lite Racer Adapt 7.0: Adidas lifestyle shoes on Amazon.com.",
+    "Specifications": {
       "Brand": "Adidas",
       "Model": "Lite Racer Adapt 7.0",
-      "Category": "Footwear · Lifestyle Shoes",
-      "ASIN": "B0CKM8M2WT"
+      "Category": "Footwear · Lifestyle Shoes"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Lifestyle Shoes",
-    "SourceURL": "https://www.amazon.com/dp/B0CKM8M2WT",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1725,21 +1401,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0F3NPTNXT?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Adidas Entrada 26 Shorts — verified Adidas football shorts listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Adidas Entrada 26 Shorts: Adidas football shorts on Amazon.com.",
+    "Specifications": {
       "Brand": "Adidas",
       "Model": "Entrada 26 Shorts",
-      "Category": "Sportswear · Football Shorts",
-      "ASIN": "B0F3NPTNXT"
+      "Category": "Sportswear · Football Shorts"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Football Shorts",
-    "SourceURL": "https://www.amazon.com/dp/B0F3NPTNXT",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1753,21 +1424,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B09Y2VGF2K?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Adidas Train Essentials Pique 3-Stripes Shorts — verified Adidas training shorts listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Adidas Train Essentials Pique 3-Stripes Shorts: Adidas training shorts on Amazon.com.",
+    "Specifications": {
       "Brand": "Adidas",
       "Model": "Train Essentials Pique 3-Stripes Shorts",
-      "Category": "Sportswear · Training Shorts",
-      "ASIN": "B09Y2VGF2K"
+      "Category": "Sportswear · Training Shorts"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Training Shorts",
-    "SourceURL": "https://www.amazon.com/dp/B09Y2VGF2K",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1781,21 +1447,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B07K3H6MX8?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Under Armour Base 2.0 Crew Neck Shirt — verified Under Armour base layers listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Under Armour Base 2.0 Crew Neck Shirt: Under Armour base layers on Amazon.com.",
+    "Specifications": {
       "Brand": "Under Armour",
       "Model": "Base 2.0 Crew Neck Shirt",
-      "Category": "Sportswear · Base Layers",
-      "ASIN": "B07K3H6MX8"
+      "Category": "Sportswear · Base Layers"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Base Layers",
-    "SourceURL": "https://www.amazon.com/dp/B07K3H6MX8",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1809,21 +1470,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0785FR36Q?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Under Armour Tech 2.0 Long Sleeve Shirt — verified Under Armour training shirts listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Under Armour Tech 2.0 Long Sleeve Shirt: Under Armour training shirts on Amazon.com.",
+    "Specifications": {
       "Brand": "Under Armour",
       "Model": "Tech 2.0 Long Sleeve Shirt",
-      "Category": "Sportswear · Training Shirts",
-      "ASIN": "B0785FR36Q"
+      "Category": "Sportswear · Training Shirts"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Training Shirts",
-    "SourceURL": "https://www.amazon.com/dp/B0785FR36Q",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1837,21 +1493,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B08LNYYQSK?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Under Armour ColdGear Leggings — verified Under Armour compression clothing listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Under Armour ColdGear Leggings: Under Armour compression clothing on Amazon.com.",
+    "Specifications": {
       "Brand": "Under Armour",
       "Model": "ColdGear Leggings",
-      "Category": "Sportswear · Compression Clothing",
-      "ASIN": "B08LNYYQSK"
+      "Category": "Sportswear · Compression Clothing"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Compression Clothing",
-    "SourceURL": "https://www.amazon.com/dp/B08LNYYQSK",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1865,21 +1516,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B09JKZH8VQ?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Under Armour Armour Fleece Joggers — verified Under Armour joggers listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Under Armour Armour Fleece Joggers: Under Armour joggers on Amazon.com.",
+    "Specifications": {
       "Brand": "Under Armour",
       "Model": "Armour Fleece Joggers",
-      "Category": "Apparel · Joggers",
-      "ASIN": "B09JKZH8VQ"
+      "Category": "Apparel · Joggers"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Joggers",
-    "SourceURL": "https://www.amazon.com/dp/B09JKZH8VQ",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1893,21 +1539,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0DQFFFRQS?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Adidas All SZN Soft Lux Full-Zip Track Top — verified Adidas women's track tops listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Adidas All SZN Soft Lux Full-Zip Track Top: Adidas women's track tops on Amazon.com.",
+    "Specifications": {
       "Brand": "Adidas",
       "Model": "All SZN Soft Lux Full-Zip Track Top",
-      "Category": "Apparel · Women's Track Tops",
-      "ASIN": "B0DQFFFRQS"
+      "Category": "Apparel · Women's Track Tops"
     },
     "AgeGroup": "Adult",
     "Gender": "Women",
     "ProductType": "Women's Track Tops",
-    "SourceURL": "https://www.amazon.com/dp/B0DQFFFRQS",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1921,21 +1562,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0BHM92JN9?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Maestro Soccer Grip Socks — verified Maestro grip socks listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Maestro Soccer Grip Socks: Maestro grip socks on Amazon.com.",
+    "Specifications": {
       "Brand": "Maestro",
       "Model": "Soccer Grip Socks",
-      "Category": "Accessories · Grip Socks",
-      "ASIN": "B0BHM92JN9"
+      "Category": "Accessories · Grip Socks"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Grip Socks",
-    "SourceURL": "https://www.amazon.com/dp/B0BHM92JN9",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1949,21 +1585,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0B5HDKBVL?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Nike Mercurial Lite Shin Guards — verified Nike shin guards listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Nike Mercurial Lite Shin Guards: Nike shin guards on Amazon.com.",
+    "Specifications": {
       "Brand": "Nike",
       "Model": "Mercurial Lite Shin Guards",
-      "Category": "Accessories · Shin Guards",
-      "ASIN": "B0B5HDKBVL"
+      "Category": "Accessories · Shin Guards"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Shin Guards",
-    "SourceURL": "https://www.amazon.com/dp/B0B5HDKBVL",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -1977,21 +1608,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B08D2P8877?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "G-Form Pro S Blade Soccer Shin Guards — verified G-Form shin guards listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "G-Form Pro S Blade Soccer Shin Guards: G-Form shin guards on Amazon.com.",
+    "Specifications": {
       "Brand": "G-Form",
       "Model": "Pro S Blade Soccer Shin Guards",
-      "Category": "Accessories · Shin Guards",
-      "ASIN": "B08D2P8877"
+      "Category": "Accessories · Shin Guards"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Shin Guards",
-    "SourceURL": "https://www.amazon.com/dp/B08D2P8877",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -2005,21 +1631,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B093LQPSV9?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Under Armour Undeniable Sackpack — verified Under Armour sports bags listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Under Armour Undeniable Sackpack: Under Armour sports bags on Amazon.com.",
+    "Specifications": {
       "Brand": "Under Armour",
       "Model": "Undeniable Sackpack",
-      "Category": "Accessories · Sports Bags",
-      "ASIN": "B093LQPSV9"
+      "Category": "Accessories · Sports Bags"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Sports Bags",
-    "SourceURL": "https://www.amazon.com/dp/B093LQPSV9",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -2033,21 +1654,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0C131VR9M?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Under Armour Blitzing Cap — verified Under Armour caps listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Under Armour Blitzing Cap: Under Armour caps on Amazon.com.",
+    "Specifications": {
       "Brand": "Under Armour",
       "Model": "Blitzing Cap",
-      "Category": "Accessories · Caps",
-      "ASIN": "B0C131VR9M"
+      "Category": "Accessories · Caps"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Caps",
-    "SourceURL": "https://www.amazon.com/dp/B0C131VR9M",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -2061,21 +1677,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B089KHHRRR?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Under Armour Launch Run Visor — verified Under Armour visors listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Under Armour Launch Run Visor: Under Armour visors on Amazon.com.",
+    "Specifications": {
       "Brand": "Under Armour",
       "Model": "Launch Run Visor",
-      "Category": "Accessories · Visors",
-      "ASIN": "B089KHHRRR"
+      "Category": "Accessories · Visors"
     },
     "AgeGroup": "Adult",
     "Gender": "Unisex",
     "ProductType": "Visors",
-    "SourceURL": "https://www.amazon.com/dp/B089KHHRRR",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   },
   {
@@ -2089,21 +1700,16 @@
     "ParentASIN": "",
     "Marketplace": "Amazon.com",
     "AffiliateURL": "https://www.amazon.com/dp/B0F3L5W7HB?tag=xelarindo-20",
-    "AuthorizedImageURL": "",
-    "ImageRightsSource": "Requires Amazon Creators API or manufacturer authorization",
-    "OriginalDescription": "Adidas Women's Cushioned 3-Stripe Socks — verified Adidas sports socks listing on Amazon.com.",
-    "VerifiedSpecifications": {
+    "OriginalDescription": "Adidas Women's Cushioned 3-Stripe Socks: Adidas sports socks on Amazon.com.",
+    "Specifications": {
       "Brand": "Adidas",
       "Model": "Women's Cushioned 3-Stripe Socks",
-      "Category": "Accessories · Sports Socks",
-      "ASIN": "B0F3L5W7HB"
+      "Category": "Accessories · Sports Socks"
     },
     "AgeGroup": "Adult",
     "Gender": "Women",
     "ProductType": "Sports Socks",
-    "SourceURL": "https://www.amazon.com/dp/B0F3L5W7HB",
-    "DateVerified": "2026-11-27",
-    "VerificationStatus": "verified_asin",
+    "LinkStatus": "linked",
     "PublicationStatus": "published"
   }
 ]
