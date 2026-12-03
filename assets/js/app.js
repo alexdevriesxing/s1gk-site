@@ -8,6 +8,26 @@
   var originals = [];
 
   function $(q, ctx) { return (ctx || document).querySelector(q); }
+  function aff() { return window.S1GK_AFFILIATE || null; }
+
+  /* Amazon anchor from the shared builder, or '' when the card has no valid identifier. */
+  function amazonLink(p, className, extra, id) {
+    var A = aff();
+    if (!A) return '';
+    var data = { productId: p.id, brand: p.brand, category: p.primaryCategory };
+    Object.keys(extra || {}).forEach(function (k) { data[k] = extra[k]; });
+    return A.linkHtml(p.asin, { className: className, id: id, data: data });
+  }
+
+  function identifierNote(p) {
+    var A = aff();
+    return A && A.isValidAsin(p.asin) ? 'Amazon ASIN ' + p.asin : (A ? A.NO_LINK_NOTE : '');
+  }
+
+  function setDisclosure(hasLinks) {
+    var A = aff();
+    return hasLinks && A ? A.disclosureHtml() : '';
+  }
   function $$(q, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(q)); }
 
   function toast(msg) {
@@ -109,17 +129,15 @@
   function wireUtilitySelectors() {
     var mpSelect = $('#marketplaceSelect');
     if (mpSelect && window.S1GK_AFFILIATE) {
-      var mps = window.S1GK_AFFILIATE.MARKETPLACES;
-      mpSelect.innerHTML = Object.keys(mps).map(function (code) {
-        var m = mps[code];
-        return '<option value="' + code + '">' + m.code + ' · ' + m.name + ' (Global Earning)</option>';
+      mpSelect.innerHTML = window.S1GK_AFFILIATE.ACTIVE_MARKETPLACES.map(function (m) {
+        return '<option value="' + m.code + '">' + m.name + '</option>';
       }).join('');
       mpSelect.value = window.S1GK_AFFILIATE.getSelectedMarketplaceCode();
       mpSelect.addEventListener('change', function () {
         window.S1GK_AFFILIATE.setSelectedMarketplaceCode(mpSelect.value);
         window.S1GK_AFFILIATE.hydrateAffiliateLinks();
         var active = window.S1GK_AFFILIATE.getActiveMarketplace();
-        toast('Region set to ' + active.name + ' · Global Earning active via Amazon.com');
+        toast('Region saved: ' + active.name + '. Product links open Amazon.com.');
       });
     }
   }
@@ -136,7 +154,7 @@
       var productHits = catalog.filter(function (p) {
         return (p.name + ' ' + p.brand + ' ' + p.productType + ' ' + p.editorialDescription + ' ' + (p.asin || '')).toLowerCase().indexOf(q) !== -1;
       }).slice(0, 6).map(function (p) {
-        return '<a class="card" style="display:block;" href="/products/' + p.slug + '/"><strong>' + p.name + '</strong><br><span style="color:var(--muted);font-size:0.84rem;">' + p.brand + ' · ' + p.productType + ' · ASIN ' + p.asin + '</span></a>';
+        return '<a class="card" style="display:block;" href="/products/' + p.slug + '/"><strong>' + p.name + '</strong><br><span style="color:var(--muted);font-size:0.84rem;">' + p.brand + ' · ' + p.productType + (p.asin ? ' · ASIN ' + p.asin : '') + '</span></a>';
       });
 
       var guideHits = guides.filter(function (g) {
@@ -252,17 +270,14 @@
   }
 
   function renderCatalogCard(p) {
-    var url = window.S1GK_AFFILIATE ? window.S1GK_AFFILIATE.buildAmazonProductUrl(p.asin) : p.affiliateUrl;
     var specs = [p.ageGroup, p.skillLevel, p.gloveCut || p.soleType || p.productType].filter(Boolean).slice(0, 3);
     return (
       '<article class="product-card">' +
         '<div class="product-visual">' +
-          (p.authorizedImageUrl
-            ? '<img src="' + p.authorizedImageUrl + '" alt="' + p.name + '" loading="lazy">'
-            : '<div class="product-placeholder-spec">' +
-                '<span class="product-brand-pill">' + p.brand + '</span>' +
-                '<div><strong>' + p.model + '</strong><div class="product-asin-note">ASIN: ' + p.asin + ' · Amazon.com</div></div>' +
-              '</div>') +
+          '<div class="product-placeholder-spec">' +
+            '<span class="product-brand-pill">' + p.brand + '</span>' +
+            '<div><strong>' + p.model + '</strong><div class="product-asin-note">' + identifierNote(p) + '</div></div>' +
+          '</div>' +
         '</div>' +
         '<div class="product-body">' +
           '<h3><a href="/products/' + p.slug + '/">' + p.name + '</a></h3>' +
@@ -271,11 +286,10 @@
         '</div>' +
         '<div class="product-foot">' +
           '<div class="product-cta-row">' +
-            '<a class="btn btn-primary btn-sm" href="' + url + '" data-asin="' + p.asin + '" data-product-id="' + p.id + '" data-brand="' + p.brand + '" data-category="' + p.primaryCategory + '" rel="sponsored noopener noreferrer" target="_blank">Check Price on Amazon</a>' +
+            amazonLink(p, 'btn btn-primary btn-sm') +
             '<button class="btn btn-secondary btn-sm" type="button" data-save-kit="' + p.id + '">Save</button>' +
             '<button class="btn btn-ghost btn-sm" type="button" data-compare-kit="' + p.id + '" title="Compare">⇄</button>' +
           '</div>' +
-          '<span class="affiliate-micro">Sold by Amazon · As an Amazon Associate I earn from qualifying purchases.</span>' +
         '</div>' +
       '</article>'
     );
@@ -310,8 +324,10 @@
       else if (sortVal === 'name') list.sort(function (a, b) { return a.name.localeCompare(b.name); });
       else list.sort(function (a, b) { return (b.featured ? 1 : 0) - (a.featured ? 1 : 0); });
 
-      if (countEl) countEl.textContent = list.length + ' verified products';
-      grid.innerHTML = list.length ? list.map(renderCatalogCard).join('') : '<div class="card"><p>No products match the selected filters.</p></div>';
+      if (countEl) countEl.textContent = list.length + ' products';
+      grid.innerHTML = list.length
+        ? list.map(renderCatalogCard).join('') + setDisclosure(list.some(function (p) { return aff() && aff().isValidAsin(p.asin); }))
+        : '<div class="card"><p>No products match the selected filters.</p></div>';
       if (window.S1GK_AFFILIATE) window.S1GK_AFFILIATE.hydrateAffiliateLinks(grid);
     }
 
@@ -332,22 +348,25 @@
         if (!saved.length) {
           container.innerHTML = '<div class="card"><h3>Your My Kit list is empty</h3><p style="color:var(--muted);">Save goalkeeper gloves, boots, sportswear, or training equipment from the catalogue or load a preset kit below.</p><a class="btn btn-primary" href="/gloves/">Browse Goalkeeper Gloves</a></div>';
         } else {
+          var savedLinks = 0;
           container.innerHTML = '<div class="grid-3">' + saved.map(function (item) {
             var p = catalog.find(function (x) { return x.id === item.id; });
             if (!p) return '';
-            var url = window.S1GK_AFFILIATE ? window.S1GK_AFFILIATE.buildAmazonProductUrl(p.asin) : p.affiliateUrl;
+            var link = amazonLink(p, 'btn btn-primary btn-sm');
+            if (link) savedLinks += 1;
             return (
               '<article class="card">' +
                 '<span class="kicker">' + p.brand + '</span>' +
                 '<h3><a href="/products/' + p.slug + '/">' + p.name + '</a></h3>' +
-                '<p style="color:var(--muted);font-size:0.86rem;">' + p.productType + ' · ASIN: ' + p.asin + '</p>' +
+                '<p style="color:var(--muted);font-size:0.86rem;">' + p.productType + ' · ' + identifierNote(p) + '</p>' +
                 '<div class="product-cta-row" style="margin-top:1rem;">' +
-                  '<a class="btn btn-primary btn-sm" href="' + url + '" data-asin="' + p.asin + '" rel="sponsored noopener noreferrer" target="_blank">View on Amazon</a>' +
+                  link +
                   '<button class="btn btn-ghost btn-sm" type="button" data-remove-kit="' + p.id + '">Remove</button>' +
                 '</div>' +
               '</article>'
             );
           }).join('') + '</div>';
+          container.innerHTML += setDisclosure(savedLinks > 0);
         }
       }
 
@@ -367,10 +386,10 @@
             '<tr><td>Cut / Sole</td>' + cmpProds.map(function (p) { return '<td>' + (p.gloveCut || p.soleType || '—') + '</td>'; }).join('') + '</tr>' +
             '<tr><td>Surface</td>' + cmpProds.map(function (p) { return '<td>' + ((p.playingSurface || []).join(', ') || '—') + '</td>'; }).join('') + '</tr>' +
             '<tr><td>Amazon Link</td>' + cmpProds.map(function (p) {
-              var u = window.S1GK_AFFILIATE ? window.S1GK_AFFILIATE.buildAmazonProductUrl(p.asin) : p.affiliateUrl;
-              return '<td><a class="btn btn-primary btn-sm" href="' + u + '" data-asin="' + p.asin + '" rel="sponsored noopener noreferrer" target="_blank">View on Amazon</a></td>';
+              return '<td>' + (amazonLink(p, 'btn btn-primary btn-sm') || identifierNote(p)) + '</td>';
             }).join('') + '</tr>' +
-            '</tbody></table></div>';
+            '</tbody></table></div>' +
+            setDisclosure(cmpProds.some(function (p) { return aff() && aff().isValidAsin(p.asin); }));
         }
       }
     }
@@ -418,22 +437,22 @@
       var actionsEl = $('#gearPickActions');
       var disclosureEl = $('#gearPickDisclosure');
 
-      if (data.pickType === 'amazon_affiliate' && data.product) {
+      var pickLink = data.pickType === 'amazon_affiliate' && data.product
+        ? amazonLink(data.product, 'btn btn-primary', { gearPick: 'true' }, 'gearPickCta')
+        : '';
+      if (pickLink) {
         var p = data.product;
-        var url = window.S1GK_AFFILIATE ? window.S1GK_AFFILIATE.buildAmazonProductUrl(p.asin) : data.affiliateUrl;
         if (visualEl) {
           visualEl.innerHTML =
             '<div class="gear-pick-badge-row">' +
               '<span class="gear-pick-live-pill">OWN THE BOX · GEAR PICK OF THE DAY</span>' +
               '<span class="spec-tag">' + (data.slotWeight || p.productType) + '</span>' +
             '</div>' +
-            (p.authorizedImageUrl
-              ? '<img src="' + p.authorizedImageUrl + '" alt="' + p.name + '" loading="eager">'
-              : '<div style="padding:1.25rem 0;">' +
-                  '<span class="product-brand-pill">' + p.brand + '</span>' +
-                  '<h3 style="margin:0.75rem 0 0.25rem;font-size:1.35rem;">' + p.model + '</h3>' +
-                  '<p class="product-asin-note" style="margin:0;">Verified ASIN: ' + p.asin + ' · Authorized photo pending Creators API</p>' +
-                '</div>') +
+            '<div style="padding:1.25rem 0;">' +
+              '<span class="product-brand-pill">' + p.brand + '</span>' +
+              '<h3 style="margin:0.75rem 0 0.25rem;font-size:1.35rem;">' + p.model + '</h3>' +
+              '<p class="product-asin-note" style="margin:0;">' + identifierNote(p) + '</p>' +
+            '</div>' +
             '<div class="product-asin-note">' + data.date + ' (' + (data.timezone || 'Europe/Amsterdam') + ') · Day ' + (data.dayIndex || 1) + ' of 30</div>';
         }
         if (kickerEl) kickerEl.textContent = p.brand + ' · ' + p.productType;
@@ -445,11 +464,11 @@
         }
         if (actionsEl) {
           actionsEl.innerHTML =
-            '<a class="btn btn-primary" id="gearPickCta" href="' + url + '" data-asin="' + p.asin + '" data-product-id="' + p.id + '" data-brand="' + p.brand + '" data-category="' + p.primaryCategory + '" data-gear-pick="true" rel="sponsored noopener noreferrer" target="_blank">CHECK PRICE ON AMAZON</a>' +
+            pickLink +
             '<a class="btn btn-secondary" href="/products/' + p.slug + '/">Full Specs &amp; Sizing</a>' +
             '<button class="btn btn-ghost" type="button" data-save-kit="' + p.id + '">Save to My Kit</button>';
         }
-        if (disclosureEl) disclosureEl.textContent = 'Sold by Amazon · ' + (data.disclosure || 'As an Amazon Associate I earn from qualifying purchases.');
+        if (disclosureEl) disclosureEl.textContent = aff().DISCLOSURE;
         if (window.S1GK_CONSENT) {
           window.S1GK_CONSENT.track('gear_pick_impression', { productId: p.id, brand: p.brand, asin: p.asin, category: p.primaryCategory, metadata: { date: data.date, dayIndex: data.dayIndex } });
         }

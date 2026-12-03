@@ -1,6 +1,6 @@
 /* S1GK Interactive Glove Finder & Football Boot Finder
  * Matches verified catalogue products based on genuine attributes:
- * - Glove Finder: age group, size, experience, frequency, surface, weather, cut, finger protection, grip vs durability
+ * - Glove Finder: age group, surface, weather, cut, finger protection, grip vs durability
  * - Boot Finder: playing surface, position, foot width, age group, preferred brand, soleplate safety notes
  */
 (function (global) {
@@ -50,11 +50,6 @@
       score += 18;
       reasons.push('Match-grade catching tackiness');
     }
-    if (prefs.size && p.sizes && p.sizes.indexOf(prefs.size) !== -1) {
-      score += 10;
-      reasons.push('Available in size ' + prefs.size);
-    }
-
     return { product: p, score: score, reasons: reasons };
   }
 
@@ -111,12 +106,15 @@
   function renderRecommendations(container, results, eventName) {
     if (!container) return;
     if (!results.length) {
-      container.innerHTML = '<div class="card"><p>No exact matches found in the verified catalogue. Try broadening your surface or cut filter.</p></div>';
+      container.innerHTML = '<div class="card"><p>No exact matches found in the catalogue. Try broadening your surface or cut filter.</p></div>';
       return;
     }
+    var A = global.S1GK_AFFILIATE;
+    var linkCount = 0;
     container.innerHTML = '<div class="grid-3">' + results.map(function (r) {
       var p = r.product;
-      var url = global.S1GK_AFFILIATE ? global.S1GK_AFFILIATE.buildAmazonProductUrl(p.asin) : p.affiliateUrl;
+      var link = A ? A.linkHtml(p.asin, { className: 'btn btn-primary btn-sm', data: { productId: p.id, brand: p.brand, category: p.primaryCategory } }) : '';
+      if (link) linkCount += 1;
       return (
         '<article class="product-card">' +
           '<div class="product-visual">' +
@@ -124,7 +122,7 @@
               '<span class="product-brand-pill">' + p.brand + '</span>' +
               '<div>' +
                 '<strong>' + p.model + '</strong>' +
-                '<div class="product-asin-note">Verified ASIN: ' + p.asin + '</div>' +
+                '<div class="product-asin-note">' + (link ? 'Amazon ASIN ' + p.asin : (A ? A.NO_LINK_NOTE : '')) + '</div>' +
               '</div>' +
             '</div>' +
           '</div>' +
@@ -134,14 +132,13 @@
           '</div>' +
           '<div class="product-foot">' +
             '<div class="product-cta-row">' +
-              '<a class="btn btn-primary btn-sm" href="' + url + '" data-asin="' + p.asin + '" data-product-id="' + p.id + '" data-brand="' + p.brand + '" rel="sponsored noopener noreferrer" target="_blank">View on Amazon</a>' +
+              link +
               '<button class="btn btn-secondary btn-sm" type="button" data-save-kit="' + p.id + '">Save</button>' +
             '</div>' +
-            '<span class="affiliate-micro">Sold by Amazon · As an Amazon Associate I earn from qualifying purchases.</span>' +
           '</div>' +
         '</article>'
       );
-    }).join('') + '</div>';
+    }).join('') + (linkCount && A ? A.disclosureHtml() : '') + '</div>';
 
     if (global.S1GK_CONSENT) {
       global.S1GK_CONSENT.track(eventName, { count: results.length });
@@ -156,7 +153,6 @@
         var fd = new FormData(gloveForm);
         var prefs = {
           age: fd.get('age') || 'adult',
-          size: fd.get('size') || '',
           surface: fd.get('surface') || 'grass',
           weather: fd.get('weather') || 'all',
           cut: fd.get('cut') || 'any',
