@@ -1,5 +1,7 @@
 # S1GK Transformation Implementation Plan
 
+> Historical plan (27 November 2026). Current state: links use `rel="sponsored nofollow noopener"`, every link opens amazon.com, and the ten active marketplaces are amazon.com, .ca, .co.uk, .de, .fr, .it, .es, .nl, .pl and .se.
+
 ## Architecture Overview
 S1GK (`www.s1gk.com`) will be transformed into a hybrid **affiliate-first international goalkeeper & football performance platform** with a clean **future D2C architecture** for S1GK Originals.
 
@@ -16,7 +18,7 @@ S1GK (`www.s1gk.com`) will be transformed into a hybrid **affiliate-first intern
 ## Phased Execution
 1. **Design System & Navigation**: Athletic dark charcoal (`#0c0e11`), crisp white (`#ffffff`), surface slate (`#14171c`), and S1GK kinetic lime/volt accent (`#a3e635` / `#84cc16`) with restrained athletic typography (`Space Grotesk` / `Inter` / system-ui fallback), zero neon scanlines/noise/preloader. Full desktop mega-menu & mobile drawer across Goalkeeping, Football, Sportswear, Footwear, Apparel, Accessories, and Additional Navigation, plus independent Language & Marketplace selectors.
 2. **Amazon Associates & Marketplace Architecture**: Centralized `assets/js/affiliate.js` enforcing `xelarindo-20` on `amazon.com/dp/ASIN?tag=xelarindo-20`, ASIN format validation (`^[A-Z0-9]{10}$`), domain allowlist, `rel="sponsored noopener noreferrer"`, and scalable international marketplace config (`US` active; `NL`, `DE`, `UK`, `FR`, `IT`, `ES`, `BE`, `SE`, `PL`, `CA`, `AU`, `JP` prepared).
-3. **Verified Product Catalogue & Real Imagery**: Honest, verified Amazon ASIN catalogue across Goalkeeper Gloves, Goalkeeper Clothing & Protection, Football Boots, Performance Sportswear, Lifestyle Apparel, Running/Training/Indoor Footwear, Accessories & Equipment, and Junior Equipment — strictly zero invented ASINs, zero fake prices, zero fake reviews, and zero procedural placeholder product images. Document exact verified counts and any outstanding Amazon Creators API / image licensing gaps in `PRODUCT_CATALOGUE_REPORT.md`.
+3. **Product Catalogue & Real Imagery**: Honest Amazon ASIN catalogue across Goalkeeper Gloves, Goalkeeper Clothing & Protection, Football Boots, Performance Sportswear, Lifestyle Apparel, Running/Training/Indoor Footwear, Accessories & Equipment, and Junior Equipment — strictly zero invented ASINs, zero fake prices, zero fake reviews, and zero procedural placeholder product images. Document exact verified counts and any outstanding Amazon Creators API / image licensing gaps in `PRODUCT_CATALOGUE_REPORT.md`.
 4. **Flagship Homepage, PLP, PDP, Finders, My Kit & Brands**:
    - Complete flagship homepage with all requested sections.
    - Fast, filterable & sortable Product Listing Pages (PLPs) for every category and sub-category.
