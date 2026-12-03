@@ -1,21 +1,16 @@
-/* S1GK Amazon Creators API Acquisition & Sync Pipeline
+/* S1GK Amazon Creators API Acquisition & Sync Pipeline (dormant)
  * Official Docs: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/introduction
  *
- * Reads credentials exclusively from environment variables:
- *   AMAZON_CREATORS_ACCESS_KEY
- *   AMAZON_CREATORS_SECRET_KEY
- *   AMAZON_PARTNER_TAG (defaults to xelarindo-20)
- *   AMAZON_MARKETPLACE (defaults to www.amazon.com)
- *
- * When credentials are absent, exits cleanly with instructions and zero fabricated data.
+ * AMAZON_API_AUTHORIZED stays false until an authorized API response has been confirmed. While it is false the
+ * script returns before reading any credential, cache or file and makes no network request.
+ * The partner tag and storefront are never configurable: links come from assets/js/affiliate.js.
+ * Credentials (when authorized): AMAZON_CREATORS_ACCESS_KEY, AMAZON_CREATORS_SECRET_KEY.
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { affiliate } from './lib/linked-catalogue.mjs';
 
-const ACCESS_KEY = process.env.AMAZON_CREATORS_ACCESS_KEY;
-const SECRET_KEY = process.env.AMAZON_CREATORS_SECRET_KEY;
-const PARTNER_TAG = process.env.AMAZON_PARTNER_TAG || 'xelarindo-20';
-const MARKETPLACE = process.env.AMAZON_MARKETPLACE || 'www.amazon.com';
+const AMAZON_API_AUTHORIZED = false;
 
 const SEARCH_TARGETS = {
   'goalkeeper-gloves': [
@@ -56,7 +51,18 @@ const SEARCH_TARGETS = {
   ]
 };
 
-async function main() {
+function main() {
+  if (!AMAZON_API_AUTHORIZED) {
+    console.log(JSON.stringify({
+      ok: false,
+      reason: 'AmazonApiNotAuthorized',
+      message: 'AMAZON_API_AUTHORIZED is false: no credential was read and no request was made. Static catalogue links are unaffected.'
+    }, null, 2));
+    return;
+  }
+
+  const ACCESS_KEY = process.env.AMAZON_CREATORS_ACCESS_KEY;
+  const SECRET_KEY = process.env.AMAZON_CREATORS_SECRET_KEY;
   const queuePath = path.join(process.cwd(), 'data/products/candidate-queue.json');
   const queue = fs.existsSync(queuePath) ? JSON.parse(fs.readFileSync(queuePath, 'utf8')) : [];
   const pendingCount = queue.filter(q => q.status === 'pending_creators_api').length;
@@ -65,23 +71,18 @@ async function main() {
     console.log(JSON.stringify({
       ok: false,
       reason: 'missing_creators_api_credentials',
-      requiredEnv: ['AMAZON_CREATORS_ACCESS_KEY', 'AMAZON_CREATORS_SECRET_KEY', 'AMAZON_PARTNER_TAG'],
-      partnerTag: PARTNER_TAG,
-      marketplace: MARKETPLACE,
+      requiredEnv: ['AMAZON_CREATORS_ACCESS_KEY', 'AMAZON_CREATORS_SECRET_KEY'],
+      partnerTag: affiliate.TRACKING_ID,
+      marketplace: affiliate.CANONICAL_HOST,
       configuredTargets: Object.values(SEARCH_TARGETS).reduce((a, b) => a + b.length, 0),
-      pendingCandidateQueue: pendingCount,
-      staticLinksPreserved: true,
-      message: 'Set AMAZON_CREATORS_ACCESS_KEY and AMAZON_CREATORS_SECRET_KEY in server/CI environment to resolve pending candidates and sync authorized images/pricing. Existing verified static links remain 100% functional.'
+      pendingCandidateQueue: pendingCount
     }, null, 2));
-    process.exit(0);
+    return;
   }
 
-  // Note: When Creators API credentials are provided, sign requests per
-  // https://affiliate-program.amazon.com/creatorsapi/docs/en-us/introduction
-  // iterate over pending items in data/products/candidate-queue.json,
-  // verify exact brand/model/variant, and write verified items into data/catalog.json
-  // before running `node scripts/export-catalogue-files.mjs && node scripts/build-site.mjs`.
-  console.log('Creators API credentials detected for partner tag:', PARTNER_TAG, '| Pending queue:', pendingCount);
+  // Not implemented: a sync must record evidence for each identifier in scripts/affiliate/amazon-identity-review.json
+  // before a card is linked, and may never write prices, ratings, stock or Amazon-hosted images into published files.
+  console.log('Creators API credentials present; no sync is implemented. Pending queue:', pendingCount);
 }
 
 main();

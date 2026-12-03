@@ -1,12 +1,13 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { affiliate } from './lib/linked-catalogue.mjs';
 
 const ROOT = process.cwd();
 const htmlFiles = [];
 
 function walk(dir) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-    if (entry.name.startsWith('.') || entry.name === 'node_modules') continue;
+    if (entry.name.startsWith('.') || entry.name === 'node_modules' || (dir === ROOT && ['docs', 'tests', 'scripts'].includes(entry.name))) continue;
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) walk(full);
     else if (entry.name.endsWith('.html')) htmlFiles.push(full);
@@ -27,12 +28,13 @@ for (const file of htmlFiles) {
   if (!/<link rel="canonical" href="https:\/\/www\.s1gk\.com\//.test(html)) issues.push(`${rel}: missing canonical`);
   if (!/<h1[\s>]/.test(html)) issues.push(`${rel}: missing <h1>`);
 
-  // Check affiliate links for xelarindo-20 and rel="sponsored"
-  const amazonLinks = html.match(/<a[^>]+href="https:\/\/www\.amazon\.com\/dp\/[^"]+"[^>]*>/g) || [];
+  // Amazon links must be the shared builder's exact link with the fixed rel
+  const amazonLinks = html.match(/<a[^>]+href="https?:\/\/(?:www\.)?amazon\.[^"]+"[^>]*>/g) || [];
   for (const tag of amazonLinks) {
     affiliateLinksChecked++;
-    if (!tag.includes('tag=xelarindo-20')) issues.push(`${rel}: Amazon link missing tag=xelarindo-20`);
-    if (!tag.includes('sponsored')) issues.push(`${rel}: Amazon link missing rel=sponsored`);
+    const asin = (tag.match(/data-asin="([^"]*)"/) || [])[1];
+    if ((tag.match(/href="([^"]*)"/) || [])[1] !== affiliate.buildAmazonProductUrl(asin)) issues.push(`${rel}: Amazon link is not the builder link`);
+    if (!tag.includes(`rel="${affiliate.REL}"`)) issues.push(`${rel}: Amazon link rel is not "${affiliate.REL}"`);
   }
 
   // Check internal hrefs resolve
