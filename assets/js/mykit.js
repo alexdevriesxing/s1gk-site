@@ -1,5 +1,5 @@
 /* S1GK My Kit & Product Comparison Engine
- * Replaces the premature shopping cart with a genuine affiliate kit planner:
+ * Replaces the premature shopping cart with an affiliate kit planner:
  * - Save favorite products & assign to kits (Goalkeeper, Football Training, Matchday, Gym)
  * - Side-by-side comparison for gloves, boots, and gear
  * - Preserves direct Amazon affiliate links (xelarindo-20) per product

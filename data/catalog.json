@@ -904,7 +904,7 @@
       "football-boots-for-goalkeepers",
       "football-boots-for-wide-feet"
     ],
-    "commerceType": "amazon_affiliate",
+    "commerceType": "editorial",
     "futureSku": null,
     "publicationStatus": "published"
   },
@@ -3215,7 +3215,7 @@
     "ageGroup": "Adult",
     "skillLevel": "Match / Elite",
     "sport": "Football",
-    "materials": "Manufacturer specification (see Amazon listing)",
+    "materials": "Manufacturer specification",
     "technology": "Copa Mundial",
     "gloveCut": null,
     "fingerProtection": null,
@@ -3240,7 +3240,7 @@
     "relatedGuides": [
       "choosing-football-boots-by-playing-surface"
     ],
-    "commerceType": "amazon_affiliate",
+    "commerceType": "editorial",
     "futureSku": null,
     "publicationStatus": "published"
   },

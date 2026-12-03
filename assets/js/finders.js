@@ -1,5 +1,5 @@
 /* S1GK Interactive Glove Finder & Football Boot Finder
- * Matches verified catalogue products based on genuine attributes:
+ * Matches catalogue products on their recorded attributes:
  * - Glove Finder: age group, surface, weather, cut, finger protection, grip vs durability
  * - Boot Finder: playing surface, position, foot width, age group, preferred brand, soleplate safety notes
  */
@@ -111,7 +111,7 @@
     }
     var A = global.S1GK_AFFILIATE;
     var linkCount = 0;
-    container.innerHTML = '<div class="grid-3">' + results.map(function (r) {
+    var cards = results.map(function (r) {
       var p = r.product;
       var link = A ? A.linkHtml(p.asin, { className: 'btn btn-primary btn-sm', data: { productId: p.id, brand: p.brand, category: p.primaryCategory } }) : '';
       if (link) linkCount += 1;
@@ -138,7 +138,8 @@
           '</div>' +
         '</article>'
       );
-    }).join('') + (linkCount && A ? A.disclosureHtml() : '') + '</div>';
+    }).join('');
+    container.innerHTML = '<div class="grid-3">' + (linkCount && A ? A.disclosureHtml() : '') + cards + '</div>';
 
     if (global.S1GK_CONSENT) {
       global.S1GK_CONSENT.track(eventName, { count: results.length });

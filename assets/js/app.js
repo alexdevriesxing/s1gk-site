@@ -326,7 +326,7 @@
 
       if (countEl) countEl.textContent = list.length + ' products';
       grid.innerHTML = list.length
-        ? list.map(renderCatalogCard).join('') + setDisclosure(list.some(function (p) { return aff() && aff().isValidAsin(p.asin); }))
+        ? setDisclosure(list.some(function (p) { return aff() && aff().isValidAsin(p.asin); })) + list.map(renderCatalogCard).join('')
         : '<div class="card"><p>No products match the selected filters.</p></div>';
       if (window.S1GK_AFFILIATE) window.S1GK_AFFILIATE.hydrateAffiliateLinks(grid);
     }
@@ -349,7 +349,7 @@
           container.innerHTML = '<div class="card"><h3>Your My Kit list is empty</h3><p style="color:var(--muted);">Save goalkeeper gloves, boots, sportswear, or training equipment from the catalogue or load a preset kit below.</p><a class="btn btn-primary" href="/gloves/">Browse Goalkeeper Gloves</a></div>';
         } else {
           var savedLinks = 0;
-          container.innerHTML = '<div class="grid-3">' + saved.map(function (item) {
+          var savedCards = saved.map(function (item) {
             var p = catalog.find(function (x) { return x.id === item.id; });
             if (!p) return '';
             var link = amazonLink(p, 'btn btn-primary btn-sm');
@@ -365,8 +365,8 @@
                 '</div>' +
               '</article>'
             );
-          }).join('') + '</div>';
-          container.innerHTML += setDisclosure(savedLinks > 0);
+          }).join('');
+          container.innerHTML = setDisclosure(savedLinks > 0) + '<div class="grid-3">' + savedCards + '</div>';
         }
       }
 
@@ -377,6 +377,7 @@
           compareContainer.innerHTML = '<p style="color:var(--muted);">Click ⇄ on any product card to compare up to 4 items side by side.</p>';
         } else {
           compareContainer.innerHTML =
+            setDisclosure(cmpProds.some(function (p) { return aff() && aff().isValidAsin(p.asin); })) +
             '<div class="table-wrap"><table><thead><tr><th>Attribute</th>' +
             cmpProds.map(function (p) { return '<th>' + p.name + '</th>'; }).join('') +
             '</tr></thead><tbody>' +
@@ -388,8 +389,7 @@
             '<tr><td>Amazon Link</td>' + cmpProds.map(function (p) {
               return '<td>' + (amazonLink(p, 'btn btn-primary btn-sm') || identifierNote(p)) + '</td>';
             }).join('') + '</tr>' +
-            '</tbody></table></div>' +
-            setDisclosure(cmpProds.some(function (p) { return aff() && aff().isValidAsin(p.asin); }));
+            '</tbody></table></div>';
         }
       }
     }
@@ -465,7 +465,7 @@
         if (actionsEl) {
           actionsEl.innerHTML =
             pickLink +
-            '<a class="btn btn-secondary" href="/products/' + p.slug + '/">Full Specs &amp; Sizing</a>' +
+            '<a class="btn btn-secondary" href="/products/' + p.slug + '/">Full Specs</a>' +
             '<button class="btn btn-ghost" type="button" data-save-kit="' + p.id + '">Save to My Kit</button>';
         }
         if (disclosureEl) disclosureEl.textContent = aff().DISCLOSURE;

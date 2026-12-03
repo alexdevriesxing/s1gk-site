@@ -303,10 +303,10 @@ function productCardHtml(p) {
 </article>`;
 }
 
-// A set of product cards; the disclosure closes every set that contains an Amazon link.
+// A set of product cards; every set that contains an Amazon link opens with the disclosure.
 function productGridHtml(products, className, attrs = '') {
   const disclosure = products.some(p => p.linked) ? affiliate.disclosureHtml() : '';
-  return `<div class="${className}"${attrs}>${products.map(productCardHtml).join('')}${disclosure}</div>`;
+  return `<div class="${className}"${attrs}>${disclosure}${products.map(productCardHtml).join('')}</div>`;
 }
 
 function originalCardHtml(o) {
@@ -541,9 +541,10 @@ ${bodyHtml}
 }
 
 // 1. Build Flagship Homepage
-const featuredGloves = catalog.filter(p => p.primaryCategory === 'goalkeeping').slice(0, 4);
-const featuredBoots = catalog.filter(p => p.primaryCategory === 'footwear').slice(0, 4);
-const featuredSportswear = catalog.filter(p => p.primaryCategory === 'sportswear').slice(0, 4);
+// Featured picks promote Amazon products, so they take linked cards only; unlinked cards keep their shelf places.
+const featuredGloves = catalog.filter(p => p.linked && p.primaryCategory === 'goalkeeping').slice(0, 4);
+const featuredBoots = catalog.filter(p => p.linked && p.primaryCategory === 'footwear').slice(0, 4);
+const featuredSportswear = catalog.filter(p => p.linked && p.primaryCategory === 'sportswear').slice(0, 4);
 const gearPickSchedulePath = path.join(ROOT, 'data/gear-pick-schedule.json');
 const gearPickSchedule = fs.existsSync(gearPickSchedulePath) ? JSON.parse(fs.readFileSync(gearPickSchedulePath, 'utf8')) : null;
 // Static fallback before /api/gear-pick answers: the first rotation slot whose card is linked, shown with that slot's own label.
@@ -601,7 +602,7 @@ const homeBody = `
         </div>
         <div class="gear-pick-actions" id="gearPickActions">
           ${amazonLink(gearPickDefault, 'btn btn-primary', { gearPick: 'true' }, 'gearPickCta')}
-          <a class="btn btn-secondary" id="gearPickDetails" href="/products/${esc(gearPickDefault.slug)}/">Full Specs &amp; Sizing</a>
+          <a class="btn btn-secondary" id="gearPickDetails" href="/products/${esc(gearPickDefault.slug)}/">Full Specs</a>
           <button class="btn btn-ghost" id="gearPickSave" type="button" data-save-kit="${esc(gearPickDefault.id)}">Save to My Kit</button>
         </div>
         <div class="gear-pick-disclosure">
@@ -910,11 +911,11 @@ catalog.forEach(p => {
             <h2 style="margin-bottom:0.5rem;">${esc(p.model)}</h2>
             <p style="color:var(--muted);">${p.linked ? 'Photos, sizes and the current price are shown on Amazon.com.' : affiliate.NO_LINK_NOTE}</p>
           </div>
+          ${p.linked ? affiliate.disclosureHtml() : ''}
           <div class="product-cta-row">
             ${amazonLink(p, 'btn btn-primary')}
             <button class="btn btn-secondary" type="button" data-save-kit="${esc(p.id)}">Save to My Kit</button>
           </div>
-          ${p.linked ? affiliate.disclosureHtml() : ''}
         </div>
       </div>
       <div class="card">
@@ -1156,7 +1157,7 @@ writePage('deals/index.html', renderShell({
   canonicalPath: '/deals/',
   bodyHtml: `
 <section class="page-hero"><div class="wrap"><nav class="breadcrumb"><a href="/">Home</a> / <span>Editor's Picks</span></nav><span class="kicker">Curated Highlights</span><h1>Editor's Picks &amp; Discovery</h1><p class="lead">Editor-selected products from the S1GK catalogue. Use “${affiliate.CTA_LABEL}” to see the current price.</p></div></section>
-<section class="section"><div class="wrap">${productGridHtml(catalog.filter(p => p.featured), 'grid-3')}</div></section>`
+<section class="section"><div class="wrap">${productGridHtml(catalog.filter(p => p.featured && p.linked), 'grid-3')}</div></section>`
 }));
 
 writePage('new-arrivals/index.html', renderShell({
@@ -1179,7 +1180,7 @@ writePage('guides/index.html', renderShell({
 }));
 
 guides.forEach(g => {
-  const relProds = catalog.filter(p => (g.relatedProducts || []).includes(p.id));
+  const relProds = catalog.filter(p => p.linked && (g.relatedProducts || []).includes(p.id));
   const body = `
 <section class="page-hero">
   <div class="wrap">

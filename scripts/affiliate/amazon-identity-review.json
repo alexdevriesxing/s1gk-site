@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "reviewedOn": "2026-12-03",
-  "method": "Each card (name, model, brand, edition, soleplate, age group, gender, colour, sizes) was compared with the title recorded when its identifier was attached: the catalogue title for the 32 cards of commit 94ec094, the import CSV row for the 44 cards of commit 83a818a. No Amazon page, image or API was accessed. Identifiers were checked with assets/js/affiliate.js (B0 plus 8 characters, or a valid ISBN-10). Conflicts and cards whose recorded title does not establish the soleplate of a boot are unlinked; claims the title does not establish were removed from linked cards. Unlinked cards keep their page and place without a link; never attach another identifier without new evidence.",
+  "method": "Each card was compared with the title recorded when its identifier was attached: the catalogue title for the 32 cards of commit 94ec094, the import CSV row for the 44 cards of commit 83a818a. Compared: brand, model, edition, soleplate (boots), age group, gender, colour and sizes. No Amazon page, image or API was accessed. Identifiers were checked with assets/js/affiliate.js (B0 plus 8 characters, or a valid ISBN-10). A conflict between title and card, or a boot whose title does not establish its soleplate, unlinks the card. Colour and size lists were removed from all cards and generated glove cuts from the imported cards, since no title records them. Descriptive specifications written with the 32 original cards (cut, materials, technology, spec tables) are editorial, recorded as unverified and kept. Unlinked cards keep their page and shelf places without a link and are left out of featured picks; never attach another identifier without new evidence.",
   "products": {
     "reusch-attrakt-regrip": {
       "decision": "linked",
@@ -879,7 +879,8 @@
         "commit": "83a818a"
       },
       "notes": [
-        "size list removed (not in the recorded title): 8, 9, 10, 11, 12"
+        "size list removed (not in the recorded title): 8, 9, 10, 11, 12",
+        "title says Firm Multi Ground; the card says FG (Firm Ground): firm ground is established, multi-ground is not shown"
       ]
     },
     "puma-king-firm-artificial-ground": {
@@ -930,7 +931,8 @@
         "commit": "83a818a"
       },
       "notes": [
-        "size list removed (not in the recorded title): 8, 9, 10, 11, 12"
+        "size list removed (not in the recorded title): 8, 9, 10, 11, 12",
+        "title says Firm Multi Ground; the card says FG (Firm Ground): firm ground is established, multi-ground is not shown"
       ]
     },
     "new-balance-tekela-magique-fg-v4": {
@@ -1032,7 +1034,8 @@
         "commit": "83a818a"
       },
       "notes": [
-        "size list removed (not in the recorded title): 1Y, 2Y, 3Y, 4Y, 5Y"
+        "size list removed (not in the recorded title): 1Y, 2Y, 3Y, 4Y, 5Y",
+        "title says Firm Multi Ground; the card says FG (Firm Ground): firm ground is established, multi-ground is not shown"
       ]
     },
     "adidas-copa-mundial": {
