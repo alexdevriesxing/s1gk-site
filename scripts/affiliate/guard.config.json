@@ -1,0 +1,5 @@
+{
+  "roots": ["."],
+  "exclude": [".npm-cache/**", ".tmp/**", "docs/**", "tests/**", "scripts/affiliate/**"],
+  "allow": []
+}

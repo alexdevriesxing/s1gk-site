@@ -9,6 +9,8 @@
     "audit": "node scripts/seo-audit.mjs",
     "export": "node scripts/export-catalogue-files.mjs",
     "sync:creators": "node scripts/creators-api-sync.mjs",
+    "check:affiliate": "node scripts/affiliate/affiliate-guard.mjs --config scripts/affiliate/guard.config.json",
+    "test": "node --test \"scripts/affiliate/*.test.mjs\"",
     "serve": "python3 -m http.server 8787"
   },
   "devDependencies": {}
