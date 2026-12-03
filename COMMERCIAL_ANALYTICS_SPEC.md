@@ -7,7 +7,7 @@
 
 ## 2. Supported Aggregate Events (`POST /api/analytics`)
 - `gear_pick_impression`: Homepage Gear Pick of the Day view (with `productId`, `brand`, `asin`, `category`, `metadata.date`, `metadata.dayIndex`).
-- `gear_pick_click`: Outbound click on the Gear Pick of the Day `CHECK PRICE ON AMAZON` CTA.
+- `gear_pick_click`: Outbound click on the Gear Pick of the Day `Check current price on Amazon` CTA.
 - `affiliate_click`: Any outbound Amazon product link click (`a[data-asin]`).
 - `product_impression` / `view_product` / `view_category`: Aggregate catalog engagement.
 - `glove_finder_complete` / `boot_finder_complete`: Finder tool usage.

@@ -3,9 +3,13 @@
 International goalkeeper-first sports equipment, football boots, sportswear, footwear, and lifestyle apparel platform (`https://www.s1gk.com`).
 
 ## Commands
-- `npm run build` — Generates all static HTML pages, `sitemap.xml`, `llms.txt`, and `_headers` from `data/*.json`.
-- `npm run validate` — Validates ASINs, `xelarindo-20` affiliate links, and catalogue integrity.
-- `npm run audit` — Audits all HTML pages for titles, meta descriptions, canonicals, internal links, and `rel="sponsored"`.
+- `npm run build` — Generates all static HTML pages, `sitemap.xml`, `llms.txt`, and `_headers` from `data/*.json`, then runs the affiliate guard (`npm run check:affiliate`).
+- `npm test` — Link builder, identity review, Gear Pick handler, browser views and page output tests, plus the guard's own tests.
+- `npm run validate` — Checks that the catalogue and the identity review agree and that every linked ASIN is valid.
+- `npm run audit` — Audits all HTML pages for titles, meta descriptions, canonicals, internal links, and exact Amazon links with `rel="sponsored nofollow noopener"`.
+- `npm run export` — Rewrites the catalogue exports in `data/products/` (linked cards only).
+
+Amazon links come only from `assets/js/affiliate.js`. A card gets a link only when `scripts/affiliate/amazon-identity-review.json` links its ASIN; add an entry with evidence before linking a new card.
 
 ## Reports
 - [AUDIT.md](AUDIT.md)

@@ -6,4 +6,4 @@
 - **Cloudflare D1 Database:** `s1gk-db` (`221c017b-53c0-449e-94d6-ae12cee8ed42`, region `WEUR`) initialized with `schema.sql` (`newsletter_subscribers`, `waitlist_registrations`, `partnership_enquiries`, `analytics_events`).
 - **Outstanding Secrets to Configure in Cloudflare Pages:**
   - `ADMIN_TOKEN` (for `/api/admin/health`)
-  - `AMAZON_CREATORS_ACCESS_KEY` & `AMAZON_CREATORS_SECRET_KEY` (when ready to sync live Amazon pricing & authorized images)
+  - `AMAZON_CREATORS_ACCESS_KEY` & `AMAZON_CREATORS_SECRET_KEY` (unused: `scripts/creators-api-sync.mjs` has `AMAZON_API_AUTHORIZED = false` and publishes no Amazon prices or images)
