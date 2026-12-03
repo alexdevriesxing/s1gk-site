@@ -12,12 +12,16 @@ International goalkeeper-first sports equipment, football boots, sportswear, foo
 Amazon links come only from `assets/js/affiliate.js`. A card gets a link only when `scripts/affiliate/amazon-identity-review.json` links its ASIN; add an entry with evidence before linking a new card.
 
 ## Reports
-- [AUDIT.md](AUDIT.md)
-- [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md)
-- [PRODUCT_CATALOGUE_REPORT.md](PRODUCT_CATALOGUE_REPORT.md)
-- [AMAZON_ASSOCIATES_COMPLIANCE.md](AMAZON_ASSOCIATES_COMPLIANCE.md)
-- [SEO_GAIO_REPORT.md](SEO_GAIO_REPORT.md)
-- [PERFORMANCE_REPORT.md](PERFORMANCE_REPORT.md)
-- [TEST_REPORT.md](TEST_REPORT.md)
-- [DEPLOYMENT_REPORT.md](DEPLOYMENT_REPORT.md)
-- [S1GK_ORIGINALS_ROADMAP.md](S1GK_ORIGINALS_ROADMAP.md)
+Reports and plans live in `docs/` (the site redirects `/docs/*`, so they are not served):
+- [AUDIT.md](docs/AUDIT.md)
+- [IMPLEMENTATION_PLAN.md](docs/IMPLEMENTATION_PLAN.md)
+- [PRODUCT_CATALOGUE_REPORT.md](docs/PRODUCT_CATALOGUE_REPORT.md)
+- [AMAZON_ASSOCIATES_COMPLIANCE.md](docs/AMAZON_ASSOCIATES_COMPLIANCE.md)
+- [SEO_GAIO_REPORT.md](docs/SEO_GAIO_REPORT.md)
+- [PERFORMANCE_REPORT.md](docs/PERFORMANCE_REPORT.md)
+- [TEST_REPORT.md](docs/TEST_REPORT.md)
+- [DEPLOYMENT_REPORT.md](docs/DEPLOYMENT_REPORT.md)
+- [README_DEPLOY.md](docs/README_DEPLOY.md)
+- [S1GK_ORIGINALS_ROADMAP.md](docs/S1GK_ORIGINALS_ROADMAP.md)
+- [GEAR_PICK_SCHEDULE.md](docs/GEAR_PICK_SCHEDULE.md)
+- [AMAZON_REMEDIATION_2026-12.md](docs/AMAZON_REMEDIATION_2026-12.md)

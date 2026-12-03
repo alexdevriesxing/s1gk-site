@@ -1,5 +1,5 @@
 // Gear Pick of the Day rotation. `node scripts/generate-gear-pick-schedule.mjs` picks a new 30-day schedule from linked,
-// non-junior cards; `--markdown-only` keeps data/gear-pick-schedule.json and rewrites GEAR_PICK_SCHEDULE.md from it.
+// non-junior cards; `--markdown-only` keeps data/gear-pick-schedule.json and rewrites docs/GEAR_PICK_SCHEDULE.md from it.
 // Slots store card ids only; the Function and the page take identifiers from data/catalog.json and links from the builder.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -112,7 +112,7 @@ function main() {
     output = buildSchedule(catalog, originals);
     fs.writeFileSync(SCHEDULE_PATH, JSON.stringify(output, null, 2), 'utf8');
   }
-  fs.writeFileSync(path.join(ROOT, 'GEAR_PICK_SCHEDULE.md'), renderMarkdown(output, catalog), 'utf8');
+  fs.writeFileSync(path.join(ROOT, 'docs/GEAR_PICK_SCHEDULE.md'), renderMarkdown(output, catalog), 'utf8');
   console.log(JSON.stringify({ totalDays: output.schedule.length, uniqueProducts: new Set(output.schedule.map(s => s.productId)).size }, null, 2));
 }
 
